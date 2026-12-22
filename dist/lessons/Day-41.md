@@ -1,8 +1,21 @@
 # Day 41 · A2 · Lost luggage
 
-Rumbo 3.0 · 60-minute route · Original A1/A2 practice
+Rumbo · 60-minute guided lesson · Original A1/A2 practice
 
-## Recall
+## Study route · 60 minutes
+
+| Stage | Minutes | Work |
+| --- | ---: | --- |
+| Recall | 5 | Retrieve earlier phrases and an old task without notes. |
+| Learn | 12 | Study the rule, practise six phrases, change details and check the two questions. |
+| Read | 8 | Read for gist and detail, then paraphrase and read aloud. |
+| Listen | 10 | Hear the message and dialogue, dictate, shadow and switch roles. |
+| Speak | 10 | Record two takes and handle a changed situation. |
+| Practice | 7 | Recall six phrases, correct misses and retest. |
+| Write | 8 | Draft, change a detail, revise and compare. |
+| **Total** | **60** | **Pace is a guide; pause when you need more time.** |
+
+## Recall · 5 min
 
 I liked the views. → Me gustaron las vistas.
 
@@ -16,7 +29,9 @@ to leave the suitcases → dejar las maletas
 
 Where is the exit? → ¿Dónde está la salida?
 
-## Learn · Report a missing item
+Cover the answers. Say each cue aloud, check it and repeat any missed one. Recall the situation from three lessons ago if available.
+
+## Learn · 12 min
 
 Use no before haber for a negative report. Mi maleta no ha llegado is one missing case and mis maletas no han llegado is several. Describe a distinctive feature with tiene or con. Use la vi for “I saw it” when referring to la maleta.
 
@@ -30,19 +45,23 @@ Reporting a loss
 
 Distinguish se me ha perdido la llave from se me han perdido las llaves. For a recent update say acabo de + infinitive. In a report specify material, shape, location and time. Use ya and todavía no to contrast progress.
 
+Say each new phrase twice. Replace a name, place, time or object in three phrases. Explain the rule aloud and complete both checks without looking.
+
 La oficina ya ha ___ sus puertas.  abierto / abierta / abrido
 
 Todavía no ___ mis maletas, pero ya ___ una reclamación.  han llegado / he puesto / ha llegado / he ponido / han llegado / he ponido
 
-## Read
+## Read · 8 min
 
 Aviso a los pasajeros. Hemos encontrado varias mochilas en el tren de la mañana. Para recoger una, debe describirla y enseñar un documento de identidad. La oficina está abierta hasta las ocho. Puede llamar mañana si no puede venir hoy.
 
+Read once for the main idea and once for the supporting words. Paraphrase the message in English, then read it aloud in Spanish and change one detail.
+
 What must a passenger show?  El billete de vuelta / Una foto del tren / Un documento de identidad
 
-## Listen
+## Listen · 10 min
 
-Play the message in Rumbo. Dictate the target line, then compare it with the key.
+Play the message in Rumbo twice without the transcript. Dictate the target line and compare it with the key. Play the dialogue, shadow one voice, then switch roles and change one detail.
 
 Who is going to pick up the bag?  El dueño / Un empleado / El hermano
 
@@ -50,7 +69,7 @@ Who is going to pick up the bag?  El dueño / Un empleado / El hermano
 
 Listen once, then answer. What colour is the tag?
 
-## Speak
+## Speak · 10 min
 
 Stress
 
@@ -60,6 +79,8 @@ hablo, habló, trabajo, trabajó
 
 ¿Qué ha pasado y qué has hecho para solucionarlo?
 
+Record or speak a first answer. Replay and mark one pronunciation or grammar issue; give a second answer with a changed detail.
+
 ### Independent task
 
 Report two missing items, say what you have already done and ask for a case number.
@@ -68,7 +89,7 @@ Ask for clarification, give an alternative and confirm the outcome. Respond to t
 
 Aquí hay una maleta parecida. ¿Cómo podemos reconocer la suya?
 
-## Practice
+## Practice · 7 min
 
 luggage
 
@@ -82,9 +103,13 @@ the last time
 
 a broken wheel
 
-## Write
+Recall all six in Spanish before checking. Correct missed phrases and try them again from memory.
+
+## Write · 8 min
 
 Report a missing black suitcase with a green tag. Give a fictional flight number, say where you last saw it and ask for help.
+
+Draft without the model. Revise one detail, add a follow-up question or response to a change, and check verb endings, accents and punctuation.
 
 ## Answer key
 
@@ -137,26 +162,3 @@ Mi maleta no ha llegado. Es negra y tiene una etiqueta verde. Mi vuelo es el tre
 ### Later review
 
 Repeat the independent task with a different detail on study days 42, 44, 48, 55, 62, 69. After Day 50 use the review queue.
-
-## Full 60-minute session
-
-### Recall · 5 minutes
-Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to lost luggage.
-
-### Learn · 12 minutes
-Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Reporting a loss. Distinguish se me ha perdido la llave from se me han perdido las llaves. For a recent update say acabo de + infinitive. In a report specify material, shape, location and time. Use ya and todavía no to contrast progress.
-
-### Read · 8 minutes
-Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: What must a passenger show?
-
-### Listen · 12 minutes
-Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: Who is going to pick up the bag? Dictate “Han encontrado mi mochila y la han llevado a la oficina de información.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
-
-### Speak · 12 minutes
-Practise stress: Tap once on the strong syllable. In these forms the stress travels from the first syllable to the last. Record a first take, mark phrase boundaries and repeat at conversation speed. Compare stress and pauses. Listen to “hablo, habló, trabajo, trabajó”, imitate the rhythm, then say it without the model. Answer “¿Qué ha pasado y qué has hecho para solucionarlo?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “Aquí hay una maleta parecida. ¿Cómo podemos reconocer la suya?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
-
-### Practice · 5 minutes
-Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
-
-### Write · 6 minutes
-Report a missing black suitcase with a green tag. Give a fictional flight number, say where you last saw it and ask for help. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

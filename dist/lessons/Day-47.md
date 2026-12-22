@@ -1,8 +1,21 @@
 # Day 47 · A2 · A2 reading lab
 
-Rumbo 3.0 · 60-minute route · Original A1/A2 practice
+Rumbo · 60-minute guided lesson · Original A1/A2 practice
 
-## Timed review · Use this instead of the optional seven steps below
+## Study route · 60 minutes
+
+| Stage | Minutes | Work |
+| --- | ---: | --- |
+| Recall | 5 | Retrieve earlier phrases and an old task without notes. |
+| Learn | 12 | Study the rule, practise six phrases, change details and check the two questions. |
+| Read | 8 | Read for gist and detail, then paraphrase and read aloud. |
+| Listen | 10 | Hear the message and dialogue, dictate, shadow and switch roles. |
+| Speak | 10 | Record two takes and handle a changed situation. |
+| Practice | 7 | Recall six phrases, correct misses and retest. |
+| Write | 8 | Draft, change a detail, revise and compare. |
+| **Total** | **60** | **Pace is a guide; pause when you need more time.** |
+
+## Optional timed simulation · 30 minutes in addition to the guided lesson
 
 10 min · Relacione personas y anuncios. Sobra un anuncio.
 
@@ -39,7 +52,7 @@ Eva busca alojamiento para dos meses con su perro.
 
 ¿Qué solución encontraron al cambiar el turno?
 
-## Recall
+## Recall · 5 min
 
 separately → por separado
 
@@ -53,7 +66,9 @@ oranges → las naranjas
 
 It’s going to rain. → Va a llover.
 
-## Learn · Read a short listing
+Cover the answers. Say each cue aloud, check it and repeat any missed one. Recall the situation from three lessons ago if available.
+
+## Learn · 12 min
 
 Use que to connect a noun to information about it. Un hotel que tiene piscina is a hotel that has a pool. Use donde to connect a place with an action, as in un café donde podemos comer. Look for incluido and extra when comparing offers. Use cien for exactly 100 and ciento in ciento veinte (120).
 
@@ -67,19 +82,23 @@ A2 reading lab
 
 Scan announcements for restrictions, then test each option against an exact phrase. Watch for bills excluded from an advertised price.
 
+Say each new phrase twice. Replace a name, place, time or object in three phrases. Explain the rule aloud and complete both checks without looking.
+
 Es el edificio ___ vive Ana.  cuándo / donde / quién
 
 Se admiten perros los lunes. ¿Cuándo puedo ir con mi perro?  El martes / Todos los días / El lunes
 
-## Read
+## Read · 8 min
 
 Se alquila habitación en un piso que tiene terraza y ascensor. Ideal para estudiantes o trabajadores. El precio de cuatrocientos euros incluye agua e internet. La luz se paga aparte. No se admiten animales. Se puede visitar el jueves por la tarde.
 
+Read once for the main idea and once for the supporting words. Paraphrase the message in English, then read it aloud in Spanish and change one detail.
+
 Which expense is extra?  El agua / La luz / Internet
 
-## Listen
+## Listen · 10 min
 
-Play the message in Rumbo. Dictate the target line, then compare it with the key.
+Play the message in Rumbo twice without the transcript. Dictate the target line and compare it with the key. Play the dialogue, shadow one voice, then switch roles and change one detail.
 
 What is unclear to the caller?  El precio / El número de habitaciones / La calle
 
@@ -87,7 +106,7 @@ What is unclear to the caller?  El precio / El número de habitaciones / La call
 
 Listen once, then answer. What is the nightly price difference?
 
-## Speak
+## Speak · 10 min
 
 C, z and s
 
@@ -97,6 +116,8 @@ cena, cine, zapato, sol
 
 ¿Qué tipo de piso busca y en qué zona?
 
+Record or speak a first answer. Replay and mark one pronunciation or grammar issue; give a second answer with a changed detail.
+
 ### Independent task
 
 Explain which offer suits a friend and cite the condition that rules another one out.
@@ -105,7 +126,7 @@ Ask for clarification, give an alternative and confirm the outcome. Respond to t
 
 ¿Y si puedo pagar un poco más?
 
-## Practice
+## Practice · 7 min
 
 accommodation
 
@@ -119,9 +140,13 @@ per night
 
 expenses included
 
-## Write
+Recall all six in Spanish before checking. Correct missed phrases and try them again from memory.
+
+## Write · 8 min
 
 Compare the two options for two nights. Give both totals, use que to describe one property, choose one and justify your choice.
+
+Draft without the model. Revise one detail, add a follow-up question or response to a change, and check verb endings, accents and punctuation.
 
 ## Answer key
 
@@ -190,26 +215,3 @@ Solo podía quedarse hasta julio.
 Quería hacer videollamadas.
 
 Cambiaron las tardes por las mañanas.
-
-## Full 60-minute session
-
-### Recall · 5 minutes
-Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to a2 reading lab.
-
-### Learn · 12 minutes
-Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: A2 reading lab. Scan announcements for restrictions, then test each option against an exact phrase. Watch for bills excluded from an advertised price.
-
-### Read · 8 minutes
-Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: Which expense is extra?
-
-### Listen · 12 minutes
-Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: What is unclear to the caller? Dictate “En el anuncio pone que hay dos habitaciones, pero en las fotos solo veo una.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
-
-### Speak · 12 minutes
-Practise c, z and s: Across Latin America and parts of Spain, c before e or i and z sound like s. Across much of Spain you will hear a th sound. Both are valid. Record a first take, mark phrase boundaries and repeat at conversation speed. Compare stress and pauses. Listen to “cena, cine, zapato, sol”, imitate the rhythm, then say it without the model. Answer “¿Qué tipo de piso busca y en qué zona?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Y si puedo pagar un poco más?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
-
-### Practice · 5 minutes
-Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
-
-### Write · 6 minutes
-Compare the two options for two nights. Give both totals, use que to describe one property, choose one and justify your choice. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

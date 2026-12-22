@@ -1,8 +1,21 @@
 # Day 46 · A1 · A1 diagnostic
 
-Rumbo 3.0 · 60-minute route · Original A1/A2 practice
+Rumbo · 60-minute guided lesson · Original A1/A2 practice
 
-## Timed review · Use this instead of the optional seven steps below
+## Study route · 60 minutes
+
+| Stage | Minutes | Work |
+| --- | ---: | --- |
+| Recall | 5 | Retrieve earlier phrases and an old task without notes. |
+| Learn | 12 | Study the rule, practise six phrases, change details and check the two questions. |
+| Read | 8 | Read for gist and detail, then paraphrase and read aloud. |
+| Listen | 10 | Hear the message and dialogue, dictate, shadow and switch roles. |
+| Speak | 10 | Record two takes and handle a changed situation. |
+| Practice | 7 | Recall six phrases, correct misses and retest. |
+| Write | 8 | Draft, change a detail, revise and compare. |
+| **Total** | **60** | **Pace is a guide; pause when you need more time.** |
+
+## Optional timed simulation · 30 minutes in addition to the guided lesson
 
 6 min · Lea el aviso y conteste.
 
@@ -28,7 +41,7 @@ Ciudad, país e idiomas
 
 Actividad preferida y horario disponible
 
-## Recall
+## Recall · 5 min
 
 it’s closed → está cerrado
 
@@ -42,7 +55,9 @@ better → mejor
 
 How long does it take? → ¿Cuánto se tarda?
 
-## Learn · Finish a meal
+Cover the answers. Say each cue aloud, check it and repeat any missed one. Recall the situation from three lessons ago if available.
+
+## Learn · 12 min
 
 Use nos for something done for us. ¿Nos trae la cuenta? asks the server to bring us the bill. Juntos means together. Por separado means separately. Check whether a charge is included with ¿Está incluido?
 
@@ -56,19 +71,23 @@ A1 diagnostic
 
 Review spelling, age, time, invitations and food. Check that every requested field is clear. Read a notice for dates before accepting an invitation.
 
+Say each new phrase twice. Replace a name, place, time or object in three phrases. Explain the rule aloud and complete both checks without looking.
+
 El sábado vamos ___ cine.  a el / a la / al
 
 El club cierra a las cinco. ¿Cuándo puedes entrar?  A las cuatro / A las seis / A las ocho
 
-## Read
+## Read · 8 min
 
 Hola, Sam. El sábado voy al cine con Pablo a las cuatro. Luego cenamos cerca del parque. ¿Quieres venir? Escríbeme antes del viernes. Eva.
 
+Read once for the main idea and once for the supporting words. Paraphrase the message in English, then read it aloud in Spanish and change one detail.
+
 What comes first on Saturday?  El cine / La cena / El parque
 
-## Listen
+## Listen · 10 min
 
-Play the message in Rumbo. Dictate the target line, then compare it with the key.
+Play the message in Rumbo twice without the transcript. Dictate the target line and compare it with the key. Play the dialogue, shadow one voice, then switch roles and change one detail.
 
 Which activity is in the afternoon?  Tenis / Comida familiar / Música
 
@@ -76,7 +95,7 @@ Which activity is in the afternoon?  Tenis / Comida familiar / Música
 
 Listen once, then answer. How much is the bill?
 
-## Speak
+## Speak · 10 min
 
 Silent h and the sound of j
 
@@ -86,6 +105,8 @@ hola, hotel, hijo, joven
 
 ¿Qué haces el fin de semana y con quién?
 
+Record or speak a first answer. Replay and mark one pronunciation or grammar issue; give a second answer with a changed detail.
+
 ### Independent task
 
 Invite a friend, give the meeting time and ask two questions.
@@ -94,7 +115,7 @@ Ask for clarification, give an alternative and confirm the outcome. Respond to t
 
 No puedo ir a esa hora. ¿Y después?
 
-## Practice
+## Practice · 7 min
 
 a table for three
 
@@ -108,9 +129,13 @@ in cash
 
 by card
 
-## Write
+Recall all six in Spanish before checking. Correct missed phrases and try them again from memory.
+
+## Write · 8 min
 
 Act out your side of a meal in at least five lines. Ask for a table, order food and water, check an ingredient, then request the bill and pay by card.
+
+Draft without the model. Revise one detail, add a follow-up question or response to a change, and check verb endings, accents and punctuation.
 
 ## Answer key
 
@@ -173,26 +198,3 @@ Una foto. Doce euros en total.
 A las cinco y media en la sala cuatro.
 
 Compruebe nombre completo, residencia, idiomas, preferencia y horario. Haga dos preguntas distintas.
-
-## Full 60-minute session
-
-### Recall · 5 minutes
-Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to a1 diagnostic.
-
-### Learn · 12 minutes
-Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: A1 diagnostic. Review spelling, age, time, invitations and food. Check that every requested field is clear. Read a notice for dates before accepting an invitation.
-
-### Read · 8 minutes
-Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: What comes first on Saturday?
-
-### Listen · 12 minutes
-Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: Which activity is in the afternoon? Dictate “Por la tarde voy a una clase de música.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
-
-### Speak · 12 minutes
-Practise silent h and the sound of j: Start hola directly with the vowel. In joven let air pass from the back of the mouth. Record a first take, mark phrase boundaries and repeat at conversation speed. Compare stress and pauses. Listen to “hola, hotel, hijo, joven”, imitate the rhythm, then say it without the model. Answer “¿Qué haces el fin de semana y con quién?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “No puedo ir a esa hora. ¿Y después?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
-
-### Practice · 5 minutes
-Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
-
-### Write · 6 minutes
-Act out your side of a meal in at least five lines. Ask for a table, order food and water, check an ingredient, then request the bill and pay by card. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

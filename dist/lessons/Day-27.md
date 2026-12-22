@@ -1,8 +1,21 @@
 # Day 27 · A2 · A shopping mix-up
 
-Rumbo 3.0 · 60-minute route · Original A1/A2 practice
+Rumbo · 60-minute guided lesson · Original A1/A2 practice
 
-## Recall
+## Study route · 60 minutes
+
+| Stage | Minutes | Work |
+| --- | ---: | --- |
+| Recall | 5 | Retrieve earlier phrases and an old task without notes. |
+| Learn | 12 | Study the rule, practise six phrases, change details and check the two questions. |
+| Read | 8 | Read for gist and detail, then paraphrase and read aloud. |
+| Listen | 10 | Hear the message and dialogue, dictate, shadow and switch roles. |
+| Speak | 10 | Record two takes and handle a changed situation. |
+| Practice | 7 | Recall six phrases, correct misses and retest. |
+| Write | 8 | Draft, change a detail, revise and compare. |
+| **Total** | **60** | **Pace is a guide; pause when you need more time.** |
+
+## Recall · 5 min
 
 a quarter of a kilo → un cuarto de kilo
 
@@ -14,7 +27,9 @@ the arrival → la llegada
 
 There are three of us. → Somos tres.
 
-## Learn · Refer back to purchases
+Cover the answers. Say each cue aloud, check it and repeat any missed one. Recall the situation from three lessons ago if available.
+
+## Learn · 12 min
 
 A direct object pronoun replaces a named thing. El bolso becomes lo, la camisa becomes la and plurals become los or las. Place the pronoun before a conjugated verb or attach it to an infinitive. Lo quiero cambiar and quiero cambiarlo mean the same thing.
 
@@ -28,19 +43,23 @@ Two objects together
 
 Put the recipient first. Le or les changes to se before lo, la, los, las. Devuelvo las botas a Ana becomes se las devuelvo. Keep both pronouns together. Se las voy a devolver or voy a devolvérselas.
 
+Say each new phrase twice. Replace a name, place, time or object in three phrases. Explain the rule aloud and complete both checks without looking.
+
 ¿El recibo para Ana? Sí, ___ lo doy ahora.  les / se / le
 
 ¿Le das el recibo a Paco? Sí, ___.  se lo doy / le lo doy / lo le doy
 
-## Read
+## Read · 8 min
 
 Tienda Sur. Para devolver un producto traiga el recibo original en un plazo de quince días. Podemos cambiar la talla durante un mes. Los sábados no hacemos devoluciones de dinero.
 
+Read once for the main idea and once for the supporting words. Paraphrase the message in English, then read it aloud in Spanish and change one detail.
+
 What is allowed after twenty days?  Devolver sin recibo / Recibir dinero / Cambiar de talla
 
-## Listen
+## Listen · 10 min
 
-Play the message in Rumbo. Dictate the target line, then compare it with the key.
+Play the message in Rumbo twice without the transcript. Dictate the target line and compare it with the key. Play the dialogue, shadow one voice, then switch roles and change one detail.
 
 What did the customer send yesterday?  La camisa / El dinero / Una foto
 
@@ -48,7 +67,7 @@ What did the customer send yesterday?  La camisa / El dinero / Una foto
 
 Listen once, then answer. How much extra do the black ones cost?
 
-## Speak
+## Speak · 10 min
 
 Question melody
 
@@ -58,6 +77,8 @@ Vamos al cine. ¿Vamos al cine? ¿Cuándo vamos?
 
 ¿Le ha dado el recibo a mi compañera?
 
+Record or speak a first answer. Replay and mark one pronunciation or grammar issue; give a second answer with a changed detail.
+
 ### Independent task
 
 Return two different objects to different people. Repeat one sentence using ir a.
@@ -66,7 +87,7 @@ Ask for clarification, give an alternative and confirm the outcome. Respond to t
 
 ¿Me lo puede dejar por escrito?
 
-## Practice
+## Practice · 7 min
 
 the receipt
 
@@ -80,9 +101,13 @@ One is missing.
 
 There’s a mistake.
 
-## Write
+Recall all six in Spanish before checking. Correct missed phrases and try them again from memory.
+
+## Write · 8 min
 
 Write a 35–45 word message to a shop. Mention a red shirt, its €28 price, a size problem and a request to exchange it. Use la to refer back to the shirt.
+
+Draft without the model. Revise one detail, add a follow-up question or response to a change, and check verb endings, accents and punctuation.
 
 ## Answer key
 
@@ -135,26 +160,3 @@ Buenos días. Tengo una camisa roja de su tienda. Cuesta veintiocho euros, pero 
 ### Later review
 
 Repeat the independent task with a different detail on study days 28, 30, 34, 41, 48, 55. After Day 50 use the review queue.
-
-## Full 60-minute session
-
-### Recall · 5 minutes
-Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to a shopping mix-up.
-
-### Learn · 12 minutes
-Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Two objects together. Put the recipient first. Le or les changes to se before lo, la, los, las. Devuelvo las botas a Ana becomes se las devuelvo. Keep both pronouns together. Se las voy a devolver or voy a devolvérselas.
-
-### Read · 8 minutes
-Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: What is allowed after twenty days?
-
-### Listen · 12 minutes
-Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: What did the customer send yesterday? Dictate “Esta mañana me han devuelto el dinero sin pedirme la camisa.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
-
-### Speak · 12 minutes
-Practise question melody: Compare an invitation with a statement. Let the voice rise naturally in the yes or no question. Stress the question word in the final example. Link a final consonant to the following vowel, as in en_el. Contrast the careful and linked versions. Listen to “Vamos al cine. ¿Vamos al cine? ¿Cuándo vamos?”, imitate the rhythm, then say it without the model. Answer “¿Le ha dado el recibo a mi compañera?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Me lo puede dejar por escrito?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
-
-### Practice · 5 minutes
-Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
-
-### Write · 6 minutes
-Write a 35–45 word message to a shop. Mention a red shirt, its €28 price, a size problem and a request to exchange it. Use la to refer back to the shirt. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

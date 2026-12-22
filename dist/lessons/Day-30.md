@@ -1,8 +1,21 @@
 # Day 30 · A2 · Problems in your room
 
-Rumbo 3.0 · 60-minute route · Original A1/A2 practice
+Rumbo · 60-minute guided lesson · Original A1/A2 practice
 
-## Recall
+## Study route · 60 minutes
+
+| Stage | Minutes | Work |
+| --- | ---: | --- |
+| Recall | 5 | Retrieve earlier phrases and an old task without notes. |
+| Learn | 12 | Study the rule, practise six phrases, change details and check the two questions. |
+| Read | 8 | Read for gist and detail, then paraphrase and read aloud. |
+| Listen | 10 | Hear the message and dialogue, dictate, shadow and switch roles. |
+| Speak | 10 | Record two takes and handle a changed situation. |
+| Practice | 7 | Recall six phrases, correct misses and retest. |
+| Write | 8 | Draft, change a detail, revise and compare. |
+| **Total** | **60** | **Pace is a guide; pause when you need more time.** |
+
+## Recall · 5 min
 
 How much is it? → ¿Cuánto cuesta?
 
@@ -16,7 +29,9 @@ What time is it? → ¿Qué hora es?
 
 Good morning. → Buenos días.
 
-## Learn · Describe a problem politely
+Cover the answers. Say each cue aloud, check it and repeat any missed one. Recall the situation from three lessons ago if available.
+
+## Learn · 12 min
 
 Use estar plus an adjective for a condition. La puerta está abierta means the door is open. With a broken device, no funciona often says enough. Ask for help with ¿Puede…? plus a verb.
 
@@ -30,19 +45,23 @@ Borrowing and obligations
 
 ¿Podrías prestarme una llave? and ¿Te importaría dejarme una toalla? soften requests. Prestar is to lend and pedir prestado is to borrow. Hay que is general. Tengo que is personal. Describe faults with no funciona, está roto and gotea.
 
+Say each new phrase twice. Replace a name, place, time or object in three phrases. Explain the rule aloud and complete both checks without looking.
+
 En este edificio ___ que reciclar.  está / hay / es
 
 Necesito tu cargador. ¿Me lo puedes ___?  pedir prestado / devolverme / prestar
 
-## Read
+## Read · 8 min
 
 Turnos de limpieza. Marta limpia la cocina. Omar hace las camas y yo friego los platos. Todos sacamos la basura.
 
+Read once for the main idea and once for the supporting words. Paraphrase the message in English, then read it aloud in Spanish and change one detail.
+
 Who makes the beds?  Marta / Omar / Todos
 
-## Listen
+## Listen · 10 min
 
-Play the message in Rumbo. Dictate the target line, then compare it with the key.
+Play the message in Rumbo twice without the transcript. Dictate the target line and compare it with the key. Play the dialogue, shadow one voice, then switch roles and change one detail.
 
 What must everyone do before leaving?  Limpiar el baño / Lavar la ropa / Cerrar las ventanas
 
@@ -50,7 +69,7 @@ What must everyone do before leaving?  Limpiar el baño / Lavar la ropa / Cerrar
 
 Listen once, then answer. What is wrong with the water?
 
-## Speak
+## Speak · 10 min
 
 G and gu
 
@@ -60,6 +79,8 @@ gente, guitarra, guerra, pingüino
 
 ¿Qué tienes que hacer en casa?
 
+Record or speak a first answer. Replay and mark one pronunciation or grammar issue; give a second answer with a changed detail.
+
 ### Independent task
 
 Describe a leaking tap and a faulty lamp. Borrow a tool and agree when to return it.
@@ -68,7 +89,7 @@ Ask for clarification, give an alternative and confirm the outcome. Respond to t
 
 No tengo herramientas. ¿Puede esperar al técnico?
 
-## Practice
+## Practice · 7 min
 
 It doesn’t work.
 
@@ -82,9 +103,13 @@ It’s broken. (feminine)
 
 Can you help me?
 
-## Write
+Recall all six in Spanish before checking. Correct missed phrases and try them again from memory.
+
+## Write · 8 min
 
 Call from room six. Report a problem with the air conditioning and ask for two towels.
+
+Draft without the model. Revise one detail, add a follow-up question or response to a change, and check verb endings, accents and punctuation.
 
 ## Answer key
 
@@ -137,26 +162,3 @@ Buenas noches. Soy de la habitación seis. No funciona el aire acondicionado. ¿
 ### Later review
 
 Repeat the independent task with a different detail on study days 31, 33, 37, 44, 51, 58. After Day 50 use the review queue.
-
-## Full 60-minute session
-
-### Recall · 5 minutes
-Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to problems in your room.
-
-### Learn · 12 minutes
-Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Borrowing and obligations. ¿Podrías prestarme una llave? and ¿Te importaría dejarme una toalla? soften requests. Prestar is to lend and pedir prestado is to borrow. Hay que is general. Tengo que is personal. Describe faults with no funciona, está roto and gotea.
-
-### Read · 8 minutes
-Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: Who makes the beds?
-
-### Listen · 12 minutes
-Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: What must everyone do before leaving? Dictate “Antes de salir hay que cerrar todas las ventanas.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
-
-### Speak · 12 minutes
-Practise g and gu: Before e or i, g can sound like j. In gue and gui, u is silent. In güe and güi the dots tell you to pronounce u. Link a final consonant to the following vowel, as in en_el. Contrast the careful and linked versions. Listen to “gente, guitarra, guerra, pingüino”, imitate the rhythm, then say it without the model. Answer “¿Qué tienes que hacer en casa?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “No tengo herramientas. ¿Puede esperar al técnico?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
-
-### Practice · 5 minutes
-Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
-
-### Write · 6 minutes
-Call from room six. Report a problem with the air conditioning and ask for two towels. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

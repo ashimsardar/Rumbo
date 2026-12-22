@@ -1,14 +1,29 @@
 # Day 04 · A1 · Numbers & contact details
 
-Rumbo 3.0 · 60-minute route · Original A1/A2 practice
+Rumbo · 60-minute guided lesson · Original A1/A2 practice
 
-## Recall
+## Study route · 60 minutes
+
+| Stage | Minutes | Work |
+| --- | ---: | --- |
+| Recall | 5 | Retrieve earlier phrases and an old task without notes. |
+| Learn | 12 | Study the rule, practise six phrases, change details and check the two questions. |
+| Read | 8 | Read for gist and detail, then paraphrase and read aloud. |
+| Listen | 10 | Hear the message and dialogue, dictate, shadow and switch roles. |
+| Speak | 10 | Record two takes and handle a changed situation. |
+| Practice | 7 | Recall six phrases, correct misses and retest. |
+| Write | 8 | Draft, change a detail, revise and compare. |
+| **Total** | **60** | **Pace is a guide; pause when you need more time.** |
+
+## Recall · 5 min
 
 More slowly, please. → Más despacio, por favor.
 
 My name is Ashim. → Me llamo Ashim.
 
-## Learn · Give digits clearly
+Cover the answers. Say each cue aloud, check it and repeat any missed one. Recall the situation from three lessons ago if available.
+
+## Learn · 12 min
 
 Practise the digits in small groups. Cero, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve. Say each digit separately for a phone number. Use es for a single number even when it has several digits.
 
@@ -22,19 +37,23 @@ Count to 100
 
 Cero, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez, once, doce, trece, catorce, quince. Then dieciséis, diecisiete, dieciocho, diecinueve, veinte. Join veinti- to the unit, as in veintidós, veintitrés, veintiséis. From treinta, cuarenta, cincuenta, sesenta, setenta, ochenta and noventa use y before a nonzero unit. 100 is cien. Use un euro and veintiuna personas.
 
+Say each new phrase twice. Replace a name, place, time or object in three phrases. Explain the rule aloud and complete both checks without looking.
+
 Vivo ___ la calle Luna.  en / por / de
 
 ¿Cuánto es 60 + 17?  sesenta y siete / setenta y seis / setenta y siete
 
-## Read
+## Read · 8 min
 
 Ficha de socio. Calle Luna, 6. Piso 2. Teléfono de contacto, 604 235 190.
 
+Read once for the main idea and once for the supporting words. Paraphrase the message in English, then read it aloud in Spanish and change one detail.
+
 Which number identifies the building?  604 / 2 / 6
 
-## Listen
+## Listen · 10 min
 
-Play the message in Rumbo. Dictate the target line, then compare it with the key.
+Play the message in Rumbo twice without the transcript. Dictate the target line and compare it with the key. Play the dialogue, shadow one voice, then switch roles and change one detail.
 
 Which part comes before arroba?  com / luna / ejemplo
 
@@ -42,7 +61,7 @@ Which part comes before arroba?  com / luna / ejemplo
 
 Listen once, then answer. What is the correct booking code?
 
-## Speak
+## Speak · 10 min
 
 B and v
 
@@ -52,6 +71,8 @@ vaso, beso, vivo, beber
 
 ¿Cuál es tu dirección?
 
+Record or speak a first answer. Replay and mark one pronunciation or grammar issue; give a second answer with a changed detail.
+
 ### Independent task
 
 Give a fictional street number, postcode and phone number. Repeat the digits backwards.
@@ -60,7 +81,7 @@ Ask for clarification, give an alternative and confirm the outcome. Respond to t
 
 ¿Ha dicho sesenta o setenta?
 
-## Practice
+## Practice · 7 min
 
 zero, one, two
 
@@ -74,9 +95,13 @@ What’s your number?
 
 My number is …
 
-## Write
+Recall all six in Spanish before checking. Correct missed phrases and try them again from memory.
+
+## Write · 8 min
 
 Give the fictional code 5914 in words, correct someone who heard 3 instead of 1 and repeat the code.
+
+Draft without the model. Revise one detail, add a follow-up question or response to a change, and check verb endings, accents and punctuation.
 
 ## Answer key
 
@@ -129,26 +154,3 @@ Mi número es cinco, nueve, uno, cuatro. No, tres no. Uno. Cinco, nueve, uno, cu
 ### Later review
 
 Repeat the independent task with a different detail on study days 5, 7, 11, 18, 25, 32. After Day 50 use the review queue.
-
-## Full 60-minute session
-
-### Recall · 5 minutes
-Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to numbers & contact details.
-
-### Learn · 12 minutes
-Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Count to 100. Cero, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez, once, doce, trece, catorce, quince. Then dieciséis, diecisiete, dieciocho, diecinueve, veinte. Join veinti- to the unit, as in veintidós, veintitrés, veintiséis. From treinta, cuarenta, cincuenta, sesenta, setenta, ochenta and noventa use y before a nonzero unit. 100 is cien. Use un euro and veintiuna personas.
-
-### Read · 8 minutes
-Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: Which number identifies the building?
-
-### Listen · 12 minutes
-Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: Which part comes before arroba? Dictate “Mi correo es luna, arroba, ejemplo, punto, com.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
-
-### Speak · 12 minutes
-Practise b and v: Both letters represent the same sound in standard Spanish. Avoid biting your lip. Listen to “vaso, beso, vivo, beber”, imitate the rhythm, then say it without the model. Answer “¿Cuál es tu dirección?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Ha dicho sesenta o setenta?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
-
-### Practice · 5 minutes
-Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
-
-### Write · 6 minutes
-Give the fictional code 5914 in words, correct someone who heard 3 instead of 1 and repeat the code. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

@@ -1,8 +1,21 @@
 # Day 29 · A2 · Trains & tickets
 
-Rumbo 3.0 · 60-minute route · Original A1/A2 practice
+Rumbo · 60-minute guided lesson · Original A1/A2 practice
 
-## Recall
+## Study route · 60 minutes
+
+| Stage | Minutes | Work |
+| --- | ---: | --- |
+| Recall | 5 | Retrieve earlier phrases and an old task without notes. |
+| Learn | 12 | Study the rule, practise six phrases, change details and check the two questions. |
+| Read | 8 | Read for gist and detail, then paraphrase and read aloud. |
+| Listen | 10 | Hear the message and dialogue, dictate, shadow and switch roles. |
+| Speak | 10 | Record two takes and handle a changed situation. |
+| Practice | 7 | Recall six phrases, correct misses and retest. |
+| Write | 8 | Draft, change a detail, revise and compare. |
+| **Total** | **60** | **Pace is a guide; pause when you need more time.** |
+
+## Recall · 5 min
 
 I’m staying five days. → Me quedo cinco días.
 
@@ -16,7 +29,9 @@ big, small (masculine) → grande, pequeño
 
 What’s your name? → ¿Cómo te llamas?
 
-## Learn · Buy the right ticket
+Cover the answers. Say each cue aloud, check it and repeat any missed one. Recall the situation from three lessons ago if available.
+
+## Learn · 12 min
 
 Quiero plus a noun states what you want. Quiero plus a verb gives an action, as in quiero comprar. Use a for a destination, de for an origin and para for a passenger or a date.
 
@@ -30,19 +45,23 @@ Timetables and reported speech
 
 Dice que introduces a report. Pregunta si introduces a yes or no question. Keep the accent in pregunta cuándo or a qué hora. Use para el viernes for a deadline and por Toledo for a route. Distinguish andén, vía and transbordo.
 
+Say each new phrase twice. Replace a name, place, time or object in three phrases. Explain the rule aloud and complete both checks without looking.
+
 El autobús sale ___ centro.  de el / al / del
 
 ¿Hay que cambiar? El viajero pregunta ___ hay que cambiar.  si / sí / que
 
-## Read
+## Read · 8 min
 
 Tren regional. Salida de Málaga a las ocho. Parada en Córdoba a las nueve y llegada a Madrid a las once.
 
+Read once for the main idea and once for the supporting words. Paraphrase the message in English, then read it aloud in Spanish and change one detail.
+
 Where does the train stop before Madrid?  Málaga / Sevilla / Córdoba
 
-## Listen
+## Listen · 10 min
 
-Play the message in Rumbo. Dictate the target line, then compare it with the key.
+Play the message in Rumbo twice without the transcript. Dictate the target line and compare it with the key. Play the dialogue, shadow one voice, then switch roles and change one detail.
 
 Which track is correct?  Cuatro / Tres / Cinco
 
@@ -50,7 +69,7 @@ Which track is correct?  Cuatro / Tres / Cinco
 
 Listen once, then answer. Which platform does the train leave from?
 
-## Speak
+## Speak · 10 min
 
 The single r and rr
 
@@ -60,6 +79,8 @@ pero, perro, caro, carro, Roma
 
 ¿De dónde sale el autobús y adónde va?
 
+Record or speak a first answer. Replay and mark one pronunciation or grammar issue; give a second answer with a changed detail.
+
 ### Independent task
 
 Relay a changed train time, a question and a deadline to a colleague.
@@ -68,7 +89,7 @@ Ask for clarification, give an alternative and confirm the outcome. Respond to t
 
 ¿Quiere decir que ya no hay tren directo?
 
-## Practice
+## Practice · 7 min
 
 a one-way ticket
 
@@ -82,9 +103,13 @@ How much is it?
 
 for tomorrow
 
-## Write
+Recall all six in Spanish before checking. Correct missed phrases and try them again from memory.
+
+## Write · 8 min
 
 Buy three return tickets to Toledo for tomorrow. Ask what time the train leaves.
+
+Draft without the model. Revise one detail, add a follow-up question or response to a change, and check verb endings, accents and punctuation.
 
 ## Answer key
 
@@ -137,26 +162,3 @@ Quiero tres billetes de ida y vuelta a Toledo para mañana, por favor. ¿A qué 
 ### Later review
 
 Repeat the independent task with a different detail on study days 30, 32, 36, 43, 50, 57. After Day 50 use the review queue.
-
-## Full 60-minute session
-
-### Recall · 5 minutes
-Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to trains & tickets.
-
-### Learn · 12 minutes
-Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Timetables and reported speech. Dice que introduces a report. Pregunta si introduces a yes or no question. Keep the accent in pregunta cuándo or a qué hora. Use para el viernes for a deadline and por Toledo for a route. Distinguish andén, vía and transbordo.
-
-### Read · 8 minutes
-Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: Where does the train stop before Madrid?
-
-### Listen · 12 minutes
-Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: Which track is correct? Dictate “El tren para León sale a las tres de la vía cinco.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
-
-### Speak · 12 minutes
-Practise the single r and rr: Touch the ridge behind the upper teeth once in pero. Allow several taps in perro. Initial r also has the stronger sound. Link a final consonant to the following vowel, as in en_el. Contrast the careful and linked versions. Listen to “pero, perro, caro, carro, Roma”, imitate the rhythm, then say it without the model. Answer “¿De dónde sale el autobús y adónde va?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Quiere decir que ya no hay tren directo?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
-
-### Practice · 5 minutes
-Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
-
-### Write · 6 minutes
-Buy three return tickets to Toledo for tomorrow. Ask what time the train leaves. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

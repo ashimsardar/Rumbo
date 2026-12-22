@@ -1,8 +1,21 @@
 # Day 48 · A2 · A2 listening lab
 
-Rumbo 3.0 · 60-minute route · Original A1/A2 practice
+Rumbo · 60-minute guided lesson · Original A1/A2 practice
 
-## Timed review · Use this instead of the optional seven steps below
+## Study route · 60 minutes
+
+| Stage | Minutes | Work |
+| --- | ---: | --- |
+| Recall | 5 | Retrieve earlier phrases and an old task without notes. |
+| Learn | 12 | Study the rule, practise six phrases, change details and check the two questions. |
+| Read | 8 | Read for gist and detail, then paraphrase and read aloud. |
+| Listen | 10 | Hear the message and dialogue, dictate, shadow and switch roles. |
+| Speak | 10 | Record two takes and handle a changed situation. |
+| Practice | 7 | Recall six phrases, correct misses and retest. |
+| Write | 8 | Draft, change a detail, revise and compare. |
+| **Total** | **60** | **Pace is a guide; pause when you need more time.** |
+
+## Optional timed simulation · 30 minutes in addition to the guided lesson
 
 4 min · Lea las preguntas.
 
@@ -22,7 +35,7 @@ Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ¿Qué debe hacer un visitante para aparcar gratis?
 
-## Recall
+## Recall · 5 min
 
 per night → por noche
 
@@ -36,7 +49,9 @@ the receipt → el recibo
 
 first → primero
 
-## Learn · Confirm before moving on
+Cover the answers. Say each cue aloud, check it and repeat any missed one. Recall the situation from three lessons ago if available.
+
+## Learn · 12 min
 
 First catch the destination, departure time and platform. Echo the detail you are unsure about as a question. For “have to”, use tengo que plus an unchanged verb. Tiene que is the formal form for you.
 
@@ -50,19 +65,23 @@ A2 listening lab
 
 Review schedule changes. Distinguish a proposed time from the final agreement. Relay the last clear instruction and repeat the key number.
 
+Say each new phrase twice. Replace a name, place, time or object in three phrases. Explain the rule aloud and complete both checks without looking.
+
 ¿De parte de ___?  cuándo / quién / dónde
 
 Sale a las seis en vez de las cinco. ¿A qué hora sale?  A las cinco / A las seis / A las siete
 
-## Read
+## Read · 8 min
 
 Mensaje para Mario. Llama a Clara antes de las cinco. Después está en una reunión hasta las ocho.
 
+Read once for the main idea and once for the supporting words. Paraphrase the message in English, then read it aloud in Spanish and change one detail.
+
 When should Mario call?  A las siete / A las seis / Antes de las cinco
 
-## Listen
+## Listen · 10 min
 
-Play the message in Rumbo. Dictate the target line, then compare it with the key.
+Play the message in Rumbo twice without the transcript. Dictate the target line and compare it with the key. Play the dialogue, shadow one voice, then switch roles and change one detail.
 
 At what time do they meet?  A las ocho y cuarto / A las ocho / A las nueve
 
@@ -70,7 +89,7 @@ At what time do they meet?  A las ocho y cuarto / A las ocho / A las nueve
 
 Listen once, then answer. In which city do you change?
 
-## Speak
+## Speak · 10 min
 
 Silent h and the sound of j
 
@@ -80,6 +99,8 @@ hola, hotel, hijo, joven
 
 ¿Puedes darle un mensaje a Carlos?
 
+Record or speak a first answer. Replay and mark one pronunciation or grammar issue; give a second answer with a changed detail.
+
 ### Independent task
 
 Pass on a changed destination, time and reason in a voice message.
@@ -88,7 +109,7 @@ Ask for clarification, give an alternative and confirm the outcome. Respond to t
 
 Perdona, ¿cuál es la hora definitiva?
 
-## Practice
+## Practice · 7 min
 
 to change trains
 
@@ -102,9 +123,13 @@ What time does it arrive?
 
 Is this the train?
 
-## Write
+Recall all six in Spanish before checking. Correct missed phrases and try them again from memory.
+
+## Write · 8 min
 
 Buy a one-way ticket to Cádiz. Ask about changes, confirm track three and repeat the time 2.15 as a question.
+
+Draft without the model. Revise one detail, add a follow-up question or response to a change, and check verb endings, accents and punctuation.
 
 ## Answer key
 
@@ -178,26 +203,3 @@ Por el patio, para evitar las escaleras.
 Aparcar junto al parque y pedir un sello en su entrada.
 
 Confirme lugar, hora, acceso y aparcamiento en el mensaje.
-
-## Full 60-minute session
-
-### Recall · 5 minutes
-Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to a2 listening lab.
-
-### Learn · 12 minutes
-Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: A2 listening lab. Review schedule changes. Distinguish a proposed time from the final agreement. Relay the last clear instruction and repeat the key number.
-
-### Read · 8 minutes
-Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: When should Mario call?
-
-### Listen · 12 minutes
-Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: At what time do they meet? Dictate “El tren llega a las ocho, pero nos vemos a las ocho y cuarto junto a la puerta principal.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
-
-### Speak · 12 minutes
-Practise silent h and the sound of j: Start hola directly with the vowel. In joven let air pass from the back of the mouth. Record a first take, mark phrase boundaries and repeat at conversation speed. Compare stress and pauses. Listen to “hola, hotel, hijo, joven”, imitate the rhythm, then say it without the model. Answer “¿Puedes darle un mensaje a Carlos?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “Perdona, ¿cuál es la hora definitiva?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
-
-### Practice · 5 minutes
-Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
-
-### Write · 6 minutes
-Buy a one-way ticket to Cádiz. Ask about changes, confirm track three and repeat the time 2.15 as a question. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

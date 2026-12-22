@@ -1,8 +1,21 @@
 # Day 22 · A2 · Ingredients & requests
 
-Rumbo 3.0 · 60-minute route · Original A1/A2 practice
+Rumbo · 60-minute guided lesson · Original A1/A2 practice
 
-## Recall
+## Study route · 60 minutes
+
+| Stage | Minutes | Work |
+| --- | ---: | --- |
+| Recall | 5 | Retrieve earlier phrases and an old task without notes. |
+| Learn | 12 | Study the rule, practise six phrases, change details and check the two questions. |
+| Read | 8 | Read for gist and detail, then paraphrase and read aloud. |
+| Listen | 10 | Hear the message and dialogue, dictate, shadow and switch roles. |
+| Speak | 10 | Record two takes and handle a changed situation. |
+| Practice | 7 | Recall six phrases, correct misses and retest. |
+| Write | 8 | Draft, change a detail, revise and compare. |
+| **Total** | **60** | **Pace is a guide; pause when you need more time.** |
+
+## Recall · 5 min
 
 I don’t like meat. → No me gusta la carne.
 
@@ -14,7 +27,9 @@ black → negro, negra
 
 Nice to meet you. → Mucho gusto.
 
-## Learn · Check ingredients
+Cover the answers. Say each cue aloud, check it and repeat any missed one. Recall the situation from three lessons ago if available.
+
+## Learn · 12 min
 
 Lleva asks what goes into a dish. Tiene asks what it has. For a polite change use ¿Puede hacerlo sin…? The lo in hacerlo refers to the dish. Use hacerla for a feminine noun like la sopa.
 
@@ -28,19 +43,23 @@ Identify the recipient
 
 The direct object is what changes hands. Lo, la, los and las replace things. The indirect object is who receives them. Le doy el pan a Ana. Les doy las cartas a los clientes. Contrast la compro with le compro una sopa.
 
+Say each new phrase twice. Replace a name, place, time or object in three phrases. Explain the rule aloud and complete both checks without looking.
+
 No quiero ___ de azúcar.  algo / muy / nada
 
 Doy fruta a mis vecinos. ¿Qué sustituye a mis vecinos?  las / les / los
 
-## Read
+## Read · 8 min
 
 El comedor sirve platos sin carne. Pregunte al personal por los ingredientes. Esta tarde no hay sopa ni arroz, pero queda pan.
 
+Read once for the main idea and once for the supporting words. Paraphrase the message in English, then read it aloud in Spanish and change one detail.
+
 What is still available?  Pan / Sopa / Arroz
 
-## Listen
+## Listen · 10 min
 
-Play the message in Rumbo. Dictate the target line, then compare it with the key.
+Play the message in Rumbo twice without the transcript. Dictate the target line and compare it with the key. Play the dialogue, shadow one voice, then switch roles and change one detail.
 
 What does the speaker want right now?  Té / Leche / Agua
 
@@ -48,7 +67,7 @@ What does the speaker want right now?  Té / Leche / Agua
 
 Listen once, then answer. Which alternative is offered?
 
-## Speak
+## Speak · 10 min
 
 B and v
 
@@ -58,6 +77,8 @@ vaso, beso, vivo, beber
 
 ¿Quieres comer algo ahora?
 
+Record or speak a first answer. Replay and mark one pronunciation or grammar issue; give a second answer with a changed detail.
+
 ### Independent task
 
 Name two recipients and two foods. Replace only the recipients, then only the foods.
@@ -66,7 +87,7 @@ Ask for clarification, give an alternative and confirm the outcome. Respond to t
 
 ¿Y qué le trae al niño?
 
-## Practice
+## Practice · 7 min
 
 milk
 
@@ -80,9 +101,13 @@ without sugar
 
 What’s in this dish?
 
-## Write
+Recall all six in Spanish before checking. Correct missed phrases and try them again from memory.
+
+## Write · 8 min
 
 Ask what is in a dish and whether it has eggs. Ask if they can prepare it without eggs or milk.
+
+Draft without the model. Revise one detail, add a follow-up question or response to a change, and check verb endings, accents and punctuation.
 
 ## Answer key
 
@@ -135,26 +160,3 @@ sin azúcar — without sugar
 ### Later review
 
 Repeat the independent task with a different detail on study days 23, 25, 29, 36, 43, 50. After Day 50 use the review queue.
-
-## Full 60-minute session
-
-### Recall · 5 minutes
-Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to ingredients & requests.
-
-### Learn · 12 minutes
-Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Identify the recipient. The direct object is what changes hands. Lo, la, los and las replace things. The indirect object is who receives them. Le doy el pan a Ana. Les doy las cartas a los clientes. Contrast la compro with le compro una sopa.
-
-### Read · 8 minutes
-Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: What is still available?
-
-### Listen · 12 minutes
-Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: What does the speaker want right now? Dictate “Por la mañana bebo agua y por la tarde suelo tomar té sin azúcar.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
-
-### Speak · 12 minutes
-Practise b and v: Both letters represent the same sound in standard Spanish. Avoid biting your lip. Link a final consonant to the following vowel, as in en_el. Contrast the careful and linked versions. Listen to “vaso, beso, vivo, beber”, imitate the rhythm, then say it without the model. Answer “¿Quieres comer algo ahora?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Y qué le trae al niño?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
-
-### Practice · 5 minutes
-Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
-
-### Write · 6 minutes
-Ask what is in a dish and whether it has eggs. Ask if they can prepare it without eggs or milk. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

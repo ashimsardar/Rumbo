@@ -1,12 +1,27 @@
 # Day 01 · A1 · Greetings & introductions
 
-Rumbo 3.0 · 60-minute route · Original A1/A2 practice
+Rumbo · 60-minute guided lesson · Original A1/A2 practice
 
-## Recall
+## Study route · 60 minutes
+
+| Stage | Minutes | Work |
+| --- | ---: | --- |
+| Recall | 5 | Retrieve earlier phrases and an old task without notes. |
+| Learn | 12 | Study the rule, practise six phrases, change details and check the two questions. |
+| Read | 8 | Read for gist and detail, then paraphrase and read aloud. |
+| Listen | 10 | Hear the message and dialogue, dictate, shadow and switch roles. |
+| Speak | 10 | Record two takes and handle a changed situation. |
+| Practice | 7 | Recall six phrases, correct misses and retest. |
+| Write | 8 | Draft, change a detail, revise and compare. |
+| **Total** | **60** | **Pace is a guide; pause when you need more time.** |
+
+## Recall · 5 min
 
 Introduce yourself and ask a question.
 
-## Learn · Say who you are
+Cover the answers. Say each cue aloud, check it and repeat any missed one. Recall the situation from three lessons ago if available.
+
+## Learn · 12 min
 
 Me llamo means “my name is”. The ending -o points to the speaker. Me llama can mean “he or she calls me”. Soy de introduces your origin. You can leave out yo (I).
 
@@ -20,19 +35,23 @@ Spell a name
 
 The 27 letters are a a, b be, c ce, d de, e e, f efe, g ge, h hache, i i, j jota, k ka, l ele, m eme, n ene, ñ eñe, o o, p pe, q cu, r erre, s ese, t te, u u, v uve, w uve doble, x equis, y ye, z zeta. H is silent. Ñ sounds like ny in canyon. Ch and ll are pairs of letters. Write ¿Y tú? with both signs and an accent.
 
+Say each new phrase twice. Replace a name, place, time or object in three phrases. Explain the rule aloud and complete both checks without looking.
+
 Mi ___ es Pérez.  edad / apellido / nombre de pila
 
 Eñe, u, eñe, o  Ñuño / Ñuno / Nuno
 
-## Read
+## Read · 8 min
 
 Ficha de clase. Nombre, Luz. Apellidos, Pérez Gil. País, México.
 
+Read once for the main idea and once for the supporting words. Paraphrase the message in English, then read it aloud in Spanish and change one detail.
+
 What is the second family name?  Gil / Luz / Pérez
 
-## Listen
+## Listen · 10 min
 
-Play the message in Rumbo. Dictate the target line, then compare it with the key.
+Play the message in Rumbo twice without the transcript. Dictate the target line and compare it with the key. Play the dialogue, shadow one voice, then switch roles and change one detail.
 
 Which surname did you hear?  More / Mira / Mora
 
@@ -42,7 +61,7 @@ Spell the three names from the in-app listening drill.
 
 Listen once, then answer. Where is Ana from?
 
-## Speak
+## Speak · 10 min
 
 Pure vowels
 
@@ -52,6 +71,8 @@ casa, mesa, vino, sol, luna
 
 ¿Cómo se escribe tu apellido?
 
+Record or speak a first answer. Replay and mark one pronunciation or grammar issue; give a second answer with a changed detail.
+
 ### Independent task
 
 Spell your surname aloud, then ask the listener to spell theirs.
@@ -60,7 +81,7 @@ Ask for clarification, give an alternative and confirm the outcome. Respond to t
 
 ¿Con ene o con eñe?
 
-## Practice
+## Practice · 7 min
 
 Hello
 
@@ -74,9 +95,13 @@ Nice to meet you.
 
 What’s your name?
 
-## Write
+Recall all six in Spanish before checking. Correct missed phrases and try them again from memory.
+
+## Write · 8 min
 
 Greet a fellow traveller, give your name and country, then ask about them.
+
+Draft without the model. Revise one detail, add a follow-up question or response to a change, and check verb endings, accents and punctuation.
 
 ## Answer key
 
@@ -133,26 +158,3 @@ Repeat the independent task with a different detail on study days 2, 4, 8, 15, 2
 ### Spelling key
 
 Vega, Peña, Hache
-
-## Full 60-minute session
-
-### Recall · 5 minutes
-Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to greetings & introductions.
-
-### Learn · 12 minutes
-Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Spell a name. The 27 letters are a a, b be, c ce, d de, e e, f efe, g ge, h hache, i i, j jota, k ka, l ele, m eme, n ene, ñ eñe, o o, p pe, q cu, r erre, s ese, t te, u u, v uve, w uve doble, x equis, y ye, z zeta. H is silent. Ñ sounds like ny in canyon. Ch and ll are pairs of letters. Write ¿Y tú? with both signs and an accent.
-
-### Read · 8 minutes
-Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: What is the second family name?
-
-### Listen · 12 minutes
-Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: Which surname did you hear? Dictate “Mi apellido es Mora.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
-
-### Speak · 12 minutes
-Practise pure vowels: Say each vowel without a trailing glide. Keep the final vowel as clear as the first. Listen to “casa, mesa, vino, sol, luna”, imitate the rhythm, then say it without the model. Answer “¿Cómo se escribe tu apellido?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Con ene o con eñe?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
-
-### Practice · 5 minutes
-Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
-
-### Write · 6 minutes
-Greet a fellow traveller, give your name and country, then ask about them. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

@@ -1,8 +1,21 @@
 # Day 09 · A1 · Time & appointments
 
-Rumbo 3.0 · 60-minute route · Original A1/A2 practice
+Rumbo · 60-minute guided lesson · Original A1/A2 practice
 
-## Recall
+## Study route · 60 minutes
+
+| Stage | Minutes | Work |
+| --- | ---: | --- |
+| Recall | 5 | Retrieve earlier phrases and an old task without notes. |
+| Learn | 12 | Study the rule, practise six phrases, change details and check the two questions. |
+| Read | 8 | Read for gist and detail, then paraphrase and read aloud. |
+| Listen | 10 | Hear the message and dialogue, dictate, shadow and switch roles. |
+| Speak | 10 | Record two takes and handle a changed situation. |
+| Practice | 7 | Recall six phrases, correct misses and retest. |
+| Write | 8 | Draft, change a detail, revise and compare. |
+| **Total** | **60** | **Pace is a guide; pause when you need more time.** |
+
+## Recall · 5 min
 
 the bag → el bolso
 
@@ -10,7 +23,9 @@ my wife → mi mujer
 
 How are you? (formal) → ¿Cómo está usted?
 
-## Learn · Read the clock
+Cover the answers. Say each cue aloud, check it and repeat any missed one. Recall the situation from three lessons ago if available.
+
+## Learn · 12 min
 
 Use es la una for one o’clock and son las for other hours. Add y cuarto for quarter past, y media for half past and menos cuarto for quarter to. For an appointment change son las to a las. Ten through twelve are diez, once, doce.
 
@@ -24,19 +39,23 @@ Dates and order
 
 Es la una, son las dos. Use a las for appointments. Days run lunes, martes, miércoles, jueves, viernes, sábado, domingo. Months run enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre. Say el tres de mayo. Ordinals are primero, segundo, tercero, cuarto, quinto, sexto, séptimo, octavo, noveno, décimo. Use primer and tercer before a masculine singular noun.
 
+Say each new phrase twice. Replace a name, place, time or object in three phrases. Explain the rule aloud and complete both checks without looking.
+
 Estudio de nueve ___ once.  en / a / hasta
 
 La cita es el ___ lunes a la una.  primero / primera / primer
 
-## Read
+## Read · 8 min
 
 Biblioteca. Abierta de lunes a viernes de nueve a seis. Los sábados solo hasta las dos. Domingo cerrado.
 
+Read once for the main idea and once for the supporting words. Paraphrase the message in English, then read it aloud in Spanish and change one detail.
+
 When does it close on Saturday?  A las dos / A las seis / A las nueve
 
-## Listen
+## Listen · 10 min
 
-Play the message in Rumbo. Dictate the target line, then compare it with the key.
+Play the message in Rumbo twice without the transcript. Dictate the target line and compare it with the key. Play the dialogue, shadow one voice, then switch roles and change one detail.
 
 When is conversation class?  El jueves / El lunes / El viernes
 
@@ -44,7 +63,7 @@ When is conversation class?  El jueves / El lunes / El viernes
 
 Listen once, then answer. What time does the train leave?
 
-## Speak
+## Speak · 10 min
 
 Linking words
 
@@ -54,6 +73,8 @@ los amigos, un hotel, dos horas
 
 ¿A qué hora estudias español?
 
+Record or speak a first answer. Replay and mark one pronunciation or grammar issue; give a second answer with a changed detail.
+
 ### Independent task
 
 Relay a clinic notice for 1 May at 13.15 on floor three and offer another time.
@@ -62,7 +83,7 @@ Ask for clarification, give an alternative and confirm the outcome. Respond to t
 
 Ese día no abrimos. ¿Le viene bien el martes?
 
-## Practice
+## Practice · 7 min
 
 What time is it?
 
@@ -76,9 +97,13 @@ at a quarter to twelve
 
 At what time?
 
-## Write
+Recall all six in Spanish before checking. Correct missed phrases and try them again from memory.
+
+## Write · 8 min
 
 Tell a friend it is 7.45 and the train leaves at 8.30 in the morning.
+
+Draft without the model. Revise one detail, add a follow-up question or response to a change, and check verb endings, accents and punctuation.
 
 ## Answer key
 
@@ -131,26 +156,3 @@ Son las ocho menos cuarto. El tren sale a las ocho y media de la mañana.
 ### Later review
 
 Repeat the independent task with a different detail on study days 10, 12, 16, 23, 30, 37. After Day 50 use the review queue.
-
-## Full 60-minute session
-
-### Recall · 5 minutes
-Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to time & appointments.
-
-### Learn · 12 minutes
-Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Dates and order. Es la una, son las dos. Use a las for appointments. Days run lunes, martes, miércoles, jueves, viernes, sábado, domingo. Months run enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre. Say el tres de mayo. Ordinals are primero, segundo, tercero, cuarto, quinto, sexto, séptimo, octavo, noveno, décimo. Use primer and tercer before a masculine singular noun.
-
-### Read · 8 minutes
-Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: When does it close on Saturday?
-
-### Listen · 12 minutes
-Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: When is conversation class? Dictate “Los viernes hay conversación de cinco a siete.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
-
-### Speak · 12 minutes
-Practise linking words: Join a final consonant to a following vowel without adding a pause. Say the examples once slowly and once as speech. Listen to “los amigos, un hotel, dos horas”, imitate the rhythm, then say it without the model. Answer “¿A qué hora estudias español?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “Ese día no abrimos. ¿Le viene bien el martes?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
-
-### Practice · 5 minutes
-Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
-
-### Write · 6 minutes
-Tell a friend it is 7.45 and the train leaves at 8.30 in the morning. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

@@ -1,14 +1,29 @@
 # Day 06 · A1 · Family & travel companions
 
-Rumbo 3.0 · 60-minute route · Original A1/A2 practice
+Rumbo · 60-minute guided lesson · Original A1/A2 practice
 
-## Recall
+## Study route · 60 minutes
+
+| Stage | Minutes | Work |
+| --- | ---: | --- |
+| Recall | 5 | Retrieve earlier phrases and an old task without notes. |
+| Learn | 12 | Study the rule, practise six phrases, change details and check the two questions. |
+| Read | 8 | Read for gist and detail, then paraphrase and read aloud. |
+| Listen | 10 | Hear the message and dialogue, dictate, shadow and switch roles. |
+| Speak | 10 | Record two takes and handle a changed situation. |
+| Practice | 7 | Recall six phrases, correct misses and retest. |
+| Write | 8 | Draft, change a detail, revise and compare. |
+| **Total** | **60** | **Pace is a guide; pause when you need more time.** |
+
+## Recall · 5 min
 
 again → otra vez
 
 What does … mean? → ¿Qué significa…?
 
-## Learn · Describe your group
+Cover the answers. Say each cue aloud, check it and repeat any missed one. Recall the situation from three lessons ago if available.
+
+## Learn · 12 min
 
 Tengo means “I have”. Use tiene for another person and tenemos for “we have”. Give age with tener plus a number and años. Somos tres gives the total number of people in your party.
 
@@ -22,19 +37,23 @@ Whose family?
 
 Mi, tu and su take plural -s. Nuestro and vuestro also agree in gender with the possession. Nuestras primas, vuestro padre, vuestras tías. In the Americas ustedes takes su or sus. Clarify with de ella or de ellos.
 
+Say each new phrase twice. Replace a name, place, time or object in three phrases. Explain the rule aloud and complete both checks without looking.
+
 Ana vive con ___ padres.  sus / su / nuestro
 
 Vosotros viajáis con ___ hermanas.  tu / vuestro / vuestras
 
-## Read
+## Read · 8 min
 
 Mi hermano Luis tiene dos hijas. Nuestras sobrinas se llaman Mar y Sara. Su madre se llama Alba.
 
+Read once for the main idea and once for the supporting words. Paraphrase the message in English, then read it aloud in Spanish and change one detail.
+
 Who is the girls’ mother?  Alba / Mar / Sara
 
-## Listen
+## Listen · 10 min
 
-Play the message in Rumbo. Dictate the target line, then compare it with the key.
+Play the message in Rumbo twice without the transcript. Dictate the target line and compare it with the key. Play the dialogue, shadow one voice, then switch roles and change one detail.
 
 Who lives with the grandmother?  Los padres / La hermana / El tío
 
@@ -42,7 +61,7 @@ Who lives with the grandmother?  Los padres / La hermana / El tío
 
 Listen once, then answer. How old is the son?
 
-## Speak
+## Speak · 10 min
 
 N and ñ
 
@@ -52,6 +71,8 @@ niña, mañana, cana, caña
 
 ¿Tienes hermanos o hermanas?
 
+Record or speak a first answer. Replay and mark one pronunciation or grammar issue; give a second answer with a changed detail.
+
 ### Independent task
 
 Introduce two relatives of yours and ask a couple about theirs.
@@ -60,7 +81,7 @@ Ask for clarification, give an alternative and confirm the outcome. Respond to t
 
 ¿Son tus primas o las de él?
 
-## Practice
+## Practice · 7 min
 
 my wife
 
@@ -74,9 +95,13 @@ He or she is nine years old.
 
 I travel with my family.
 
-## Write
+Recall all six in Spanish before checking. Correct missed phrases and try them again from memory.
+
+## Write · 8 min
 
 Introduce your family to a host. Say how many people you are, who is with you and the child’s age.
+
+Draft without the model. Revise one detail, add a follow-up question or response to a change, and check verb endings, accents and punctuation.
 
 ## Answer key
 
@@ -129,26 +154,3 @@ Somos tres. Viajo con mi mujer y mi hijo. Mi hijo tiene nueve años.
 ### Later review
 
 Repeat the independent task with a different detail on study days 7, 9, 13, 20, 27, 34. After Day 50 use the review queue.
-
-## Full 60-minute session
-
-### Recall · 5 minutes
-Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to family & travel companions.
-
-### Learn · 12 minutes
-Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Whose family?. Mi, tu and su take plural -s. Nuestro and vuestro also agree in gender with the possession. Nuestras primas, vuestro padre, vuestras tías. In the Americas ustedes takes su or sus. Clarify with de ella or de ellos.
-
-### Read · 8 minutes
-Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: Who is the girls’ mother?
-
-### Listen · 12 minutes
-Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: Who lives with the grandmother? Dictate “Mis padres y yo vivimos en otra casa, cerca de la escuela.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
-
-### Speak · 12 minutes
-Practise n and ñ: Keep the middle of your tongue raised for ñ. Separate the sounds of n and ñ in the second pair. Listen to “niña, mañana, cana, caña”, imitate the rhythm, then say it without the model. Answer “¿Tienes hermanos o hermanas?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Son tus primas o las de él?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
-
-### Practice · 5 minutes
-Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
-
-### Write · 6 minutes
-Introduce your family to a host. Say how many people you are, who is with you and the child’s age. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

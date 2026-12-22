@@ -1,8 +1,21 @@
 # Day 13 · A1 · At the airport
 
-Rumbo 3.0 · 60-minute route · Original A1/A2 practice
+Rumbo · 60-minute guided lesson · Original A1/A2 practice
 
-## Recall
+## Study route · 60 minutes
+
+| Stage | Minutes | Work |
+| --- | ---: | --- |
+| Recall | 5 | Retrieve earlier phrases and an old task without notes. |
+| Learn | 12 | Study the rule, practise six phrases, change details and check the two questions. |
+| Read | 8 | Read for gist and detail, then paraphrase and read aloud. |
+| Listen | 10 | Hear the message and dialogue, dictate, shadow and switch roles. |
+| Speak | 10 | Record two takes and handle a changed situation. |
+| Practice | 7 | Recall six phrases, correct misses and retest. |
+| Write | 8 | Draft, change a detail, revise and compare. |
+| **Total** | **60** | **Pace is a guide; pause when you need more time.** |
+
+## Recall · 5 min
 
 I play football. → Juego al fútbol.
 
@@ -10,7 +23,9 @@ but → pero
 
 my son → mi hijo
 
-## Learn · Find services and places
+Cover the answers. Say each cue aloud, check it and repeat any missed one. Recall the situation from three lessons ago if available.
+
+## Learn · 12 min
 
 Use hay to ask whether something exists. Use está to locate one specific thing and están for several. ¿Hay un banco? asks if there is a bank. ¿Dónde está el banco? asks where the bank is.
 
@@ -24,19 +39,23 @@ People and places
 
 Use personal a with a specific person, as in busco a Lola, but busco mi maleta. Voy a Madrid, estoy en Madrid, soy de Lima, viajo con Juan, desde el lunes hasta el viernes. A + el becomes al and de + el becomes del.
 
+Say each new phrase twice. Replace a name, place, time or object in three phrases. Explain the rule aloud and complete both checks without looking.
+
 ¿___ dos farmacias aquí?  Está / Están / Hay
 
 Busco ___ Eva ___ el aeropuerto.  de / con / a / en / en / a
 
-## Read
+## Read · 8 min
 
 En la planta baja hay una farmacia y dos bancos. La oficina de información está arriba, junto al ascensor.
 
+Read once for the main idea and once for the supporting words. Paraphrase the message in English, then read it aloud in Spanish and change one detail.
+
 What is upstairs?  La farmacia / Los bancos / Información
 
-## Listen
+## Listen · 10 min
 
-Play the message in Rumbo. Dictate the target line, then compare it with the key.
+Play the message in Rumbo twice without the transcript. Dictate the target line and compare it with the key. Play the dialogue, shadow one voice, then switch roles and change one detail.
 
 Where is lost property?  En la primera planta / Frente a la cafetería / Junto al banco
 
@@ -44,7 +63,7 @@ Where is lost property?  En la primera planta / Frente a la cafetería / Junto a
 
 Listen once, then answer. Which gate is near the toilet?
 
-## Speak
+## Speak · 10 min
 
 Pure vowels
 
@@ -54,6 +73,8 @@ casa, mesa, vino, sol, luna
 
 ¿Dónde está la oficina de información?
 
+Record or speak a first answer. Replay and mark one pronunciation or grammar issue; give a second answer with a changed detail.
+
 ### Independent task
 
 Explain whom you meet, where you come from and your route and dates.
@@ -62,7 +83,7 @@ Ask for clarification, give an alternative and confirm the outcome. Respond to t
 
 ¿Desde cuándo está aquí y hasta qué día se queda?
 
-## Practice
+## Practice · 7 min
 
 the flight
 
@@ -76,9 +97,13 @@ Is there a toilet?
 
 Where is the exit?
 
-## Write
+Recall all six in Spanish before checking. Correct missed phrases and try them again from memory.
+
+## Write · 8 min
 
 Ask whether there is a toilet nearby, where gate nine is and where departures are.
+
+Draft without the model. Revise one detail, add a follow-up question or response to a change, and check verb endings, accents and punctuation.
 
 ## Answer key
 
@@ -131,26 +156,3 @@ Perdón, ¿hay un baño cerca? ¿Dónde está la puerta nueve? ¿Y dónde están
 ### Later review
 
 Repeat the independent task with a different detail on study days 14, 16, 20, 27, 34, 41. After Day 50 use the review queue.
-
-## Full 60-minute session
-
-### Recall · 5 minutes
-Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to at the airport.
-
-### Learn · 12 minutes
-Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: People and places. Use personal a with a specific person, as in busco a Lola, but busco mi maleta. Voy a Madrid, estoy en Madrid, soy de Lima, viajo con Juan, desde el lunes hasta el viernes. A + el becomes al and de + el becomes del.
-
-### Read · 8 minutes
-Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: What is upstairs?
-
-### Listen · 12 minutes
-Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: Where is lost property? Dictate “La oficina de objetos perdidos está en la planta baja, frente a la cafetería.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
-
-### Speak · 12 minutes
-Practise pure vowels: Say each vowel without a trailing glide. Keep the final vowel as clear as the first. Repeat the sentence in one breath. Tap the stressed syllable of each key word. Listen to “casa, mesa, vino, sol, luna”, imitate the rhythm, then say it without the model. Answer “¿Dónde está la oficina de información?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Desde cuándo está aquí y hasta qué día se queda?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
-
-### Practice · 5 minutes
-Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
-
-### Write · 6 minutes
-Ask whether there is a toilet nearby, where gate nine is and where departures are. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

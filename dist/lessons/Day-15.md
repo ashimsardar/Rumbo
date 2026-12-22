@@ -1,8 +1,21 @@
 # Day 15 · A1 · Hotel check-in
 
-Rumbo 3.0 · 60-minute route · Original A1/A2 practice
+Rumbo · 60-minute guided lesson · Original A1/A2 practice
 
-## Recall
+## Study route · 60 minutes
+
+| Stage | Minutes | Work |
+| --- | ---: | --- |
+| Recall | 5 | Retrieve earlier phrases and an old task without notes. |
+| Learn | 12 | Study the rule, practise six phrases, change details and check the two questions. |
+| Read | 8 | Read for gist and detail, then paraphrase and read aloud. |
+| Listen | 10 | Hear the message and dialogue, dictate, shadow and switch roles. |
+| Speak | 10 | Record two takes and handle a changed situation. |
+| Practice | 7 | Recall six phrases, correct misses and retest. |
+| Write | 8 | Draft, change a detail, revise and compare. |
+| **Total** | **60** | **Pace is a guide; pause when you need more time.** |
+
+## Recall · 5 min
 
 turn left → gire a la izquierda
 
@@ -12,7 +25,9 @@ red → rojo, roja
 
 And you? → ¿Y tú?
 
-## Learn · Specify a room
+Cover the answers. Say each cue aloud, check it and repeat any missed one. Recall the situation from three lessons ago if available.
+
+## Learn · 12 min
 
 Use a nombre de before the booking name. Para tres personas gives capacity and para dos noches gives the stay. Con adds a feature and sin leaves one out. Use una for habitación even though it starts with a silent h.
 
@@ -26,19 +41,23 @@ Clothes and colours
 
 Pack una camisa blanca, unos zapatos negros, un vestido rojo, unos pantalones azules and una chaqueta verde. Colours agree in number and often gender. Say una buena habitación, un buen hotel, el hotel es bueno and duermo bien. Bien describes how you do something.
 
+Say each new phrase twice. Replace a name, place, time or object in three phrases. Explain the rule aloud and complete both checks without looking.
+
 ___ habitación tiene una lámpara.  Todas / Muchos / Cada
 
 Es un ___ hotel y dormimos ___.  bien / bueno / bueno / buen / buen / bien
 
-## Read
+## Read · 8 min
 
 Se alquila piso con dos dormitorios, salón, cocina y baño. El dormitorio pequeño tiene un escritorio. El grande tiene balcón.
 
+Read once for the main idea and once for the supporting words. Paraphrase the message in English, then read it aloud in Spanish and change one detail.
+
 Where is the desk?  En el salón / En el balcón / En el dormitorio pequeño
 
-## Listen
+## Listen · 10 min
 
-Play the message in Rumbo. Dictate the target line, then compare it with the key.
+Play the message in Rumbo twice without the transcript. Dictate the target line and compare it with the key. Play the dialogue, shadow one voice, then switch roles and change one detail.
 
 Where is the big table?  En el dormitorio / En el salón / En la cocina
 
@@ -46,7 +65,7 @@ Where is the big table?  En el dormitorio / En el salón / En la cocina
 
 Listen once, then answer. How many nights are booked?
 
-## Speak
+## Speak · 10 min
 
 C, z and s
 
@@ -56,6 +75,8 @@ cena, cine, zapato, sol
 
 ¿Cómo es tu casa?
 
+Record or speak a first answer. Replay and mark one pronunciation or grammar issue; give a second answer with a changed detail.
+
 ### Independent task
 
 Ask for a room and describe two items of clothing left inside.
@@ -64,7 +85,7 @@ Ask for clarification, give an alternative and confirm the outcome. Respond to t
 
 ¿De qué color son los zapatos?
 
-## Practice
+## Practice · 7 min
 
 a double room
 
@@ -78,9 +99,13 @@ in the name of
 
 with a private bathroom
 
-## Write
+Recall all six in Spanish before checking. Correct missed phrases and try them again from memory.
+
+## Write · 8 min
 
 Check in under your surname for four nights. Ask for an extra bed and find out the breakfast time.
+
+Draft without the model. Revise one detail, add a follow-up question or response to a change, and check verb endings, accents and punctuation.
 
 ## Answer key
 
@@ -133,26 +158,3 @@ Tengo una reserva a nombre de Sardar para cuatro noches. Quiero una cama extra, 
 ### Later review
 
 Repeat the independent task with a different detail on study days 16, 18, 22, 29, 36, 43. After Day 50 use the review queue.
-
-## Full 60-minute session
-
-### Recall · 5 minutes
-Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to hotel check-in.
-
-### Learn · 12 minutes
-Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Clothes and colours. Pack una camisa blanca, unos zapatos negros, un vestido rojo, unos pantalones azules and una chaqueta verde. Colours agree in number and often gender. Say una buena habitación, un buen hotel, el hotel es bueno and duermo bien. Bien describes how you do something.
-
-### Read · 8 minutes
-Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: Where is the desk?
-
-### Listen · 12 minutes
-Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: Where is the big table? Dictate “La mesa grande está en la cocina, junto a la ventana.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
-
-### Speak · 12 minutes
-Practise c, z and s: Across Latin America and parts of Spain, c before e or i and z sound like s. Across much of Spain you will hear a th sound. Both are valid. Repeat the sentence in one breath. Tap the stressed syllable of each key word. Listen to “cena, cine, zapato, sol”, imitate the rhythm, then say it without the model. Answer “¿Cómo es tu casa?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿De qué color son los zapatos?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
-
-### Practice · 5 minutes
-Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
-
-### Write · 6 minutes
-Check in under your surname for four nights. Ask for an extra bed and find out the breakfast time. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

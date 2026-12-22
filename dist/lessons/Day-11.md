@@ -1,8 +1,21 @@
 # Day 11 · A1 · Daily routines
 
-Rumbo 3.0 · 60-minute route · Original A1/A2 practice
+Rumbo · 60-minute guided lesson · Original A1/A2 practice
 
-## Recall
+## Study route · 60 minutes
+
+| Stage | Minutes | Work |
+| --- | ---: | --- |
+| Recall | 5 | Retrieve earlier phrases and an old task without notes. |
+| Learn | 12 | Study the rule, practise six phrases, change details and check the two questions. |
+| Read | 8 | Read for gist and detail, then paraphrase and read aloud. |
+| Listen | 10 | Hear the message and dialogue, dictate, shadow and switch roles. |
+| Speak | 10 | Record two takes and handle a changed situation. |
+| Practice | 7 | Recall six phrases, correct misses and retest. |
+| Write | 8 | Draft, change a detail, revise and compare. |
+| **Total** | **60** | **Pace is a guide; pause when you need more time.** |
+
+## Recall · 5 min
 
 with my family → con mi familia
 
@@ -10,7 +23,9 @@ a backpack → una mochila
 
 My number is … → Mi número es…
 
-## Learn · Describe your morning
+Cover the answers. Say each cue aloud, check it and repeat any missed one. Recall the situation from three lessons ago if available.
+
+## Learn · 12 min
 
 For daily actions like levantarse, put the reflexive pronoun before the verb. Me levanto, te levantas and se levanta refer to different people. For “we” use nos levantamos. Use después de plus an infinitive for “after doing”.
 
@@ -24,19 +39,23 @@ Reflexive routines
 
 Me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan. Say me lavo las manos and voy a ducharme. Describe order with primero, después and por último. Habitual time uses a las.
 
+Say each new phrase twice. Replace a name, place, time or object in three phrases. Explain the rule aloud and complete both checks without looking.
+
 Nosotros ___ cepillamos los dientes.  nos / se / os
 
 Nosotros ___ a las siete.  nos despertamos / se despiertan / me despierto
 
-## Read
+## Read · 8 min
 
 Antes de usar la piscina hay que ducharse. Los bañistas deben llevar gorro. En recepción se pueden alquilar toallas, pero cada persona debe traer sus propias zapatillas.
 
+Read once for the main idea and once for the supporting words. Paraphrase the message in English, then read it aloud in Spanish and change one detail.
+
 What can a visitor rent?  Unas zapatillas / Una toalla / Un gorro
 
-## Listen
+## Listen · 10 min
 
-Play the message in Rumbo. Dictate the target line, then compare it with the key.
+Play the message in Rumbo twice without the transcript. Dictate the target line and compare it with the key. Play the dialogue, shadow one voice, then switch roles and change one detail.
 
 What do both do last?  Desayunar / Ducharse / Cepillarse los dientes
 
@@ -44,7 +63,7 @@ What do both do last?  Desayunar / Ducharse / Cepillarse los dientes
 
 Listen once, then answer. What happens immediately before breakfast?
 
-## Speak
+## Speak · 10 min
 
 Pure vowels
 
@@ -54,6 +73,8 @@ casa, mesa, vino, sol, luna
 
 ¿Qué haces antes de salir de casa?
 
+Record or speak a first answer. Replay and mark one pronunciation or grammar issue; give a second answer with a changed detail.
+
 ### Independent task
 
 Narrate a weekday morning and explain one weekend difference.
@@ -62,7 +83,7 @@ Ask for clarification, give an alternative and confirm the outcome. Respond to t
 
 ¿Y el domingo a qué hora te duchas?
 
-## Practice
+## Practice · 7 min
 
 I wake up.
 
@@ -76,9 +97,13 @@ I leave home.
 
 I go to bed.
 
-## Write
+Recall all six in Spanish before checking. Correct missed phrases and try them again from memory.
+
+## Write · 8 min
 
 Describe your routine in order. Include two times and something you do before or after running.
+
+Draft without the model. Revise one detail, add a follow-up question or response to a change, and check verb endings, accents and punctuation.
 
 ## Answer key
 
@@ -131,26 +156,3 @@ Me levanto a las seis. Salgo a correr antes de desayunar. Después de correr, me
 ### Later review
 
 Repeat the independent task with a different detail on study days 12, 14, 18, 25, 32, 39. After Day 50 use the review queue.
-
-## Full 60-minute session
-
-### Recall · 5 minutes
-Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to daily routines.
-
-### Learn · 12 minutes
-Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Reflexive routines. Me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan. Say me lavo las manos and voy a ducharme. Describe order with primero, después and por último. Habitual time uses a las.
-
-### Read · 8 minutes
-Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: What can a visitor rent?
-
-### Listen · 12 minutes
-Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: What do both do last? Dictate “Los dos nos cepillamos los dientes justo antes de salir.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
-
-### Speak · 12 minutes
-Practise pure vowels: Say each vowel without a trailing glide. Keep the final vowel as clear as the first. Repeat the sentence in one breath. Tap the stressed syllable of each key word. Listen to “casa, mesa, vino, sol, luna”, imitate the rhythm, then say it without the model. Answer “¿Qué haces antes de salir de casa?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Y el domingo a qué hora te duchas?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
-
-### Practice · 5 minutes
-Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
-
-### Write · 6 minutes
-Describe your routine in order. Include two times and something you do before or after running. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

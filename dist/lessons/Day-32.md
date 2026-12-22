@@ -1,8 +1,21 @@
 # Day 32 · A2 · Making invitations
 
-Rumbo 3.0 · 60-minute route · Original A1/A2 practice
+Rumbo · 60-minute guided lesson · Original A1/A2 practice
 
-## Recall
+## Study route · 60 minutes
+
+| Stage | Minutes | Work |
+| --- | ---: | --- |
+| Recall | 5 | Retrieve earlier phrases and an old task without notes. |
+| Learn | 12 | Study the rule, practise six phrases, change details and check the two questions. |
+| Read | 8 | Read for gist and detail, then paraphrase and read aloud. |
+| Listen | 10 | Hear the message and dialogue, dictate, shadow and switch roles. |
+| Speak | 10 | Record two takes and handle a changed situation. |
+| Practice | 7 | Recall six phrases, correct misses and retest. |
+| Write | 8 | Draft, change a detail, revise and compare. |
+| **Total** | **60** | **Pace is a guide; pause when you need more time.** |
+
+## Recall · 5 min
 
 today → hoy
 
@@ -16,7 +29,9 @@ I take a shower. → Me ducho.
 
 six, seven → seis, siete
 
-## Learn · Offer an alternative
+Cover the answers. Say each cue aloud, check it and repeat any missed one. Recall the situation from three lessons ago if available.
+
+## Learn · 12 min
 
 ¿Quieres…? plus a verb invites someone. ¿Te apetece…? asks whether they feel like doing something. Use puedo or no puedo for availability. Quedar con alguien means to arrange to meet someone.
 
@@ -30,19 +45,23 @@ Usual plans
 
 Soler + infinitive describes a habit. Suelo, sueles, suele, solemos, soléis, suelen. Me apetece salir or me apetecen unas tapas proposes a plan. Decline politely with es que… and suggest another time.
 
+Say each new phrase twice. Replace a name, place, time or object in three phrases. Explain the rule aloud and complete both checks without looking.
+
 ¿Te ___ unas tapas?  apeteces / apetece / apetecen
 
 Los viernes nosotros ___ cenar fuera.  solimos / suelemos / solemos
 
-## Read
+## Read · 8 min
 
 Hola, Marta. Lo siento, no puedo ir a tu fiesta el viernes porque trabajo hasta tarde. ¿Te viene bien tomar algo el domingo? Si prefieres el lunes, puedo después de las seis. Un abrazo, Julián.
 
+Read once for the main idea and once for the supporting words. Paraphrase the message in English, then read it aloud in Spanish and change one detail.
+
 What is Julián doing on Friday?  Tomando algo con Marta / Organizando la fiesta / Trabajando
 
-## Listen
+## Listen · 10 min
 
-Play the message in Rumbo. Dictate the target line, then compare it with the key.
+Play the message in Rumbo twice without the transcript. Dictate the target line and compare it with the key. Play the dialogue, shadow one voice, then switch roles and change one detail.
 
 What time does the speaker suggest?  El lunes a las siete / El sábado a las siete / El domingo por la tarde
 
@@ -50,7 +69,7 @@ What time does the speaker suggest?  El lunes a las siete / El sábado a las sie
 
 Listen once, then answer. Which day do they agree on?
 
-## Speak
+## Speak · 10 min
 
 B and v
 
@@ -60,6 +79,8 @@ vaso, beso, vivo, beber
 
 ¿Os apetece venir a nuestra fiesta?
 
+Record or speak a first answer. Replay and mark one pronunciation or grammar issue; give a second answer with a changed detail.
+
 ### Independent task
 
 Describe your usual Friday and politely turn down an invitation. Suggest a new plan.
@@ -68,7 +89,7 @@ Ask for clarification, give an alternative and confirm the outcome. Respond to t
 
 ¿Y si vamos el jueves después del trabajo?
 
-## Practice
+## Practice · 7 min
 
 Shall we meet tomorrow?
 
@@ -82,9 +103,13 @@ How about Monday?
 
 Does that work for you?
 
-## Write
+Recall all six in Spanish before checking. Correct missed phrases and try them again from memory.
+
+## Write · 8 min
 
 Decline a Saturday invitation because you work. Propose Sunday at six in the park and ask if that works.
+
+Draft without the model. Revise one detail, add a follow-up question or response to a change, and check verb endings, accents and punctuation.
 
 ## Answer key
 
@@ -137,26 +162,3 @@ Lo siento, el sábado no puedo porque trabajo. ¿Qué tal el domingo? ¿Quedamos
 ### Later review
 
 Repeat the independent task with a different detail on study days 33, 35, 39, 46, 53, 60. After Day 50 use the review queue.
-
-## Full 60-minute session
-
-### Recall · 5 minutes
-Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to making invitations.
-
-### Learn · 12 minutes
-Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Usual plans. Soler + infinitive describes a habit. Suelo, sueles, suele, solemos, soléis, suelen. Me apetece salir or me apetecen unas tapas proposes a plan. Decline politely with es que… and suggest another time.
-
-### Read · 8 minutes
-Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: What is Julián doing on Friday?
-
-### Listen · 12 minutes
-Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: What time does the speaker suggest? Dictate “El sábado voy a estar fuera y el domingo vuelvo muy tarde.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
-
-### Speak · 12 minutes
-Practise b and v: Both letters represent the same sound in standard Spanish. Avoid biting your lip. Listen for the tense ending. Contrast hablo and habló, then repeat your message at normal speed. Listen to “vaso, beso, vivo, beber”, imitate the rhythm, then say it without the model. Answer “¿Os apetece venir a nuestra fiesta?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Y si vamos el jueves después del trabajo?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
-
-### Practice · 5 minutes
-Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
-
-### Write · 6 minutes
-Decline a Saturday invitation because you work. Propose Sunday at six in the park and ask if that works. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

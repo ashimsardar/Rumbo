@@ -1,8 +1,21 @@
 # Day 37 · A2 · Then & now
 
-Rumbo 3.0 · 60-minute route · Original A1/A2 practice
+Rumbo · 60-minute guided lesson · Original A1/A2 practice
 
-## Recall
+## Study route · 60 minutes
+
+| Stage | Minutes | Work |
+| --- | ---: | --- |
+| Recall | 5 | Retrieve earlier phrases and an old task without notes. |
+| Learn | 12 | Study the rule, practise six phrases, change details and check the two questions. |
+| Read | 8 | Read for gist and detail, then paraphrase and read aloud. |
+| Listen | 10 | Hear the message and dialogue, dictate, shadow and switch roles. |
+| Speak | 10 | Record two takes and handle a changed situation. |
+| Practice | 7 | Recall six phrases, correct misses and retest. |
+| Write | 8 | Draft, change a detail, revise and compare. |
+| **Total** | **60** | **Pace is a guide; pause when you need more time.** |
+
+## Recall · 5 min
 
 I wrote a message. → Escribí un mensaje.
 
@@ -16,7 +29,9 @@ a slice of toast → una tostada
 
 It’s one o’clock. → Es la una.
 
-## Learn · Describe past habits
+Cover the answers. Say each cue aloud, check it and repeat any missed one. Recall the situation from three lessons ago if available.
+
+## Learn · 12 min
 
 Use the imperfect for past habits and background. For I or he or she, -ar becomes -aba and -er or -ir becomes -ía. Viajaba means I used to travel. Ir becomes iba, ser becomes era and ver becomes veía.
 
@@ -30,19 +45,23 @@ Background and interruption
 
 For habits and background use hablaba, hablabas, hablaba, hablábamos, hablabais, hablaban and comía, comías, comía, comíamos, comíais, comían. Vivir follows comer. Learn era, iba and veía. Estaba leyendo cuando sonó el teléfono shows an interruption.
 
+Say each new phrase twice. Replace a name, place, time or object in three phrases. Explain the rule aloud and complete both checks without looking.
+
 Antes ___ muchos árboles aquí. Describe the background.  había / habían / estaba
 
 Mientras ___ a casa, de repente ___ el autobús.  volvía / apareció / volví / aparecía / vuelvo / aparecía
 
-## Read
+## Read · 8 min
 
 Antes mi pueblo era pequeño y casi todas las familias trabajaban en el campo. Había un río limpio y muchos árboles. Hace cinco años abrieron una carretera. Ahora hay más tiendas y autobuses, pero ya no se puede nadar en el río.
 
+Read once for the main idea and once for the supporting words. Paraphrase the message in English, then read it aloud in Spanish and change one detail.
+
 What is no longer possible?  Comprar en el pueblo / Viajar en autobús / Nadar en el río
 
-## Listen
+## Listen · 10 min
 
-Play the message in Rumbo. Dictate the target line, then compare it with the key.
+Play the message in Rumbo twice without the transcript. Dictate the target line and compare it with the key. Play the dialogue, shadow one voice, then switch roles and change one detail.
 
 What happened two years ago?  Abrieron un colegio / Se perdió el perro / Hubo un incendio
 
@@ -50,7 +69,7 @@ What happened two years ago?  Abrieron un colegio / Se perdió el perro / Hubo u
 
 Listen once, then answer. How did the speaker travel as a child?
 
-## Speak
+## Speak · 10 min
 
 N and ñ
 
@@ -60,6 +79,8 @@ niña, mañana, cana, caña
 
 ¿Cómo ha cambiado tu barrio desde tu infancia?
 
+Record or speak a first answer. Replay and mark one pronunciation or grammar issue; give a second answer with a changed detail.
+
 ### Independent task
 
 Describe a childhood routine. Set a scene in progress, then interrupt it with a completed event.
@@ -68,7 +89,7 @@ Ask for clarification, give an alternative and confirm the outcome. Respond to t
 
 ¿Qué estabas haciendo cuando te llamaron?
 
-## Practice
+## Practice · 7 min
 
 before or in the past
 
@@ -82,9 +103,13 @@ I used to walk there.
 
 now
 
-## Write
+Recall all six in Spanish before checking. Correct missed phrases and try them again from memory.
+
+## Write · 8 min
 
 Contrast two past habits with a completed trip last year and the way you travel now. You can invent the details.
+
+Draft without the model. Revise one detail, add a follow-up question or response to a change, and check verb endings, accents and punctuation.
 
 ## Answer key
 
@@ -137,26 +162,3 @@ Antes vivía cerca de la estación e iba en tren todos los veranos. El año pasa
 ### Later review
 
 Repeat the independent task with a different detail on study days 38, 40, 44, 51, 58, 65. After Day 50 use the review queue.
-
-## Full 60-minute session
-
-### Recall · 5 minutes
-Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to then & now.
-
-### Learn · 12 minutes
-Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Background and interruption. For habits and background use hablaba, hablabas, hablaba, hablábamos, hablabais, hablaban and comía, comías, comía, comíamos, comíais, comían. Vivir follows comer. Learn era, iba and veía. Estaba leyendo cuando sonó el teléfono shows an interruption.
-
-### Read · 8 minutes
-Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: What is no longer possible?
-
-### Listen · 12 minutes
-Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: What happened two years ago? Dictate “Ahora los vecinos plantan árboles nuevos y los alumnos del colegio ayudan todos los viernes por la mañana.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
-
-### Speak · 12 minutes
-Practise n and ñ: Keep the middle of your tongue raised for ñ. Separate the sounds of n and ñ in the second pair. Listen for the tense ending. Contrast hablo and habló, then repeat your message at normal speed. Listen to “niña, mañana, cana, caña”, imitate the rhythm, then say it without the model. Answer “¿Cómo ha cambiado tu barrio desde tu infancia?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Qué estabas haciendo cuando te llamaron?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
-
-### Practice · 5 minutes
-Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
-
-### Write · 6 minutes
-Contrast two past habits with a completed trip last year and the way you travel now. You can invent the details. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

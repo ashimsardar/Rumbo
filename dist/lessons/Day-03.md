@@ -1,12 +1,27 @@
 # Day 03 · A1 · When you don’t understand
 
-Rumbo 3.0 · 60-minute route · Original A1/A2 practice
+Rumbo · 60-minute guided lesson · Original A1/A2 practice
 
-## Recall
+## Study route · 60 minutes
+
+| Stage | Minutes | Work |
+| --- | ---: | --- |
+| Recall | 5 | Retrieve earlier phrases and an old task without notes. |
+| Learn | 12 | Study the rule, practise six phrases, change details and check the two questions. |
+| Read | 8 | Read for gist and detail, then paraphrase and read aloud. |
+| Listen | 10 | Hear the message and dialogue, dictate, shadow and switch roles. |
+| Speak | 10 | Record two takes and handle a changed situation. |
+| Practice | 7 | Recall six phrases, correct misses and retest. |
+| Write | 8 | Draft, change a detail, revise and compare. |
+| **Total** | **60** | **Pace is a guide; pause when you need more time.** |
+
+## Recall · 5 min
 
 Good afternoon. → Buenas tardes.
 
-## Learn · Keep a conversation going
+Cover the answers. Say each cue aloud, check it and repeat any missed one. Recall the situation from three lessons ago if available.
+
+## Learn · 12 min
 
 Put no directly before a verb to make it negative. Entiendo means “I understand”. With puede, the next verb stays in its dictionary form, as in puede repetir. Add por favor to soften a request.
 
@@ -20,19 +35,23 @@ School supplies
 
 G in gato stays hard in guitarra and guerra. The u is heard in pingüino. G in gente sounds like j in José. Ask for un lápiz, una goma, un cuaderno or unas tijeras. Use ¿Puede repetirlo más despacio? to repair a misunderstanding.
 
+Say each new phrase twice. Replace a name, place, time or object in three phrases. Explain the rule aloud and complete both checks without looking.
+
 ¿Cómo se ___ estas palabras?  digo / dicen / dice
 
 Which u is pronounced?  guitarra / pingüino / guerra
 
-## Read
+## Read · 8 min
 
 Clase de español. Trae un lápiz, un cuaderno y el libro azul. No necesitas un diccionario.
 
+Read once for the main idea and once for the supporting words. Paraphrase the message in English, then read it aloud in Spanish and change one detail.
+
 What can you leave at home?  El lápiz / El diccionario / El libro
 
-## Listen
+## Listen · 10 min
 
-Play the message in Rumbo. Dictate the target line, then compare it with the key.
+Play the message in Rumbo twice without the transcript. Dictate the target line and compare it with the key. Play the dialogue, shadow one voice, then switch roles and change one detail.
 
 What happens first?  Hablar / Escuchar / Escribir
 
@@ -40,7 +59,7 @@ What happens first?  Hablar / Escuchar / Escribir
 
 Listen once, then answer. Which word means exit?
 
-## Speak
+## Speak · 10 min
 
 The single r and rr
 
@@ -50,6 +69,8 @@ pero, perro, caro, carro, Roma
 
 ¿Entiendes la palabra «cuaderno»?
 
+Record or speak a first answer. Replay and mark one pronunciation or grammar issue; give a second answer with a changed detail.
+
 ### Independent task
 
 Borrow two classroom items and ask the teacher to repeat a page number.
@@ -58,7 +79,7 @@ Ask for clarification, give an alternative and confirm the outcome. Respond to t
 
 Solo hay bolígrafos. ¿Te sirve uno?
 
-## Practice
+## Practice · 7 min
 
 I don’t understand.
 
@@ -72,9 +93,13 @@ I speak a little Spanish.
 
 Now I understand.
 
-## Write
+Recall all six in Spanish before checking. Correct missed phrases and try them again from memory.
+
+## Write · 8 min
 
 Explain how much Spanish you speak. Ask the other person to repeat more slowly and thank them.
+
+Draft without the model. Revise one detail, add a follow-up question or response to a change, and check verb endings, accents and punctuation.
 
 ## Answer key
 
@@ -127,26 +152,3 @@ Hablo un poco de español. ¿Puede repetir más despacio, por favor? Gracias.
 ### Later review
 
 Repeat the independent task with a different detail on study days 4, 6, 10, 17, 24, 31. After Day 50 use the review queue.
-
-## Full 60-minute session
-
-### Recall · 5 minutes
-Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to when you don’t understand.
-
-### Learn · 12 minutes
-Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: School supplies. G in gato stays hard in guitarra and guerra. The u is heard in pingüino. G in gente sounds like j in José. Ask for un lápiz, una goma, un cuaderno or unas tijeras. Use ¿Puede repetirlo más despacio? to repair a misunderstanding.
-
-### Read · 8 minutes
-Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: What can you leave at home?
-
-### Listen · 12 minutes
-Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: What happens first? Dictate “Primero escuchamos y después escribimos tres palabras en el cuaderno.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
-
-### Speak · 12 minutes
-Practise the single r and rr: Touch the ridge behind the upper teeth once in pero. Allow several taps in perro. Initial r also has the stronger sound. Listen to “pero, perro, caro, carro, Roma”, imitate the rhythm, then say it without the model. Answer “¿Entiendes la palabra «cuaderno»?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “Solo hay bolígrafos. ¿Te sirve uno?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
-
-### Practice · 5 minutes
-Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
-
-### Write · 6 minutes
-Explain how much Spanish you speak. Ask the other person to repeat more slowly and thank them. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

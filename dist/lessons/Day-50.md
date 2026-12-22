@@ -1,8 +1,21 @@
 # Day 50 · A2 · A2 oral rehearsal
 
-Rumbo 3.0 · 60-minute route · Original A1/A2 practice
+Rumbo · 60-minute guided lesson · Original A1/A2 practice
 
-## Timed review · Use this instead of the optional seven steps below
+## Study route · 60 minutes
+
+| Stage | Minutes | Work |
+| --- | ---: | --- |
+| Recall | 5 | Retrieve earlier phrases and an old task without notes. |
+| Learn | 12 | Study the rule, practise six phrases, change details and check the two questions. |
+| Read | 8 | Read for gist and detail, then paraphrase and read aloud. |
+| Listen | 10 | Hear the message and dialogue, dictate, shadow and switch roles. |
+| Speak | 10 | Record two takes and handle a changed situation. |
+| Practice | 7 | Recall six phrases, correct misses and retest. |
+| Write | 8 | Draft, change a detail, revise and compare. |
+| **Total** | **60** | **Pace is a guide; pause when you need more time.** |
+
+## Optional timed simulation · 30 minutes in addition to the guided lesson
 
 12 min · Prepare las tres tareas. Anote solo palabras clave.
 
@@ -20,7 +33,7 @@ Notas de preparación
 
 ![Practice scene](cafe.jpg)
 
-## Recall
+## Recall · 5 min
 
 the delay → el retraso
 
@@ -34,7 +47,9 @@ the platform → el andén
 
 nuts → los frutos secos
 
-## Learn · Bring the whole trip together
+Cover the answers. Say each cue aloud, check it and repeat any missed one. Recall the situation from three lessons ago if available.
+
+## Learn · 12 min
 
 Try the dialogue with the text hidden. Retell it in the past, then change the destination, time and price. For your final message, plan three paragraphs around what happened, where you are and what you intend to do. Keep each verb in its own time frame.
 
@@ -48,19 +63,23 @@ A2 oral rehearsal
 
 Practise a timed topic, description and interaction. Use location, appearance, visible action and one plausible explanation. Confirm a changed proposal before finishing.
 
+Say each new phrase twice. Replace a name, place, time or object in three phrases. Explain the rule aloud and complete both checks without looking.
+
 He perdido el tren. ___ voy a llegar tarde.  Antes de / Por eso / Porque de
 
 Veo a dos personas que llevan maletas. ¿Qué describe una acción visible?  Llevan maletas / Han perdido el tren / Son primos
 
-## Read
+## Read · 8 min
 
 Hola, Sara. El tren que quería tomar esta mañana se ha cancelado. He conseguido un billete para el siguiente, que sale a las doce y llega a las dos y media. No necesitas venir a la estación. Voy directamente al restaurante donde comimos el verano pasado. ¿Puedes pedir una mesa para las tres? Nos vemos allí. Leo.
 
+Read once for the main idea and once for the supporting words. Paraphrase the message in English, then read it aloud in Spanish and change one detail.
+
 What should Sara do?  Comprar un billete / Reservar una mesa / Esperar en la estación
 
-## Listen
+## Listen · 10 min
 
-Play the message in Rumbo. Dictate the target line, then compare it with the key.
+Play the message in Rumbo twice without the transcript. Dictate the target line and compare it with the key. Play the dialogue, shadow one voice, then switch roles and change one detail.
 
 What stays the same?  El tamaño / Las vistas / El precio
 
@@ -68,7 +87,7 @@ What stays the same?  El tamaño / Las vistas / El precio
 
 Listen once, then answer. What are the new departure time, track and fee?
 
-## Speak
+## Speak · 10 min
 
 Question melody
 
@@ -78,6 +97,8 @@ Vamos al cine. ¿Vamos al cine? ¿Cuándo vamos?
 
 ¿Acepta el cambio o prefiere otra opción? Explique su decisión.
 
+Record or speak a first answer. Replay and mark one pronunciation or grammar issue; give a second answer with a changed detail.
+
 ### Independent task
 
 Describe a café scene and order a meal. Identify two things to improve.
@@ -86,7 +107,7 @@ Ask for clarification, give an alternative and confirm the outcome. Respond to t
 
 Se ha terminado la sopa. ¿Le traigo otra cosa?
 
-## Practice
+## Practice · 7 min
 
 on arrival
 
@@ -100,9 +121,13 @@ see you there
 
 Have a good trip!
 
-## Write
+Recall all six in Spanish before checking. Correct missed phrases and try them again from memory.
+
+## Write · 8 min
 
 Write 60–80 words to a friend in Málaga. Explain yesterday’s activity and today’s missed train. Include the new departure, cost and arrival. Suggest a meeting point, a meal and a backup plan if it rains. End with a question.
+
+Draft without the model. Revise one detail, add a follow-up question or response to a change, and check verb endings, accents and punctuation.
 
 ## Answer key
 
@@ -159,26 +184,3 @@ Repeat the independent task with a different detail on study days 51, 53, 57, 64
 ## Timed review key
 
 Check for a coherent past event, two visible actions and one inference. Did you ask two questions, respond to a change and confirm the final agreement?
-
-## Full 60-minute session
-
-### Recall · 5 minutes
-Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to a2 oral rehearsal.
-
-### Learn · 12 minutes
-Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: A2 oral rehearsal. Practise a timed topic, description and interaction. Use location, appearance, visible action and one plausible explanation. Confirm a changed proposal before finishing.
-
-### Read · 8 minutes
-Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: What should Sara do?
-
-### Listen · 12 minutes
-Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: What stays the same? Dictate “Si está de acuerdo, llámenos antes de las seis para confirmar el cambio.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
-
-### Speak · 12 minutes
-Practise question melody: Compare an invitation with a statement. Let the voice rise naturally in the yes or no question. Stress the question word in the final example. Record a first take, mark phrase boundaries and repeat at conversation speed. Compare stress and pauses. Listen to “Vamos al cine. ¿Vamos al cine? ¿Cuándo vamos?”, imitate the rhythm, then say it without the model. Answer “¿Acepta el cambio o prefiere otra opción? Explique su decisión.” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “Se ha terminado la sopa. ¿Le traigo otra cosa?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
-
-### Practice · 5 minutes
-Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
-
-### Write · 6 minutes
-Write 60–80 words to a friend in Málaga. Explain yesterday’s activity and today’s missed train. Include the new departure, cost and arrival. Suggest a meeting point, a meal and a backup plan if it rains. End with a question. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

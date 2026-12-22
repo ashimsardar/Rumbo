@@ -1,8 +1,21 @@
 # Day 21 · A2 · Likes & dislikes
 
-Rumbo 3.0 · 60-minute route · Original A1/A2 practice
+Rumbo · 60-minute guided lesson · Original A1/A2 practice
 
-## Recall
+## Study route · 60 minutes
+
+| Stage | Minutes | Work |
+| --- | ---: | --- |
+| Recall | 5 | Retrieve earlier phrases and an old task without notes. |
+| Learn | 12 | Study the rule, practise six phrases, change details and check the two questions. |
+| Read | 8 | Read for gist and detail, then paraphrase and read aloud. |
+| Listen | 10 | Hear the message and dialogue, dictate, shadow and switch roles. |
+| Speak | 10 | Record two takes and handle a changed situation. |
+| Practice | 7 | Recall six phrases, correct misses and retest. |
+| Write | 8 | Draft, change a detail, revise and compare. |
+| **Total** | **60** | **Pace is a guide; pause when you need more time.** |
+
+## Recall · 5 min
 
 then → luego
 
@@ -12,7 +25,9 @@ cross the street → cruce la calle
 
 I also speak English. → También hablo inglés.
 
-## Learn · Talk about taste
+Cover the answers. Say each cue aloud, check it and repeat any missed one. Recall the situation from three lessons ago if available.
+
+## Learn · 12 min
 
 Think of gustar as “to be pleasing”. Use me gusta with one thing or an activity and me gustan with plural things. Te gusta asks about the listener. Use nos gusta for a shared preference.
 
@@ -26,19 +41,23 @@ Interests and difficulties
 
 With gustar, interesar and costar the thing controls agreement. A mí me interesa el arte. A ti te interesan los viajes. A Luis le cuesta hablar. Nos cuestan los verbos. ¿Qué te pasa? asks what is wrong. Answer no me pasa nada.
 
+Say each new phrase twice. Replace a name, place, time or object in three phrases. Explain the rule aloud and complete both checks without looking.
+
 No me gusta el té. A mí ___.  tampoco / muy / también
 
 A Julia ___ aprender, pero ___ los acentos.  le cuestan / le interesa / la cuesta / las interesan / le cuesta / le interesan
 
-## Read
+## Read · 8 min
 
 A Leo le encanta nadar. A Sara también, pero ella prefiere la piscina. Leo siempre va al mar.
 
+Read once for the main idea and once for the supporting words. Paraphrase the message in English, then read it aloud in Spanish and change one detail.
+
 What do both people like?  El mar / Nadar / La piscina
 
-## Listen
+## Listen · 10 min
 
-Play the message in Rumbo. Dictate the target line, then compare it with the key.
+Play the message in Rumbo twice without the transcript. Dictate the target line and compare it with the key. Play the dialogue, shadow one voice, then switch roles and change one detail.
 
 What do the siblings both do?  Cantar / Bailar / Tocar la guitarra
 
@@ -46,7 +65,7 @@ What do the siblings both do?  Cantar / Bailar / Tocar la guitarra
 
 Listen once, then answer. What do they decide to order?
 
-## Speak
+## Speak · 10 min
 
 Stress
 
@@ -56,6 +75,8 @@ hablo, habló, trabajo, trabajó
 
 No me gusta cocinar. ¿Y a ti?
 
+Record or speak a first answer. Replay and mark one pronunciation or grammar issue; give a second answer with a changed detail.
+
 ### Independent task
 
 Explain two interests and a difficulty. Ask a classmate what is wrong.
@@ -64,7 +85,7 @@ Ask for clarification, give an alternative and confirm the outcome. Respond to t
 
 A mí tampoco me gusta estudiar solo. ¿Qué propones?
 
-## Practice
+## Practice · 7 min
 
 I like fish.
 
@@ -78,9 +99,13 @@ Do you like rice?
 
 Me too.
 
-## Write
+Recall all six in Spanish before checking. Correct missed phrases and try them again from memory.
+
+## Write · 8 min
 
 Say you like rice and vegetables, love travelling and dislike coffee. Ask a friend about fish.
+
+Draft without the model. Revise one detail, add a follow-up question or response to a change, and check verb endings, accents and punctuation.
 
 ## Answer key
 
@@ -133,26 +158,3 @@ Me gusta el arroz y me gustan las verduras. Me encanta viajar. No me gusta el ca
 ### Later review
 
 Repeat the independent task with a different detail on study days 22, 24, 28, 35, 42, 49. After Day 50 use the review queue.
-
-## Full 60-minute session
-
-### Recall · 5 minutes
-Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to likes & dislikes.
-
-### Learn · 12 minutes
-Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Interests and difficulties. With gustar, interesar and costar the thing controls agreement. A mí me interesa el arte. A ti te interesan los viajes. A Luis le cuesta hablar. Nos cuestan los verbos. ¿Qué te pasa? asks what is wrong. Answer no me pasa nada.
-
-### Read · 8 minutes
-Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: What do both people like?
-
-### Listen · 12 minutes
-Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: What do the siblings both do? Dictate “Me gusta escuchar música y tocar la guitarra.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
-
-### Speak · 12 minutes
-Practise stress: Tap once on the strong syllable. In these forms the stress travels from the first syllable to the last. Link a final consonant to the following vowel, as in en_el. Contrast the careful and linked versions. Listen to “hablo, habló, trabajo, trabajó”, imitate the rhythm, then say it without the model. Answer “No me gusta cocinar. ¿Y a ti?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “A mí tampoco me gusta estudiar solo. ¿Qué propones?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
-
-### Practice · 5 minutes
-Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
-
-### Write · 6 minutes
-Say you like rice and vegetables, love travelling and dislike coffee. Ask a friend about fish. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

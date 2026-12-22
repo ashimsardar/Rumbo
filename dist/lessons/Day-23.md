@@ -1,8 +1,21 @@
 # Day 23 · A2 · Prices & bigger numbers
 
-Rumbo 3.0 · 60-minute route · Original A1/A2 practice
+Rumbo · 60-minute guided lesson · Original A1/A2 practice
 
-## Recall
+## Study route · 60 minutes
+
+| Stage | Minutes | Work |
+| --- | ---: | --- |
+| Recall | 5 | Retrieve earlier phrases and an old task without notes. |
+| Learn | 12 | Study the rule, practise six phrases, change details and check the two questions. |
+| Read | 8 | Read for gist and detail, then paraphrase and read aloud. |
+| Listen | 10 | Hear the message and dialogue, dictate, shadow and switch roles. |
+| Speak | 10 | Record two takes and handle a changed situation. |
+| Practice | 7 | Recall six phrases, correct misses and retest. |
+| Write | 8 | Draft, change a detail, revise and compare. |
+| **Total** | **60** | **Pace is a guide; pause when you need more time.** |
+
+## Recall · 5 min
 
 shellfish → el marisco
 
@@ -14,7 +27,9 @@ At what time? → ¿A qué hora?
 
 See you later. → Hasta luego.
 
-## Learn · Read a price tag
+Cover the answers. Say each cue aloud, check it and repeat any missed one. Recall the situation from three lessons ago if available.
+
+## Learn · 12 min
 
 After doce come trece, catorce, quince, dieciséis, diecisiete, dieciocho and diecinueve. Join twenty to units in one word, as in veinticinco. From 31 use y, as in treinta y dos. Cuesta becomes cuestan for several items.
 
@@ -28,19 +43,23 @@ Exchange and rates
 
 Por introduces an exchange or a rate, as in pago diez por el libro and dos euros por hora. Para identifies the recipient or purpose. Es para mi madre. A deadline uses para el lunes. Learn cajero, saldo, cambio and recibo.
 
+Say each new phrase twice. Replace a name, place, time or object in three phrases. Explain the rule aloud and complete both checks without looking.
+
 El alquiler cuesta ___ veinte euros.  ciento / cien / una cien
 
 Doy treinta euros ___ dos entradas ___ mis padres.  para / para / por / para / para / por
 
-## Read
+## Read · 8 min
 
 Banco Plaza. Los ingresos se hacen en la caja de nueve a dos. Para sacar dinero puede usar el cajero a cualquier hora. No hay comisión para clientes.
 
+Read once for the main idea and once for the supporting words. Paraphrase the message in English, then read it aloud in Spanish and change one detail.
+
 Which service is always available?  Ingresar en caja / Sacar dinero / Hablar con el director
 
-## Listen
+## Listen · 10 min
 
-Play the message in Rumbo. Dictate the target line, then compare it with the key.
+Play the message in Rumbo twice without the transcript. Dictate the target line and compare it with the key. Play the dialogue, shadow one voice, then switch roles and change one detail.
 
 How much remained?  Ciento veinte euros / Cien euros / Ochenta euros
 
@@ -48,7 +67,7 @@ How much remained?  Ciento veinte euros / Cien euros / Ochenta euros
 
 Listen once, then answer. How much are the two small bags together?
 
-## Speak
+## Speak · 10 min
 
 N and ñ
 
@@ -58,6 +77,8 @@ niña, mañana, cana, caña
 
 ¿Prefiere pagar en efectivo o con tarjeta? ¿Por qué?
 
+Record or speak a first answer. Replay and mark one pronunciation or grammar issue; give a second answer with a changed detail.
+
 ### Independent task
 
 Ask a bank for change and a receipt. Explain the rate, purchase and recipient.
@@ -66,7 +87,7 @@ Ask for clarification, give an alternative and confirm the outcome. Respond to t
 
 No quedan billetes pequeños. ¿Le sirven monedas?
 
-## Practice
+## Practice · 7 min
 
 twenty, thirty
 
@@ -80,9 +101,13 @@ one hundred
 
 How much are they?
 
-## Write
+Recall all six in Spanish before checking. Correct missed phrases and try them again from memory.
+
+## Write · 8 min
 
 Ask how much two bags cost. Say one costs €23, the other €32, and give the total in words.
+
+Draft without the model. Revise one detail, add a follow-up question or response to a change, and check verb endings, accents and punctuation.
 
 ## Answer key
 
@@ -135,26 +160,3 @@ cien — one hundred
 ### Later review
 
 Repeat the independent task with a different detail on study days 24, 26, 30, 37, 44, 51. After Day 50 use the review queue.
-
-## Full 60-minute session
-
-### Recall · 5 minutes
-Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to prices & bigger numbers.
-
-### Learn · 12 minutes
-Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Exchange and rates. Por introduces an exchange or a rate, as in pago diez por el libro and dos euros por hora. Para identifies the recipient or purpose. Es para mi madre. A deadline uses para el lunes. Learn cajero, saldo, cambio and recibo.
-
-### Read · 8 minutes
-Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: Which service is always available?
-
-### Listen · 12 minutes
-Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: How much remained? Dictate “Gasté ochenta en el supermercado y veinte en el autobús.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
-
-### Speak · 12 minutes
-Practise n and ñ: Keep the middle of your tongue raised for ñ. Separate the sounds of n and ñ in the second pair. Link a final consonant to the following vowel, as in en_el. Contrast the careful and linked versions. Listen to “niña, mañana, cana, caña”, imitate the rhythm, then say it without the model. Answer “¿Prefiere pagar en efectivo o con tarjeta? ¿Por qué?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “No quedan billetes pequeños. ¿Le sirven monedas?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
-
-### Practice · 5 minutes
-Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
-
-### Write · 6 minutes
-Ask how much two bags cost. Say one costs €23, the other €32, and give the total in words. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

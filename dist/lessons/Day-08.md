@@ -1,8 +1,21 @@
 # Day 08 · A1 · Objects & descriptions
 
-Rumbo 3.0 · 60-minute route · Original A1/A2 practice
+Rumbo · 60-minute guided lesson · Original A1/A2 practice
 
-## Recall
+## Study route · 60 minutes
+
+| Stage | Minutes | Work |
+| --- | ---: | --- |
+| Recall | 5 | Retrieve earlier phrases and an old task without notes. |
+| Learn | 12 | Study the rule, practise six phrases, change details and check the two questions. |
+| Read | 8 | Read for gist and detail, then paraphrase and read aloud. |
+| Listen | 10 | Hear the message and dialogue, dictate, shadow and switch roles. |
+| Speak | 10 | Record two takes and handle a changed situation. |
+| Practice | 7 | Recall six phrases, correct misses and retest. |
+| Write | 8 | Draft, change a detail, revise and compare. |
+| **Total** | **60** | **Pace is a guide; pause when you need more time.** |
+
+## Recall · 5 min
 
 I live in Bengaluru. → Vivo en Bengaluru.
 
@@ -10,7 +23,9 @@ Thank you for your help. → Gracias por su ayuda.
 
 I’m from India. → Soy de la India.
 
-## Learn · Make words agree
+Cover the answers. Say each cue aloud, check it and repeat any missed one. Recall the situation from three lessons ago if available.
+
+## Learn · 12 min
 
 Learn nouns with their articles. El and la mean “the”, un and una mean “a”. An adjective often follows the noun and agrees with it. Un bolso rojo becomes una maleta roja. In the plural, say las maletas rojas.
 
@@ -24,19 +39,23 @@ Plural spelling
 
 Introduce an object with un or una. Refer back with el or la. Add -s after an unstressed vowel, -es after most consonants and change z to c in luces and lápices. Learn el problema, el día, la mano, la foto. Adjectives usually agree. Ll and y sound alike in many regions.
 
+Say each new phrase twice. Replace a name, place, time or object in three phrases. Explain the rule aloud and complete both checks without looking.
+
 Mis hermanas son ___.  altas / altos / alto
 
 Tengo un lápiz. Aquí están ___ nuevos.  las lápizes / los lápiz / los lápices
 
-## Read
+## Read · 8 min
 
 Busco a Elena. Es baja, tiene los ojos verdes y lleva gafas. Su amiga lleva una chaqueta verde.
 
+Read once for the main idea and once for the supporting words. Paraphrase the message in English, then read it aloud in Spanish and change one detail.
+
 What is green on Elena?  Las gafas / Los ojos / La chaqueta
 
-## Listen
+## Listen · 10 min
 
-Play the message in Rumbo. Dictate the target line, then compare it with the key.
+Play the message in Rumbo twice without the transcript. Dictate the target line and compare it with the key. Play the dialogue, shadow one voice, then switch roles and change one detail.
 
 What is red?  La camisa / El pelo / El sombrero
 
@@ -44,7 +63,7 @@ What is red?  La camisa / El pelo / El sombrero
 
 Listen once, then answer. What colour is the suitcase?
 
-## Speak
+## Speak · 10 min
 
 G and gu
 
@@ -54,6 +73,8 @@ gente, guitarra, guerra, pingüino
 
 ¿Cómo es tu mejor amigo?
 
+Record or speak a first answer. Replay and mark one pronunciation or grammar issue; give a second answer with a changed detail.
+
 ### Independent task
 
 Describe two objects, then ask for those same objects in the plural.
@@ -62,7 +83,7 @@ Ask for clarification, give an alternative and confirm the outcome. Respond to t
 
 ¿Y las fotos pequeñas?
 
-## Practice
+## Practice · 7 min
 
 the suitcase
 
@@ -76,9 +97,13 @@ black
 
 big, small (masculine)
 
-## Write
+Recall all six in Spanish before checking. Correct missed phrases and try them again from memory.
+
+## Write · 8 min
 
 Describe a big black suitcase and two small red backpacks. Use tengo once.
+
+Draft without the model. Revise one detail, add a follow-up question or response to a change, and check verb endings, accents and punctuation.
 
 ## Answer key
 
@@ -131,26 +156,3 @@ Tengo una maleta negra y grande y dos mochilas rojas y pequeñas.
 ### Later review
 
 Repeat the independent task with a different detail on study days 9, 11, 15, 22, 29, 36. After Day 50 use the review queue.
-
-## Full 60-minute session
-
-### Recall · 5 minutes
-Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to objects & descriptions.
-
-### Learn · 12 minutes
-Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Plural spelling. Introduce an object with un or una. Refer back with el or la. Add -s after an unstressed vowel, -es after most consonants and change z to c in luces and lápices. Learn el problema, el día, la mano, la foto. Adjectives usually agree. Ll and y sound alike in many regions.
-
-### Read · 8 minutes
-Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: What is green on Elena?
-
-### Listen · 12 minutes
-Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: What is red? Dictate “Hoy lleva una camisa blanca y un sombrero rojo.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
-
-### Speak · 12 minutes
-Practise g and gu: Before e or i, g can sound like j. In gue and gui, u is silent. In güe and güi the dots tell you to pronounce u. Listen to “gente, guitarra, guerra, pingüino”, imitate the rhythm, then say it without the model. Answer “¿Cómo es tu mejor amigo?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Y las fotos pequeñas?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
-
-### Practice · 5 minutes
-Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
-
-### Write · 6 minutes
-Describe a big black suitcase and two small red backpacks. Use tengo once. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

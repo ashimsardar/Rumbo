@@ -1,8 +1,21 @@
 # Day 49 · A2 · A2 writing lab
 
-Rumbo 3.0 · 60-minute route · Original A1/A2 practice
+Rumbo · 60-minute guided lesson · Original A1/A2 practice
 
-## Timed review · Use this instead of the optional seven steps below
+## Study route · 60 minutes
+
+| Stage | Minutes | Work |
+| --- | ---: | --- |
+| Recall | 5 | Retrieve earlier phrases and an old task without notes. |
+| Learn | 12 | Study the rule, practise six phrases, change details and check the two questions. |
+| Read | 8 | Read for gist and detail, then paraphrase and read aloud. |
+| Listen | 10 | Hear the message and dialogue, dictate, shadow and switch roles. |
+| Speak | 10 | Record two takes and handle a changed situation. |
+| Practice | 7 | Recall six phrases, correct misses and retest. |
+| Write | 8 | Draft, change a detail, revise and compare. |
+| **Total** | **60** | **Pace is a guide; pause when you need more time.** |
+
+## Optional timed simulation · 30 minutes in addition to the guided lesson
 
 18 min · Conteste con 60–70 palabras.
 
@@ -18,7 +31,7 @@ Salude, cuente una novedad, recomiende un hotel, explique el camino y acepte o c
 
 Esquema para 70–80 palabras. Cuente un cambio de trabajo o describa su barrio ideal. Indique tres ideas, tiempos verbales y dos conectores.
 
-## Recall
+## Recall · 5 min
 
 Is this the train? → ¿Es este el tren?
 
@@ -32,7 +45,9 @@ for tourism → por turismo
 
 I like fruits. → Me gustan las frutas.
 
-## Learn · Make a polite written request
+Cover the answers. Say each cue aloud, check it and repeat any missed one. Recall the situation from three lessons ago if available.
+
+## Learn · 12 min
 
 Use me gustaría plus a verb for a polite wish. ¿Sería posible…? asks if a change is possible. Give the current arrangement before the requested one. End a formal message with un saludo.
 
@@ -46,19 +61,23 @@ A2 writing lab
 
 Read a request twice, list required points and choose a consistent register. Review tense, greeting, sign-off and word count.
 
+Say each new phrase twice. Replace a name, place, time or object in three phrases. Explain the rule aloud and complete both checks without looking.
+
 Mi jefe pregunta ___ puedo venir mañana. He wants a yes or no.  cuál / si / que
 
 ¿Qué despedida es adecuada para un correo formal?  Un saludo / Besitos / Hasta luego, colega
 
-## Read
+## Read · 8 min
 
 Estimada señora Ruiz, le escribo para confirmar la entrevista del martes. El director dice que estará libre a partir de las once. Si no puede venir, podemos hablar por teléfono a las doce. Por favor, confirme hoy la opción que prefiere. Un saludo, Ana.
 
+Read once for the main idea and once for the supporting words. Paraphrase the message in English, then read it aloud in Spanish and change one detail.
+
 When is the telephone option?  A las once / Antes de las diez / A las doce
 
-## Listen
+## Listen · 10 min
 
-Play the message in Rumbo. Dictate the target line, then compare it with the key.
+Play the message in Rumbo twice without the transcript. Dictate the target line and compare it with the key. Play the dialogue, shadow one voice, then switch roles and change one detail.
 
 What must Leo send?  El horario / El informe / Una invitación
 
@@ -66,7 +85,7 @@ What must Leo send?  El horario / El informe / Una invitación
 
 Listen once, then answer. What does the guest want to change?
 
-## Speak
+## Speak · 10 min
 
 Silent h and the sound of j
 
@@ -76,6 +95,8 @@ hola, hotel, hijo, joven
 
 ¿Qué dice Carmen y qué pregunta el director?
 
+Record or speak a first answer. Replay and mark one pronunciation or grammar issue; give a second answer with a changed detail.
+
 ### Independent task
 
 Explain a scheduling conflict, request another date and give an alternative.
@@ -84,7 +105,7 @@ Ask for clarification, give an alternative and confirm the outcome. Respond to t
 
 ¿Me lo puede confirmar por correo?
 
-## Practice
+## Practice · 7 min
 
 the delay
 
@@ -98,9 +119,13 @@ to confirm in writing
 
 Kind regards.
 
-## Write
+Recall all six in Spanish before checking. Correct missed phrases and try them again from memory.
+
+## Write · 8 min
 
 Write 45–60 words to a hotel. Identify a booking, explain a flight delay, move arrival by one day, keep the original departure and request written confirmation.
+
+Draft without the model. Revise one detail, add a follow-up question or response to a change, and check verb endings, accents and punctuation.
 
 ## Answer key
 
@@ -159,26 +184,3 @@ Repeat the independent task with a different detail on study days 50, 52, 56, 63
 Check for a work update, named hotel with reason, usable route, confirmed date, greeting and closing. Recount the words.
 
 Outline a sequence or a description. Check that your connectors express time, contrast or reason.
-
-## Full 60-minute session
-
-### Recall · 5 minutes
-Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to a2 writing lab.
-
-### Learn · 12 minutes
-Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: A2 writing lab. Read a request twice, list required points and choose a consistent register. Review tense, greeting, sign-off and word count.
-
-### Read · 8 minutes
-Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: When is the telephone option?
-
-### Listen · 12 minutes
-Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: What must Leo send? Dictate “Puedes trabajar desde casa y llamarme si tienes alguna duda.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
-
-### Speak · 12 minutes
-Practise silent h and the sound of j: Start hola directly with the vowel. In joven let air pass from the back of the mouth. Record a first take, mark phrase boundaries and repeat at conversation speed. Compare stress and pauses. Listen to “hola, hotel, hijo, joven”, imitate the rhythm, then say it without the model. Answer “¿Qué dice Carmen y qué pregunta el director?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Me lo puede confirmar por correo?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
-
-### Practice · 5 minutes
-Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
-
-### Write · 6 minutes
-Write 45–60 words to a hotel. Identify a booking, explain a flight delay, move arrival by one day, keep the original departure and request written confirmation. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.
