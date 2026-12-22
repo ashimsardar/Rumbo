@@ -1,6 +1,6 @@
 # Day 01 · A1 · Greetings & introductions
 
-Rumbo 3.0 · 30-minute route · Original A1/A2 practice
+Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ## Recall
 
@@ -133,3 +133,26 @@ Repeat the independent task with a different detail on study days 2, 4, 8, 15, 2
 ### Spelling key
 
 Vega, Peña, Hache
+
+## Full 60-minute session
+
+### Recall · 5 minutes
+Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to greetings & introductions.
+
+### Learn · 12 minutes
+Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Spell a name. The 27 letters are a a, b be, c ce, d de, e e, f efe, g ge, h hache, i i, j jota, k ka, l ele, m eme, n ene, ñ eñe, o o, p pe, q cu, r erre, s ese, t te, u u, v uve, w uve doble, x equis, y ye, z zeta. H is silent. Ñ sounds like ny in canyon. Ch and ll are pairs of letters. Write ¿Y tú? with both signs and an accent.
+
+### Read · 8 minutes
+Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: What is the second family name?
+
+### Listen · 12 minutes
+Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: Which surname did you hear? Dictate “Mi apellido es Mora.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
+
+### Speak · 12 minutes
+Practise pure vowels: Say each vowel without a trailing glide. Keep the final vowel as clear as the first. Listen to “casa, mesa, vino, sol, luna”, imitate the rhythm, then say it without the model. Answer “¿Cómo se escribe tu apellido?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Con ene o con eñe?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
+
+### Practice · 5 minutes
+Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
+
+### Write · 6 minutes
+Greet a fellow traveller, give your name and country, then ask about them. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

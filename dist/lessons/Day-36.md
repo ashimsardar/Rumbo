@@ -1,6 +1,6 @@
 # Day 36 · A2 · Telling a travel story
 
-Rumbo 3.0 · 30-minute route · Original A1/A2 practice
+Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ## Recall
 
@@ -137,3 +137,26 @@ Ayer salimos a las ocho. Comimos en una terraza y bebimos agua. Volvimos a casa 
 ### Later review
 
 Repeat the independent task with a different detail on study days 37, 39, 43, 50, 57, 64. After Day 50 use the review queue.
+
+## Full 60-minute session
+
+### Recall · 5 minutes
+Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to telling a travel story.
+
+### Learn · 12 minutes
+Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Past changes. Pedir changes only in third-person preterite forms, pidió and pidieron. Dormir gives durmió and durmieron. Leer gives leyó and leyeron. Ser and ir share fui, fuiste, fue, fuimos, fuisteis, fueron.
+
+### Read · 8 minutes
+Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: How long is the contract?
+
+### Listen · 12 minutes
+Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: Where does the speaker work now? Dictate “Allí atiendo a visitantes y organizo excursiones por la ciudad.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
+
+### Speak · 12 minutes
+Practise g and gu: Before e or i, g can sound like j. In gue and gui, u is silent. In güe and güi the dots tell you to pronounce u. Listen for the tense ending. Contrast hablo and habló, then repeat your message at normal speed. Listen to “gente, guitarra, guerra, pingüino”, imitate the rhythm, then say it without the model. Answer “¿Dónde trabajó antes y qué hacía allí?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Quién pidió ayuda primero?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
+
+### Practice · 5 minutes
+Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
+
+### Write · 6 minutes
+Describe a day trip for two. Use “we” to say when you left, where you ate, what you drank and when you returned. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

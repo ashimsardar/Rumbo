@@ -1,6 +1,6 @@
 # Day 26 · A2 · At the market
 
-Rumbo 3.0 · 30-minute route · Original A1/A2 practice
+Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ## Recall
 
@@ -135,3 +135,26 @@ las naranjas — oranges
 ### Later review
 
 Repeat the independent task with a different detail on study days 27, 29, 33, 40, 47, 54. After Day 50 use the review queue.
+
+## Full 60-minute session
+
+### Recall · 5 minutes
+Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to at the market.
+
+### Learn · 12 minutes
+Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Indefinites and negatives. Algún and ningún precede a masculine singular noun. Use alguno on its own. Nadie viene and no viene nadie express the same negative. Use no… nada, no… nunca and tampoco. Contrast alguien and algo.
+
+### Read · 8 minutes
+Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: When can you buy fruit from Rosa?
+
+### Listen · 12 minutes
+Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: What could the customer not buy? Dictate “Compré queso, tres peras y una botella de leche.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
+
+### Speak · 12 minutes
+Practise linking words: Join a final consonant to a following vowel without adding a pause. Say the examples once slowly and once as speech. Link a final consonant to the following vowel, as in en_el. Contrast the careful and linked versions. Listen to “los amigos, un hotel, dos horas”, imitate the rhythm, then say it without the model. Answer “¿Le queda alguna naranja?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “Tengo otra marca. ¿Quiere probar alguna?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
+
+### Practice · 5 minutes
+Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
+
+### Write · 6 minutes
+Ask for half a dozen eggs, a kilo of oranges, a bottle of water and the total. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

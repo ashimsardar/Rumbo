@@ -1,6 +1,6 @@
 # Day 10 · A1 · A new friend
 
-Rumbo 3.0 · 30-minute route · Original A1/A2 practice
+Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ## Recall
 
@@ -131,3 +131,26 @@ Hola, me llamo Ashim. Soy de la India, pero vivo en Bengaluru. Hablo bengalí. V
 ### Later review
 
 Repeat the independent task with a different detail on study days 11, 13, 17, 24, 31, 38. After Day 50 use the review queue.
+
+## Full 60-minute session
+
+### Recall · 5 minutes
+Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to a new friend.
+
+### Learn · 12 minutes
+Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Identity, states and places. Use ser for identity and event location, estar for people, things and temporary states, hay for existence and tener for possession. En mi casa hay una fiesta. La fiesta es en el patio. Ana está allí. Tiene frío. In pero tap once, in perro or initial r vibrate more strongly.
+
+### Read · 8 minutes
+Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: Why is Elena nervous?
+
+### Listen · 12 minutes
+Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: How does Pedro feel today? Dictate “Hoy está contento porque su familia viene a casa.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
+
+### Speak · 12 minutes
+Practise question melody: Compare an invitation with a statement. Let the voice rise naturally in the yes or no question. Stress the question word in the final example. Listen to “Vamos al cine. ¿Vamos al cine? ¿Cuándo vamos?”, imitate the rhythm, then say it without the model. Answer “¿Cómo eres y cómo estás hoy?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Dónde es la fiesta y dónde está el anfitrión?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
+
+### Practice · 5 minutes
+Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
+
+### Write · 6 minutes
+Introduce yourself in 5–7 sentences. Include origin, residence, a language, family and a question. Then suggest meeting at 6.15. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

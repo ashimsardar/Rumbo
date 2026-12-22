@@ -1,6 +1,6 @@
 # Day 27 · A2 · A shopping mix-up
 
-Rumbo 3.0 · 30-minute route · Original A1/A2 practice
+Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ## Recall
 
@@ -135,3 +135,26 @@ Buenos días. Tengo una camisa roja de su tienda. Cuesta veintiocho euros, pero 
 ### Later review
 
 Repeat the independent task with a different detail on study days 28, 30, 34, 41, 48, 55. After Day 50 use the review queue.
+
+## Full 60-minute session
+
+### Recall · 5 minutes
+Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to a shopping mix-up.
+
+### Learn · 12 minutes
+Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Two objects together. Put the recipient first. Le or les changes to se before lo, la, los, las. Devuelvo las botas a Ana becomes se las devuelvo. Keep both pronouns together. Se las voy a devolver or voy a devolvérselas.
+
+### Read · 8 minutes
+Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: What is allowed after twenty days?
+
+### Listen · 12 minutes
+Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: What did the customer send yesterday? Dictate “Esta mañana me han devuelto el dinero sin pedirme la camisa.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
+
+### Speak · 12 minutes
+Practise question melody: Compare an invitation with a statement. Let the voice rise naturally in the yes or no question. Stress the question word in the final example. Link a final consonant to the following vowel, as in en_el. Contrast the careful and linked versions. Listen to “Vamos al cine. ¿Vamos al cine? ¿Cuándo vamos?”, imitate the rhythm, then say it without the model. Answer “¿Le ha dado el recibo a mi compañera?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Me lo puede dejar por escrito?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
+
+### Practice · 5 minutes
+Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
+
+### Write · 6 minutes
+Write a 35–45 word message to a shop. Mention a red shirt, its €28 price, a size problem and a request to exchange it. Use la to refer back to the shirt. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

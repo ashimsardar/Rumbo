@@ -1,6 +1,6 @@
 # Day 39 · A2 · Irregular past verbs
 
-Rumbo 3.0 · 30-minute route · Original A1/A2 practice
+Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ## Recall
 
@@ -137,3 +137,26 @@ Fui a Granada. Hice una excursión por la ciudad. Estuve allí dos días. Fue un
 ### Later review
 
 Repeat the independent task with a different detail on study days 40, 42, 46, 53, 60, 67. After Day 50 use the review queue.
+
+## Full 60-minute session
+
+### Recall · 5 minutes
+Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to irregular past verbs.
+
+### Learn · 12 minutes
+Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Irregular past stems. Learn tuve, estuve, pude, puse, supe, vine, quise and anduve with -e, -iste, -o, -imos, -isteis and -ieron. Hacer gives hizo. Decir and traer give dijeron and trajeron. These forms have no written accent.
+
+### Read · 8 minutes
+Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: How many staff were there after August?
+
+### Listen · 12 minutes
+Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: What happened on Wednesday? Dictate “El miércoles vino un técnico y el viernes pudimos abrir una nueva sala de trabajo.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
+
+### Speak · 12 minutes
+Practise linking words: Join a final consonant to a following vowel without adding a pause. Say the examples once slowly and once as speech. Listen for the tense ending. Contrast hablo and habló, then repeat your message at normal speed. Listen to “los amigos, un hotel, dos horas”, imitate the rhythm, then say it without the model. Answer “¿Qué hizo ayer en el trabajo?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Qué dijo el director cuando lo supo?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
+
+### Practice · 5 minutes
+Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
+
+### Write · 6 minutes
+Write a short account of a visit. Include where you went, what you did, how long you stayed and an opinion. Use fui, hice, estuve and fue. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

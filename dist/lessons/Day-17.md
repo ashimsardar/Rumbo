@@ -1,6 +1,6 @@
 # Day 17 · A1 · Ordering a full meal
 
-Rumbo 3.0 · 30-minute route · Original A1/A2 practice
+Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ## Recall
 
@@ -133,3 +133,26 @@ La carta, por favor. ¿Qué me recomienda? De primero, la sopa de verduras. De s
 ### Later review
 
 Repeat the independent task with a different detail on study days 18, 20, 24, 31, 38, 45. After Day 50 use the review queue.
+
+## Full 60-minute session
+
+### Recall · 5 minutes
+Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to ordering a full meal.
+
+### Learn · 12 minutes
+Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Choose and order. Compare quiero and queremos, prefiero and preferimos, pido and pedimos, puedo and podemos. Use muy before an adjective, mucho after a verb and mucha, muchos or muchas before a matching noun. Mucho mejor means much better.
+
+### Read · 8 minutes
+Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: Which item is billed separately?
+
+### Listen · 12 minutes
+Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: What side dish does the speaker request? Dictate “De segundo quiero pescado, pero sin patatas.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
+
+### Speak · 12 minutes
+Practise the single r and rr: Touch the ridge behind the upper teeth once in pero. Allow several taps in perro. Initial r also has the stronger sound. Repeat the sentence in one breath. Tap the stressed syllable of each key word. Listen to “pero, perro, caro, carro, Roma”, imitate the rhythm, then say it without the model. Answer “¿Qué pedimos para compartir?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Pueden comer todos lo mismo?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
+
+### Practice · 5 minutes
+Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
+
+### Write · 6 minutes
+Ask for the menu and a recommendation. Order vegetable soup, then chicken with rice and no dessert. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

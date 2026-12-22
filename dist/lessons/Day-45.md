@@ -1,6 +1,6 @@
 # Day 45 · A2 · A day of independent travel
 
-Rumbo 3.0 · 30-minute route · Original A1/A2 practice
+Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ## Recall
 
@@ -137,3 +137,26 @@ Esta mañana quiero visitar el jardín. Si llueve, vamos a ir al museo que abre 
 ### Later review
 
 Repeat the independent task with a different detail on study days 46, 48, 52, 59, 66, 73. After Day 50 use the review queue.
+
+## Full 60-minute session
+
+### Recall · 5 minutes
+Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to a day of independent travel.
+
+### Learn · 12 minutes
+Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Predict and negotiate. Add -é, -ás, -á, -emos, -éis, -án to the infinitive. Use haré, tendré, podré, saldré, diré, vendré and habrá. In an open condition put present after si. Si llueve, iremos en tren. Cuando + present also describes routines.
+
+### Read · 8 minutes
+Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: Which place is common to both plans?
+
+### Listen · 12 minutes
+Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: What is the backup plan? Dictate “Si encuentro el libro de historia que busca mi madre, se lo compraré.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
+
+### Speak · 12 minutes
+Practise linking words: Join a final consonant to a following vowel without adding a pause. Say the examples once slowly and once as speech. Record a first take, mark phrase boundaries and repeat at conversation speed. Compare stress and pauses. Listen to “los amigos, un hotel, dos horas”, imitate the rhythm, then say it without the model. Answer “¿Qué harás si el mercado está cerrado?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “No quedan plazas. ¿Qué otra opción habrá?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
+
+### Practice · 5 minutes
+Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
+
+### Write · 6 minutes
+Give a one-minute plan. Include a morning destination, opening time, a rainy-day alternative, a lunch plan and an afternoon visit. Finish with a question. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

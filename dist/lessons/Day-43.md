@@ -1,6 +1,6 @@
 # Day 43 · A2 · Asking for urgent help
 
-Rumbo 3.0 · 30-minute route · Original A1/A2 practice
+Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ## Recall
 
@@ -137,3 +137,26 @@ Me han robado el móvil. Estoy en la plaza Mayor, junto al banco. Llame a la pol
 ### Later review
 
 Repeat the independent task with a different detail on study days 44, 46, 50, 57, 64, 71. After Day 50 use the review queue.
+
+## Full 60-minute session
+
+### Recall · 5 minutes
+Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to asking for urgent help.
+
+### Learn · 12 minutes
+Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Instructions and safety. For usted use hable, coma, escriba, vaya, haga, venga. A negative puts the object before the verb. No lo toque. Familiar positive forms include haz, ve, ven, sal, ten, pon, di and sé. Reflexives attach in levántate and precede in no te levantes.
+
+### Read · 8 minutes
+Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: Where can you ask about election hours?
+
+### Listen · 12 minutes
+Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: Who may stay? Dictate “Las personas que ya tienen número pueden esperar en la sala de la derecha.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
+
+### Speak · 12 minutes
+Practise b and v: Both letters represent the same sound in standard Spanish. Avoid biting your lip. Record a first take, mark phrase boundaries and repeat at conversation speed. Compare stress and pauses. Listen to “vaso, beso, vivo, beber”, imitate the rhythm, then say it without the model. Answer “¿Puede decirme qué tengo que hacer primero?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “No entiendo dónde debo esperar. ¿Puede repetirlo?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
+
+### Practice · 5 minutes
+Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
+
+### Write · 6 minutes
+Practise a fictional call reporting a stolen phone. Give a precise location, ask the listener to call the police and ask them to speak slowly. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

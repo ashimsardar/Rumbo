@@ -1,6 +1,6 @@
 # Day 33 · A2 · A change of plan
 
-Rumbo 3.0 · 30-minute route · Original A1/A2 practice
+Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ## Recall
 
@@ -137,3 +137,26 @@ Hola, Ana. Hoy no puedo salir a caminar porque llueve mucho. Por eso prefiero vi
 ### Later review
 
 Repeat the independent task with a different detail on study days 34, 36, 40, 47, 54, 61. After Day 50 use the review queue.
+
+## Full 60-minute session
+
+### Recall · 5 minutes
+Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to a change of plan.
+
+### Learn · 12 minutes
+Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Link and repair. Give cause with porque, result with por eso, contrast with pero or aunque and a correction with en realidad. Clarify with es decir or ¿Quiere decir que…? For an opinion use creo que and explain it.
+
+### Read · 8 minutes
+Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: When will the performance take place?
+
+### Listen · 12 minutes
+Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: Which concert does the speaker prefer? Dictate “Yo prefiero el primero porque me encanta escuchar música al aire libre.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
+
+### Speak · 12 minutes
+Practise silent h and the sound of j: Start hola directly with the vowel. In joven let air pass from the back of the mouth. Listen for the tense ending. Contrast hablo and habló, then repeat your message at normal speed. Listen to “hola, hotel, hijo, joven”, imitate the rhythm, then say it without the model. Answer “¿Qué prefieres, el teatro o el cine? ¿Por qué?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “En realidad la entrada solo vale para hoy. ¿Qué hacemos?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
+
+### Practice · 5 minutes
+Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
+
+### Write · 6 minutes
+Send a friend 35–50 words. Cancel a walk because of the weather, suggest an indoor activity, set a meeting place and ask for confirmation. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

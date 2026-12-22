@@ -1,6 +1,6 @@
 # Day 03 · A1 · When you don’t understand
 
-Rumbo 3.0 · 30-minute route · Original A1/A2 practice
+Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ## Recall
 
@@ -127,3 +127,26 @@ Hablo un poco de español. ¿Puede repetir más despacio, por favor? Gracias.
 ### Later review
 
 Repeat the independent task with a different detail on study days 4, 6, 10, 17, 24, 31. After Day 50 use the review queue.
+
+## Full 60-minute session
+
+### Recall · 5 minutes
+Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to when you don’t understand.
+
+### Learn · 12 minutes
+Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: School supplies. G in gato stays hard in guitarra and guerra. The u is heard in pingüino. G in gente sounds like j in José. Ask for un lápiz, una goma, un cuaderno or unas tijeras. Use ¿Puede repetirlo más despacio? to repair a misunderstanding.
+
+### Read · 8 minutes
+Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: What can you leave at home?
+
+### Listen · 12 minutes
+Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: What happens first? Dictate “Primero escuchamos y después escribimos tres palabras en el cuaderno.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
+
+### Speak · 12 minutes
+Practise the single r and rr: Touch the ridge behind the upper teeth once in pero. Allow several taps in perro. Initial r also has the stronger sound. Listen to “pero, perro, caro, carro, Roma”, imitate the rhythm, then say it without the model. Answer “¿Entiendes la palabra «cuaderno»?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “Solo hay bolígrafos. ¿Te sirve uno?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
+
+### Practice · 5 minutes
+Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
+
+### Write · 6 minutes
+Explain how much Spanish you speak. Ask the other person to repeat more slowly and thank them. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

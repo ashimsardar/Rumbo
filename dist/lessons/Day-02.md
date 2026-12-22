@@ -1,6 +1,6 @@
 # Day 02 · A1 · Polite first conversations
 
-Rumbo 3.0 · 30-minute route · Original A1/A2 practice
+Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ## Recall
 
@@ -127,3 +127,26 @@ Buenas tardes. ¿Cómo está usted? Me llamo Ashim.
 ### Later review
 
 Repeat the independent task with a different detail on study days 3, 5, 9, 16, 23, 30. After Day 50 use the review queue.
+
+## Full 60-minute session
+
+### Recall · 5 minutes
+Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to polite first conversations.
+
+### Learn · 12 minutes
+Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Ask clearly. Before e and i, c sounds like s in Mexico or th in much of Spain. Qu keeps the k sound and its u is silent. Compare cine, casa, queso, quince. Use ¿Cómo está usted? with a stranger and ¿Cómo estás? with a friend.
+
+### Read · 8 minutes
+Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: Who teaches the class?
+
+### Listen · 12 minutes
+Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: Who is Julia? Dictate “Soy Daniel, el nuevo vecino.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
+
+### Speak · 12 minutes
+Practise stress: Tap once on the strong syllable. In these forms the stress travels from the first syllable to the last. Listen to “hablo, habló, trabajo, trabajó”, imitate the rhythm, then say it without the model. Answer “¿Quién es tu compañero?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Me hablas de tú?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
+
+### Practice · 5 minutes
+Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
+
+### Write · 6 minutes
+Meet a hotel manager in the afternoon. Greet them, ask how they are and give your name formally. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

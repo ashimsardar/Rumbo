@@ -1,6 +1,6 @@
 # Day 35 · A2 · Yesterday’s activities
 
-Rumbo 3.0 · 30-minute route · Original A1/A2 practice
+Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ## Recall
 
@@ -137,3 +137,26 @@ Ayer visité la catedral. Compré un regalo y caminé hasta el río. Por la noch
 ### Later review
 
 Repeat the independent task with a different detail on study days 36, 38, 42, 49, 56, 63. After Day 50 use the review queue.
+
+## Full 60-minute session
+
+### Recall · 5 minutes
+Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to yesterday’s activities.
+
+### Learn · 12 minutes
+Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Completed events. For a finished past use hablé, hablaste, habló, hablamos, hablasteis, hablaron. Both comer and vivir take -í, -iste, -ió, -imos, -isteis, -ieron. In the first person keep the sound in busqué, llegué and empecé.
+
+### Read · 8 minutes
+Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: What is the writer studying now?
+
+### Listen · 12 minutes
+Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: Why did the speaker stop in April? Dictate “En abril dejé el curso porque cambié de horario en el trabajo.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
+
+### Speak · 12 minutes
+Practise c, z and s: Across Latin America and parts of Spain, c before e or i and z sound like s. Across much of Spain you will hear a th sound. Both are valid. Listen for the tense ending. Contrast hablo and habló, then repeat your message at normal speed. Listen to “cena, cine, zapato, sol”, imitate the rhythm, then say it without the model. Answer “¿Cuándo empezaste a aprender español y por qué?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Qué pasó justo después de la clase?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
+
+### Practice · 5 minutes
+Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
+
+### Write · 6 minutes
+Describe yesterday in four completed actions. Include a visit, a purchase, a walk and dinner. Use at least three verbs ending in -é. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

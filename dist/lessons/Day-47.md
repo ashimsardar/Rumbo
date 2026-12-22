@@ -1,6 +1,6 @@
 # Day 47 · A2 · A2 reading lab
 
-Rumbo 3.0 · 30-minute route · Original A1/A2 practice
+Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ## Timed review · Use this instead of the optional seven steps below
 
@@ -190,3 +190,26 @@ Solo podía quedarse hasta julio.
 Quería hacer videollamadas.
 
 Cambiaron las tardes por las mañanas.
+
+## Full 60-minute session
+
+### Recall · 5 minutes
+Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to a2 reading lab.
+
+### Learn · 12 minutes
+Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: A2 reading lab. Scan announcements for restrictions, then test each option against an exact phrase. Watch for bills excluded from an advertised price.
+
+### Read · 8 minutes
+Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: Which expense is extra?
+
+### Listen · 12 minutes
+Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: What is unclear to the caller? Dictate “En el anuncio pone que hay dos habitaciones, pero en las fotos solo veo una.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
+
+### Speak · 12 minutes
+Practise c, z and s: Across Latin America and parts of Spain, c before e or i and z sound like s. Across much of Spain you will hear a th sound. Both are valid. Record a first take, mark phrase boundaries and repeat at conversation speed. Compare stress and pauses. Listen to “cena, cine, zapato, sol”, imitate the rhythm, then say it without the model. Answer “¿Qué tipo de piso busca y en qué zona?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Y si puedo pagar un poco más?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
+
+### Practice · 5 minutes
+Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
+
+### Write · 6 minutes
+Compare the two options for two nights. Give both totals, use que to describe one property, choose one and justify your choice. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

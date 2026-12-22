@@ -1,6 +1,6 @@
 # Day 40 · A2 · A postcard
 
-Rumbo 3.0 · 30-minute route · Original A1/A2 practice
+Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ## Recall
 
@@ -137,3 +137,26 @@ Querida Ana, ayer llegamos a Valencia y visitamos el centro histórico. Me gusta
 ### Later review
 
 Repeat the independent task with a different detail on study days 41, 43, 47, 54, 61, 68. After Day 50 use the review queue.
+
+## Full 60-minute session
+
+### Recall · 5 minutes
+Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to a postcard.
+
+### Learn · 12 minutes
+Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Choose a narrative tense. Set the background with imperfecto, introduce a bounded event with indefinido and connect a relevant result to now with perfecto. Mientras introduces an ongoing scene and de repente marks a sudden change.
+
+### Read · 8 minutes
+Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: Why did Lucía move?
+
+### Listen · 12 minutes
+Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: Where does the speaker work now? Dictate “Ahora trabajo en el mismo teatro donde vi aquella primera obra.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
+
+### Speak · 12 minutes
+Practise question melody: Compare an invitation with a statement. Let the voice rise naturally in the yes or no question. Stress the question word in the final example. Listen for the tense ending. Contrast hablo and habló, then repeat your message at normal speed. Listen to “Vamos al cine. ¿Vamos al cine? ¿Cuándo vamos?”, imitate the rhythm, then say it without the model. Answer “¿Qué recuerdo tienes de tu infancia?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Qué ocurrió mientras esperabas?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
+
+### Practice · 5 minutes
+Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
+
+### Write · 6 minutes
+Write a postcard of 45–60 words. Include a greeting, two past actions, a reaction, what is happening now, a plan and a sign-off. Hacéis is the informal plural form of hacer used in Spain. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

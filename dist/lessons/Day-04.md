@@ -1,6 +1,6 @@
 # Day 04 · A1 · Numbers & contact details
 
-Rumbo 3.0 · 30-minute route · Original A1/A2 practice
+Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ## Recall
 
@@ -129,3 +129,26 @@ Mi número es cinco, nueve, uno, cuatro. No, tres no. Uno. Cinco, nueve, uno, cu
 ### Later review
 
 Repeat the independent task with a different detail on study days 5, 7, 11, 18, 25, 32. After Day 50 use the review queue.
+
+## Full 60-minute session
+
+### Recall · 5 minutes
+Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to numbers & contact details.
+
+### Learn · 12 minutes
+Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Count to 100. Cero, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez, once, doce, trece, catorce, quince. Then dieciséis, diecisiete, dieciocho, diecinueve, veinte. Join veinti- to the unit, as in veintidós, veintitrés, veintiséis. From treinta, cuarenta, cincuenta, sesenta, setenta, ochenta and noventa use y before a nonzero unit. 100 is cien. Use un euro and veintiuna personas.
+
+### Read · 8 minutes
+Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: Which number identifies the building?
+
+### Listen · 12 minutes
+Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: Which part comes before arroba? Dictate “Mi correo es luna, arroba, ejemplo, punto, com.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
+
+### Speak · 12 minutes
+Practise b and v: Both letters represent the same sound in standard Spanish. Avoid biting your lip. Listen to “vaso, beso, vivo, beber”, imitate the rhythm, then say it without the model. Answer “¿Cuál es tu dirección?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Ha dicho sesenta o setenta?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
+
+### Practice · 5 minutes
+Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
+
+### Write · 6 minutes
+Give the fictional code 5914 in words, correct someone who heard 3 instead of 1 and repeat the code. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

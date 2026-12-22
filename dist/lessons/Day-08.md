@@ -1,6 +1,6 @@
 # Day 08 · A1 · Objects & descriptions
 
-Rumbo 3.0 · 30-minute route · Original A1/A2 practice
+Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ## Recall
 
@@ -131,3 +131,26 @@ Tengo una maleta negra y grande y dos mochilas rojas y pequeñas.
 ### Later review
 
 Repeat the independent task with a different detail on study days 9, 11, 15, 22, 29, 36. After Day 50 use the review queue.
+
+## Full 60-minute session
+
+### Recall · 5 minutes
+Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to objects & descriptions.
+
+### Learn · 12 minutes
+Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Plural spelling. Introduce an object with un or una. Refer back with el or la. Add -s after an unstressed vowel, -es after most consonants and change z to c in luces and lápices. Learn el problema, el día, la mano, la foto. Adjectives usually agree. Ll and y sound alike in many regions.
+
+### Read · 8 minutes
+Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: What is green on Elena?
+
+### Listen · 12 minutes
+Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: What is red? Dictate “Hoy lleva una camisa blanca y un sombrero rojo.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
+
+### Speak · 12 minutes
+Practise g and gu: Before e or i, g can sound like j. In gue and gui, u is silent. In güe and güi the dots tell you to pronounce u. Listen to “gente, guitarra, guerra, pingüino”, imitate the rhythm, then say it without the model. Answer “¿Cómo es tu mejor amigo?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Y las fotos pequeñas?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
+
+### Practice · 5 minutes
+Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
+
+### Write · 6 minutes
+Describe a big black suitcase and two small red backpacks. Use tengo once. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

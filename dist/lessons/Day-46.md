@@ -1,6 +1,6 @@
 # Day 46 · A1 · A1 diagnostic
 
-Rumbo 3.0 · 30-minute route · Original A1/A2 practice
+Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ## Timed review · Use this instead of the optional seven steps below
 
@@ -173,3 +173,26 @@ Una foto. Doce euros en total.
 A las cinco y media en la sala cuatro.
 
 Compruebe nombre completo, residencia, idiomas, preferencia y horario. Haga dos preguntas distintas.
+
+## Full 60-minute session
+
+### Recall · 5 minutes
+Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to a1 diagnostic.
+
+### Learn · 12 minutes
+Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: A1 diagnostic. Review spelling, age, time, invitations and food. Check that every requested field is clear. Read a notice for dates before accepting an invitation.
+
+### Read · 8 minutes
+Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: What comes first on Saturday?
+
+### Listen · 12 minutes
+Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: Which activity is in the afternoon? Dictate “Por la tarde voy a una clase de música.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
+
+### Speak · 12 minutes
+Practise silent h and the sound of j: Start hola directly with the vowel. In joven let air pass from the back of the mouth. Record a first take, mark phrase boundaries and repeat at conversation speed. Compare stress and pauses. Listen to “hola, hotel, hijo, joven”, imitate the rhythm, then say it without the model. Answer “¿Qué haces el fin de semana y con quién?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “No puedo ir a esa hora. ¿Y después?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
+
+### Practice · 5 minutes
+Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
+
+### Write · 6 minutes
+Act out your side of a meal in at least five lines. Ask for a table, order food and water, check an ingredient, then request the bill and pay by card. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

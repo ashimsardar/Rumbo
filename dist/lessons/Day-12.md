@@ -1,6 +1,6 @@
 # Day 12 · A1 · Hobbies & frequency
 
-Rumbo 3.0 · 30-minute route · Original A1/A2 practice
+Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ## Recall
 
@@ -131,3 +131,26 @@ Corro dos veces por semana. A veces nado y casi siempre juego al bádminton los 
 ### Later review
 
 Repeat the independent task with a different detail on study days 13, 15, 19, 26, 33, 40. After Day 50 use the review queue.
+
+## Full 60-minute session
+
+### Recall · 5 minutes
+Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to hobbies & frequency.
+
+### Learn · 12 minutes
+Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Habits and changes. Stressed vowels often change. Pensar gives pienso, poder puedo, pedir pido and jugar juego. In the present nosotros and vosotros generally keep the original vowel. Compare juegas with jugamos. Use siempre, a menudo, a veces, casi nunca and nunca.
+
+### Read · 8 minutes
+Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: Where do beginners train?
+
+### Listen · 12 minutes
+Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: On which day does the speaker now rest? Dictate “Empecé a correr hace dos años y desde enero entreno en un club.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
+
+### Speak · 12 minutes
+Practise stress: Tap once on the strong syllable. In these forms the stress travels from the first syllable to the last. Repeat the sentence in one breath. Tap the stressed syllable of each key word. Listen to “hablo, habló, trabajo, trabajó”, imitate the rhythm, then say it without the model. Answer “¿Desde cuándo practicas tu deporte favorito?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Cuántas veces por semana entrenas?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
+
+### Practice · 5 minutes
+Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
+
+### Write · 6 minutes
+Describe three activities and how often you do them. Ask a friend what they do on Saturdays. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

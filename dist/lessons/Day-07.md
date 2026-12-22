@@ -1,6 +1,6 @@
 # Day 07 · A1 · Home, work & languages
 
-Rumbo 3.0 · 30-minute route · Original A1/A2 practice
+Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ## Recall
 
@@ -129,3 +129,26 @@ Vivo en Bengaluru. Trabajo en una empresa. Hablo bengalí e inglés. Aprendo esp
 ### Later review
 
 Repeat the independent task with a different detail on study days 8, 10, 14, 21, 28, 35. After Day 50 use the review queue.
+
+## Full 60-minute session
+
+### Recall · 5 minutes
+Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to home, work & languages.
+
+### Learn · 12 minutes
+Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Irregular first persons. Regular present endings run -o, -as, -a, -amos, -áis, -an for hablar, -o, -es, -e, -emos, -éis, -en for comer and -o, -es, -e, -imos, -ís, -en for vivir. Learn hago, salgo, vengo, digo, pongo, traigo, doy, sé, conozco. Sé nadar means I know how to swim. Conozco a Eva means I know Eva.
+
+### Read · 8 minutes
+Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: When is the café job?
+
+### Listen · 12 minutes
+Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: Who works at night? Dictate “Mi hermano es cocinero y trabaja por la noche.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
+
+### Speak · 12 minutes
+Practise c, z and s: Across Latin America and parts of Spain, c before e or i and z sound like s. Across much of Spain you will hear a th sound. Both are valid. Listen to “cena, cine, zapato, sol”, imitate the rhythm, then say it without the model. Answer “¿En qué trabajas y dónde?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Vienes solo y sabes dónde está la oficina?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
+
+### Practice · 5 minutes
+Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
+
+### Write · 6 minutes
+Write four first-person statements about where you live, work and the languages you speak. Use e before inglés because it starts with the i sound. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

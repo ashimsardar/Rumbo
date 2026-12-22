@@ -1,6 +1,6 @@
 # Day 18 · A1 · In a taxi
 
-Rumbo 3.0 · 30-minute route · Original A1/A2 practice
+Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ## Recall
 
@@ -133,3 +133,26 @@ Vamos a la estación. ¿Cuánto se tarda? ¿Puedo pagar con tarjeta?
 ### Later review
 
 Repeat the independent task with a different detail on study days 19, 21, 25, 32, 39, 46. After Day 50 use the review queue.
+
+## Full 60-minute session
+
+### Recall · 5 minutes
+Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to in a taxi.
+
+### Learn · 12 minutes
+Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Destination or plan. Voy, vas, va, vamos, vais, van. Voy al mercado gives a place. Voy a comprar gives an action. Ask ¿Qué vais a hacer? or ¿Qué van a hacer? Plans use a plus an unchanged infinitive.
+
+### Read · 8 minutes
+Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: What do passengers need to pay?
+
+### Listen · 12 minutes
+Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: Why is the speaker taking a taxi? Dictate “Sé conducir, pero hoy no puedo usar el coche.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
+
+### Speak · 12 minutes
+Practise n and ñ: Keep the middle of your tongue raised for ñ. Separate the sounds of n and ñ in the second pair. Repeat the sentence in one breath. Tap the stressed syllable of each key word. Listen to “niña, mañana, cana, caña”, imitate the rhythm, then say it without the model. Answer “¿Sabes conducir y puedes venir hoy?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿Van a volver en taxi?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
+
+### Practice · 5 minutes
+Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
+
+### Write · 6 minutes
+Tell the driver you are going to the station. Ask how long it takes and whether you can pay by card. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

@@ -1,6 +1,6 @@
 # Day 41 · A2 · Lost luggage
 
-Rumbo 3.0 · 30-minute route · Original A1/A2 practice
+Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ## Recall
 
@@ -137,3 +137,26 @@ Mi maleta no ha llegado. Es negra y tiene una etiqueta verde. Mi vuelo es el tre
 ### Later review
 
 Repeat the independent task with a different detail on study days 42, 44, 48, 55, 62, 69. After Day 50 use the review queue.
+
+## Full 60-minute session
+
+### Recall · 5 minutes
+Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to lost luggage.
+
+### Learn · 12 minutes
+Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Reporting a loss. Distinguish se me ha perdido la llave from se me han perdido las llaves. For a recent update say acabo de + infinitive. In a report specify material, shape, location and time. Use ya and todavía no to contrast progress.
+
+### Read · 8 minutes
+Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: What must a passenger show?
+
+### Listen · 12 minutes
+Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: Who is going to pick up the bag? Dictate “Han encontrado mi mochila y la han llevado a la oficina de información.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
+
+### Speak · 12 minutes
+Practise stress: Tap once on the strong syllable. In these forms the stress travels from the first syllable to the last. Record a first take, mark phrase boundaries and repeat at conversation speed. Compare stress and pauses. Listen to “hablo, habló, trabajo, trabajó”, imitate the rhythm, then say it without the model. Answer “¿Qué ha pasado y qué has hecho para solucionarlo?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “Aquí hay una maleta parecida. ¿Cómo podemos reconocer la suya?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
+
+### Practice · 5 minutes
+Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
+
+### Write · 6 minutes
+Report a missing black suitcase with a green tag. Give a fictional flight number, say where you last saw it and ask for help. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

@@ -1,6 +1,6 @@
 # Day 05 · A1 · Meet your host
 
-Rumbo 3.0 · 30-minute route · Original A1/A2 practice
+Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ## Recall
 
@@ -129,3 +129,26 @@ Buenas noches. Me llamo Ashim. Soy de la India. Mi reserva es seis, tres, cero, 
 ### Later review
 
 Repeat the independent task with a different detail on study days 6, 8, 12, 19, 26, 33. After Day 50 use the review queue.
+
+## Full 60-minute session
+
+### Recall · 5 minutes
+Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to meet your host.
+
+### Learn · 12 minutes
+Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Personal details. Soy médica usually has no article. Add one with a description, as in soy una médica joven. Ask ¿De dónde eres? and ¿Cuántos años tienes? Answer with ser for origin and tener for age. Use él for he and el for the.
+
+### Read · 8 minutes
+Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: Who is from Peru?
+
+### Listen · 12 minutes
+Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: Where is Tomás from? Dictate “Mi mujer es colombiana y trabaja en Perú.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
+
+### Speak · 12 minutes
+Practise silent h and the sound of j: Start hola directly with the vowel. In joven let air pass from the back of the mouth. Listen to “hola, hotel, hijo, joven”, imitate the rhythm, then say it without the model. Answer “¿De dónde sois?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿A qué se dedica tu colega?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
+
+### Practice · 5 minutes
+Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
+
+### Write · 6 minutes
+Without notes, greet a host at night, introduce yourself, give your country and code 6308, then ask for their name formally. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.

@@ -1,6 +1,6 @@
 # Day 15 · A1 · Hotel check-in
 
-Rumbo 3.0 · 30-minute route · Original A1/A2 practice
+Rumbo 3.0 · 60-minute route · Original A1/A2 practice
 
 ## Recall
 
@@ -133,3 +133,26 @@ Tengo una reserva a nombre de Sardar para cuatro noches. Quiero una cama extra, 
 ### Later review
 
 Repeat the independent task with a different detail on study days 16, 18, 22, 29, 36, 43. After Day 50 use the review queue.
+
+## Full 60-minute session
+
+### Recall · 5 minutes
+Say the earlier expressions before looking at the answers. Use two in a fresh exchange and ask a question. For today, try to connect them to hotel check-in.
+
+### Learn · 12 minutes
+Study the rule above and the six phrases. Make three original sentences about your life or travel. Change the person or situation in one. Say all three from memory, then correct them with the rule. Use this focus: Clothes and colours. Pack una camisa blanca, unos zapatos negros, un vestido rojo, unos pantalones azules and una chaqueta verde. Colours agree in number and often gender. Say una buena habitación, un buen hotel, el hotel es bueno and duermo bien. Bien describes how you do something.
+
+### Read · 8 minutes
+Read the passage once for the situation and again for exact evidence. Cover it and reconstruct who is involved, where they are, and what happens. Then answer the question with a phrase from the passage: Where is the desk?
+
+### Listen · 12 minutes
+Play the in-app message twice without the transcript. On the first play, note the situation. On the second, note three details and answer: Where is the big table? Dictate “La mesa grande está en la cocina, junto a la ventana.” from audio before comparing it with the written text. Play the four-turn dialogue, take one speaker’s role and respond in the pauses. Replay once after checking the transcript.
+
+### Speak · 12 minutes
+Practise c, z and s: Across Latin America and parts of Spain, c before e or i and z sound like s. Across much of Spain you will hear a th sound. Both are valid. Repeat the sentence in one breath. Tap the stressed syllable of each key word. Listen to “cena, cine, zapato, sol”, imitate the rhythm, then say it without the model. Answer “¿Cómo es tu casa?” with a personal detail. Record a take, replay it, then record a second take that changes the situation or asks for clarification. Use “¿De qué color son los zapatos?” as an unexpected follow-up. Compare your two takes for clarity, endings and stress.
+
+### Practice · 5 minutes
+Recall the six phrases without looking. Retry missed ones. Use two phrases in a new place or with a different person. Say the result aloud before writing it.
+
+### Write · 6 minutes
+Check in under your surname for four nights. Ask for an extra bed and find out the breakfast time. Write from memory, compare with the model only after finishing, and rewrite one sentence. Read your revised answer aloud once. Keep one phrase for tomorrow’s review.
