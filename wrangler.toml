@@ -1,0 +1,13 @@
+name = "rumbo"
+main = "ai-setup/worker.mjs"
+compatibility_date = "2026-12-17"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "RUMBO_DB"
+database_name = "rumbo-tutor"
+database_id = "a06efcde-59e8-4462-99b8-a3f60a1f09ae"
