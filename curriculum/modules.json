@@ -1,0 +1,3247 @@
+[
+  {
+    "id": "M01",
+    "level": "A1",
+    "after": 3,
+    "title": "Questions, classroom skills and a study routine",
+    "goals": [
+      "Ask different kinds of question",
+      "Use a dictionary entry and classroom instructions",
+      "Plan retrieval and keep an error log"
+    ],
+    "rules": [
+      "Use qué for a thing or a noun, quién for a person, dónde for a place, cuándo for time, cómo for manner, cuánto for quantity and por qué for a reason. Answer a reason with porque. Question words carry a written accent in questions.",
+      "A Spanish question can keep statement word order. ¿Tú estudias aquí? asks for confirmation. ¿Dónde estudias? asks for a place. Do not add an English auxiliary such as do. Use both opening and closing question marks.",
+      "Read a dictionary entry for meaning, gender and an example. In cuaderno, m., m. marks masculine. Learn el cuaderno together. First retrieve an answer, then check it. Record a corrected example and retry it tomorrow, in three days and in a week."
+    ],
+    "vocab": [
+      [
+        "¿Qué significa?",
+        "What does it mean?"
+      ],
+      [
+        "¿Por qué estudias?",
+        "Why do you study?"
+      ],
+      [
+        "Porque quiero viajar.",
+        "Because I want to travel."
+      ],
+      [
+        "¿Cuántas páginas?",
+        "How many pages?"
+      ],
+      [
+        "la pregunta",
+        "the question"
+      ],
+      [
+        "la respuesta",
+        "the answer"
+      ],
+      [
+        "el significado",
+        "the meaning"
+      ],
+      [
+        "Repasa sin mirar.",
+        "Review without looking."
+      ]
+    ],
+    "read": "Curso de español. La clase es el martes a las seis, en el aula cuatro. La profesora se llama Rosa. Trae un cuaderno y un lápiz. Primero escucha las instrucciones. Después escribe dos preguntas y compara tus respuestas. En el diccionario, «cuaderno, m.» indica un nombre masculino. El viernes hay una conversación con otro estudiante. Si no entiendes una palabra, pide una explicación. No necesitas aprender todo de memoria el primer día.",
+    "readChecks": [
+      {
+        "prompt": "Who teaches the class?",
+        "choices": [
+          "Rosa",
+          "El viernes",
+          "Un estudiante"
+        ],
+        "key": 0,
+        "why": "Rosa is the person named as the teacher."
+      },
+      {
+        "prompt": "Where is the class?",
+        "choices": [
+          "A las seis",
+          "En el aula cuatro",
+          "El martes"
+        ],
+        "key": 1,
+        "why": "En el aula cuatro gives a location."
+      },
+      {
+        "prompt": "What does m. tell you?",
+        "choices": [
+          "The price",
+          "Masculine gender",
+          "The day"
+        ],
+        "key": 1,
+        "why": "The entry labels cuaderno as masculine."
+      }
+    ],
+    "audio": "Hola, soy Rosa. La clase del martes empieza a las seis, pero llega diez minutos antes. Estamos en el aula cuatro. Hoy necesitas un lápiz. Primero escucha y después escribe. Si tienes una pregunta, levanta la mano. El viernes hablamos en parejas.",
+    "audioChecks": [
+      {
+        "prompt": "When should you arrive?",
+        "choices": [
+          "At six ten",
+          "At five fifty",
+          "At six fifty"
+        ],
+        "key": 1,
+        "why": "Ten minutes before six is five fifty."
+      },
+      {
+        "prompt": "What comes before writing?",
+        "choices": [
+          "Listening",
+          "Going home",
+          "Reading a newspaper"
+        ],
+        "key": 0,
+        "why": "Primero escucha y después escribe gives the order."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "¿___ estudias español? — Porque quiero viajar.",
+        "choices": [
+          "Dónde",
+          "Por qué",
+          "Quién"
+        ],
+        "key": 1,
+        "why": "Porque answers a reason question."
+      },
+      {
+        "prompt": "Ask how many pages.",
+        "choices": [
+          "¿Cuántas páginas?",
+          "¿Cuándo páginas?",
+          "¿Qué tal páginas?"
+        ],
+        "key": 0,
+        "why": "Páginas is feminine plural, so use cuántas."
+      },
+      {
+        "prompt": "Choose the written question.",
+        "choices": [
+          "Donde estudias?",
+          "¿Dónde estudias?",
+          "¿Donde estudias."
+        ],
+        "key": 1,
+        "why": "Use both question marks and the accent on dónde."
+      }
+    ],
+    "speak": "Ask a classmate their name, where they study, when the class starts and why they learn Spanish. Ask for one unfamiliar word to be explained. Answer all four questions as the classmate.",
+    "change": "No entiendo «parejas». ¿Qué significa?",
+    "write": "Write four questions to a new classmate and four short answers. Then record one error you corrected and the dates of two reviews. Aim for 30–45 Spanish words.",
+    "model": "¿Cómo te llamas? Me llamo Ana. ¿Dónde estudias? Estudio aquí. ¿Cuándo tienes clase? El martes. ¿Por qué aprendes español? Porque quiero viajar. Mi ejemplo corregido es «¿Dónde estudias?». Repaso mañana y el viernes.",
+    "sound": "Contrast a statement with a question. Keep each Spanish vowel clear. Practise «Estudias aquí» and «¿Estudias aquí?», then «¿Dónde estudias?».",
+    "domains": [
+      3,
+      6
+    ],
+    "refs": [
+      "grammar",
+      "functions",
+      "learning",
+      "aula1"
+    ],
+    "minutes": [
+      5,
+      12,
+      8,
+      10,
+      10,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "M02",
+    "level": "A1",
+    "after": 8,
+    "title": "Articles, descriptions and spelling in context",
+    "goals": [
+      "Choose an article or omit it appropriately",
+      "Agree nouns and adjectives",
+      "Use accents, capitals and basic punctuation"
+    ],
+    "rules": [
+      "Use un or una to introduce a countable thing and el or la for an identified thing. General professions after ser often have no article. Soy profesor. General plural preferences use the article, as in me gustan los libros. Amounts such as agua or pan can appear without an article after quiero.",
+      "Plural endings usually add -s after a vowel and -es after a consonant. Z changes to c in luces. Learn el día, el problema and la mano. Nationalities agree, as in francés and francesa. Days and months normally start with lowercase letters, while names and sentence beginnings use capitals.",
+      "An accent can distinguish tú from tu, él from el, mí from mi and sí from si. Questions use qué, cómo or dónde with accents. Write separate sentences for separate ideas. Use commas for a list and an exclamation mark pair for an exclamation."
+    ],
+    "vocab": [
+      [
+        "Soy profesora.",
+        "I am a teacher."
+      ],
+      [
+        "un problema pequeño",
+        "a small problem"
+      ],
+      [
+        "las luces blancas",
+        "the white lights"
+      ],
+      [
+        "el lunes",
+        "on Monday"
+      ],
+      [
+        "mi amiga francesa",
+        "my French friend"
+      ],
+      [
+        "Sí, es él.",
+        "Yes, it is him."
+      ],
+      [
+        "¿Y tú?",
+        "And you?"
+      ],
+      [
+        "¡Qué bonito!",
+        "How beautiful!"
+      ]
+    ],
+    "read": "Me llamo Inés y soy profesora. Tengo una clase pequeña. En la clase hay una mesa, cuatro sillas y dos luces blancas. La mesa está junto a la ventana. El lunes vienen mis amigos franceses. Mi amiga Clara trae pan y agua. Clara dice que el problema es la puerta, porque no cierra bien. Yo escribo una nota para el director y firmo con mi nombre. La clase empieza en marzo.",
+    "readChecks": [
+      {
+        "prompt": "What is Inés’s profession?",
+        "choices": [
+          "Directora",
+          "Profesora",
+          "Médica"
+        ],
+        "key": 1,
+        "why": "Soy profesora identifies her profession without an article."
+      },
+      {
+        "prompt": "How many lights are there?",
+        "choices": [
+          "One",
+          "Four",
+          "Two"
+        ],
+        "key": 2,
+        "why": "Dos luces blancas is the phrase."
+      },
+      {
+        "prompt": "Which month is mentioned?",
+        "choices": [
+          "Marzo",
+          "Lunes",
+          "Inés"
+        ],
+        "key": 0,
+        "why": "Marzo is the month and normally has a lowercase initial."
+      }
+    ],
+    "audio": "Hola, Clara. El lunes traigo dos libros y una foto. La foto es de mi amiga francesa. Ella es profesora, como yo. No necesitas comprar pan. Inés ya tiene pan y agua. Por favor, cierra la puerta cuando llegues.",
+    "audioChecks": [
+      {
+        "prompt": "What does the caller bring?",
+        "choices": [
+          "Two books and a photo",
+          "Bread and water",
+          "Three chairs"
+        ],
+        "key": 0,
+        "why": "Dos libros y una foto are listed."
+      },
+      {
+        "prompt": "Must Clara buy bread?",
+        "choices": [
+          "Yes",
+          "No",
+          "Only on Tuesday"
+        ],
+        "key": 1,
+        "why": "No necesitas comprar pan makes this unnecessary."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Es ___ problema pequeño.",
+        "choices": [
+          "una",
+          "un",
+          "unas"
+        ],
+        "key": 1,
+        "why": "Problema is masculine despite ending in -a."
+      },
+      {
+        "prompt": "Choose the plural.",
+        "choices": [
+          "Las luz blancas",
+          "Los luces blancos",
+          "Las luces blancas"
+        ],
+        "key": 2,
+        "why": "Luz becomes luces and both article and adjective agree."
+      },
+      {
+        "prompt": "Choose the sentence.",
+        "choices": [
+          "Mi amigo es profesor.",
+          "Mi amigo es la profesor.",
+          "Mi amigo son profesores."
+        ],
+        "key": 0,
+        "why": "Use ser in the singular and omit the article for an unmodified profession."
+      }
+    ],
+    "speak": "Describe five items in an imaginary classroom. Introduce each with un or una, then refer back with el or la. Introduce yourself and a colleague with your professions and nationalities.",
+    "change": "Ahora hay dos ventanas y tres luces. Describe la clase otra vez.",
+    "write": "Write a 35–50 word classroom notice with a day, a month, a list of three objects, one question and one exclamation. Check articles, capitals and accents.",
+    "model": "El lunes de marzo tenemos clase en el aula dos. Trae un libro, un lápiz y una foto. La profesora se llama Inés y es francesa. ¿Tienes alguna pregunta? Escribe tu nombre en el cuaderno. ¡Hasta el lunes!",
+    "sound": "Say «la mano», «el día» and «el problema» as whole phrases. Compare tu and tú in writing. Their accent distinguishes grammatical use, not a different vowel sound.",
+    "domains": [
+      3,
+      6
+    ],
+    "refs": [
+      "grammar",
+      "spelling",
+      "aula1"
+    ],
+    "minutes": [
+      5,
+      12,
+      8,
+      10,
+      10,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "M03",
+    "level": "A1",
+    "after": 12,
+    "title": "Likes, abilities and leisure choices",
+    "goals": [
+      "Express simple likes within A1",
+      "Describe abilities and leisure routines",
+      "Agree or disagree with a preference"
+    ],
+    "rules": [
+      "Use me gusta with an infinitive or one thing, and me gustan with plural things. Me gusta nadar. Me gustan los parques. Use te, le, nos, os or les for other people. The thing liked controls gusta or gustan.",
+      "To agree with a positive preference say a mí también. To agree with a negative one say a mí tampoco. A mí sí or a mí no signals a different preference. These short replies need a clear preceding statement.",
+      "Saber + infinitive expresses a learned skill. Sé nadar. Poder + infinitive expresses ability or present possibility. Hoy no puedo ir. Jugar often takes a + article with a game, as in juego al ajedrez. Tocar an instrument takes the article, as in toco el piano."
+    ],
+    "vocab": [
+      [
+        "Me gusta leer.",
+        "I like reading."
+      ],
+      [
+        "Me gustan los museos.",
+        "I like museums."
+      ],
+      [
+        "A mí también.",
+        "Me too."
+      ],
+      [
+        "A mí tampoco.",
+        "Me neither."
+      ],
+      [
+        "Sé nadar.",
+        "I know how to swim."
+      ],
+      [
+        "Hoy no puedo.",
+        "I cannot today."
+      ],
+      [
+        "jugar al ajedrez",
+        "to play chess"
+      ],
+      [
+        "tocar el piano",
+        "to play the piano"
+      ]
+    ],
+    "read": "Club del barrio. Los sábados hay natación a las nueve y ajedrez a las once. No necesitas saber jugar al ajedrez. Hay una clase para principiantes. A Laura le gusta nadar, pero hoy no puede porque trabaja. A Miguel no le gustan las piscinas. Prefiere jugar al ajedrez y leer. Los dos quieren ir al museo el domingo. La entrada es gratuita por la mañana. Por la tarde cuesta cinco euros.",
+    "readChecks": [
+      {
+        "prompt": "Who likes swimming?",
+        "choices": [
+          "Miguel",
+          "Laura",
+          "Nobody"
+        ],
+        "key": 1,
+        "why": "A Laura le gusta nadar."
+      },
+      {
+        "prompt": "Can a beginner attend chess?",
+        "choices": [
+          "Yes",
+          "No",
+          "Only on Sunday"
+        ],
+        "key": 0,
+        "why": "No necesitas saber jugar and clase para principiantes permit this."
+      },
+      {
+        "prompt": "When is museum entry free?",
+        "choices": [
+          "Saturday afternoon",
+          "Sunday afternoon",
+          "Sunday morning"
+        ],
+        "key": 2,
+        "why": "The Sunday visit is free por la mañana."
+      }
+    ],
+    "audio": "Hola, Laura. Soy Miguel. Hoy no puedo ir al club, pero mañana sí. ¿Te gusta el ajedrez? Yo sé jugar un poco. También me gustan los museos. Podemos visitar uno el domingo por la mañana. Por la tarde tengo clase de piano.",
+    "audioChecks": [
+      {
+        "prompt": "What skill does Miguel mention?",
+        "choices": [
+          "Swimming",
+          "Playing a little chess",
+          "Driving"
+        ],
+        "key": 1,
+        "why": "Sé jugar un poco follows the chess question."
+      },
+      {
+        "prompt": "When does he suggest a museum?",
+        "choices": [
+          "Sunday morning",
+          "Today",
+          "Sunday evening"
+        ],
+        "key": 0,
+        "why": "El domingo por la mañana is the proposal."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Me ___ las películas.",
+        "choices": [
+          "gusto",
+          "gusta",
+          "gustan"
+        ],
+        "key": 2,
+        "why": "Las películas is plural."
+      },
+      {
+        "prompt": "No me gusta correr. — A mí ___.",
+        "choices": [
+          "tampoco",
+          "también",
+          "gusta"
+        ],
+        "key": 0,
+        "why": "Tampoco agrees with a negative preference."
+      },
+      {
+        "prompt": "I know how to swim.",
+        "choices": [
+          "Conozco nadar.",
+          "Sé nadar.",
+          "Sabo nadar."
+        ],
+        "key": 1,
+        "why": "A learned ability uses sé + infinitive."
+      }
+    ],
+    "speak": "Compare three hobbies with a partner. State one like, one dislike, one skill and one activity you cannot do today. Ask two questions and agree on a weekend activity.",
+    "change": "A mí no me gusta ese plan. ¿Podemos hacer otra cosa?",
+    "write": "Write 40–55 words introducing yourself to a leisure club. Include two likes, one dislike, one ability, your available day and a question.",
+    "model": "Hola, soy Ashim. Me gusta nadar y me gustan los museos. No me gusta bailar, pero sé jugar al ajedrez. Los sábados puedo ir al club por la mañana. Quiero conocer a otras personas del barrio. ¿Hay una actividad para principiantes este sábado?",
+    "sound": "Say «me gusta nadar» in one group. Keep the final -n audible in «me gustan». Pause between a preference and a reply.",
+    "domains": [
+      8,
+      18
+    ],
+    "refs": [
+      "grammar",
+      "functions",
+      "aula1"
+    ],
+    "minutes": [
+      5,
+      12,
+      8,
+      10,
+      10,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "M04",
+    "level": "A1",
+    "after": 15,
+    "title": "A home, its furniture and daily tasks",
+    "goals": [
+      "Describe a home and locate furniture",
+      "Use hay, estar and simple spatial expressions",
+      "Explain household routines"
+    ],
+    "rules": [
+      "Hay introduces what exists and does not change for plural nouns. Hay una cama. Hay dos camas. Use estar to locate an identified object. La cama está junto a la ventana. Las sillas están en la cocina.",
+      "Location phrases include delante de, detrás de, debajo de, encima de, dentro de and fuera de. De + el becomes del. El libro está encima del armario. Do not contract de la.",
+      "Learn household verbs as useful phrases. Hacer la cama, poner la mesa, lavar la ropa and sacar la basura. Use primero, después and por último to explain a routine. An infinitive after tener que gives an obligation."
+    ],
+    "vocab": [
+      [
+        "el salón",
+        "the living room"
+      ],
+      [
+        "el dormitorio",
+        "the bedroom"
+      ],
+      [
+        "el armario",
+        "the wardrobe"
+      ],
+      [
+        "la nevera",
+        "the fridge"
+      ],
+      [
+        "debajo de la mesa",
+        "under the table"
+      ],
+      [
+        "hacer la cama",
+        "to make the bed"
+      ],
+      [
+        "poner la mesa",
+        "to set the table"
+      ],
+      [
+        "sacar la basura",
+        "to take out the rubbish"
+      ]
+    ],
+    "read": "Se alquila una habitación en un piso compartido. Hay dos dormitorios, un salón, una cocina y un baño. En tu habitación hay una cama y un armario, pero no hay escritorio. La ventana está detrás de la cama. La lavadora está en la cocina, debajo de una mesa pequeña. Los compañeros limpian el piso los sábados. Por la noche, cada persona lava sus platos y saca la basura por turnos. No se puede fumar dentro del piso.",
+    "readChecks": [
+      {
+        "prompt": "What is absent from the bedroom?",
+        "choices": [
+          "A bed",
+          "A desk",
+          "A wardrobe"
+        ],
+        "key": 1,
+        "why": "No hay escritorio identifies the missing item."
+      },
+      {
+        "prompt": "Where is the washing machine?",
+        "choices": [
+          "Under a small table in the kitchen",
+          "Behind the bed",
+          "In the bathroom"
+        ],
+        "key": 0,
+        "why": "The text gives both the room and exact position."
+      },
+      {
+        "prompt": "When is the shared cleaning?",
+        "choices": [
+          "On Saturdays",
+          "Every morning",
+          "On Mondays"
+        ],
+        "key": 0,
+        "why": "Limpian el piso los sábados."
+      }
+    ],
+    "audio": "Bienvenido al piso. Tu habitación está al final del pasillo, a la derecha. Hay toallas dentro del armario. La llave de la puerta está encima de la mesa de la cocina. Hoy te toca sacar la basura. Mañana lo hago yo. Si necesitas lavar la ropa, la lavadora está libre por la tarde.",
+    "audioChecks": [
+      {
+        "prompt": "Where are the towels?",
+        "choices": [
+          "On the bed",
+          "Inside the wardrobe",
+          "Under the table"
+        ],
+        "key": 1,
+        "why": "Dentro del armario locates them."
+      },
+      {
+        "prompt": "What is today’s responsibility?",
+        "choices": [
+          "Wash everyone’s clothes",
+          "Take out the rubbish",
+          "Buy a key"
+        ],
+        "key": 1,
+        "why": "Hoy te toca sacar la basura."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "En el salón ___ dos sillas.",
+        "choices": [
+          "está",
+          "hay",
+          "son"
+        ],
+        "key": 1,
+        "why": "Hay introduces existence and stays singular."
+      },
+      {
+        "prompt": "Las llaves ___ encima de la mesa.",
+        "choices": [
+          "están",
+          "hay",
+          "es"
+        ],
+        "key": 0,
+        "why": "An identified plural item uses están for location."
+      },
+      {
+        "prompt": "Encima de + el armario becomes…",
+        "choices": [
+          "encima de el armario",
+          "encima al armario",
+          "encima del armario"
+        ],
+        "key": 2,
+        "why": "De and el contract to del."
+      }
+    ],
+    "speak": "Give a new flatmate a tour. Name five pieces of furniture, locate three objects and explain two household duties. Ask where to put your suitcase.",
+    "change": "No hay escritorio. ¿Dónde puedo estudiar?",
+    "write": "Write a 40–55 word note for a guest describing their room, where two useful objects are, one duty and one house rule.",
+    "model": "Hola, Ana. Tu habitación está junto al baño. Hay una cama y un armario. Las toallas están dentro del armario y la llave está encima de la mesa. Hoy tienes que lavar tus platos. No se puede fumar dentro del piso. ¿Necesitas otra manta?",
+    "sound": "Link «encima_del_armario» and «debajo_de_la_mesa». Keep each noun stress clear while reading a longer location phrase.",
+    "domains": [
+      10,
+      11
+    ],
+    "refs": [
+      "grammar",
+      "notions",
+      "aula1"
+    ],
+    "minutes": [
+      5,
+      12,
+      8,
+      10,
+      10,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "M05",
+    "level": "A1",
+    "after": 20,
+    "title": "An A1 social day and first progress check",
+    "goals": [
+      "Handle greetings, invitations and thanks",
+      "Complete an unfamiliar A1 exchange",
+      "Identify skills to revisit before A2"
+    ],
+    "rules": [
+      "Social routines include saludar, presentarse, despedirse, dar las gracias and pedir perdón. Use gracias and de nada as a pair. Perdón can open a request for attention or an apology. Lo siento expresses regret. Felicidades suits a birthday or achievement.",
+      "An invitation can use ¿Quieres venir? Accept with sí, gracias or decline with lo siento, no puedo and a short reason. To offer another plan use ¿Y el domingo? Match tú with quieres and usted with quiere.",
+      "For this checkpoint work without the models first. A correct choice shows recognition. Also produce an original spoken exchange and a short message. Record whether each task was unaided, needed notes or needed another person. Return to the relevant core day if it was difficult."
+    ],
+    "vocab": [
+      [
+        "Felicidades.",
+        "Congratulations."
+      ],
+      [
+        "Gracias por invitarme.",
+        "Thanks for inviting me."
+      ],
+      [
+        "De nada.",
+        "You are welcome."
+      ],
+      [
+        "Lo siento, no puedo.",
+        "Sorry, I cannot."
+      ],
+      [
+        "¿Quieres venir?",
+        "Would you like to come?"
+      ],
+      [
+        "Hasta pronto.",
+        "See you soon."
+      ],
+      [
+        "Perdón por llegar tarde.",
+        "Sorry for arriving late."
+      ],
+      [
+        "¿Y el domingo?",
+        "How about Sunday?"
+      ]
+    ],
+    "read": "Hola, Ashim. El sábado es mi cumpleaños y hago una comida en casa a las dos. Mi dirección es calle Olmo, ocho, segundo piso. No necesitas traer comida. Mi hermana cocina y hay opciones sin carne. Después vamos al parque, si hace buen tiempo. ¿Puedes venir con tu familia? Confirma antes del viernes, por favor. Si no puedes venir, podemos tomar un café el domingo. Un abrazo, Marta.",
+    "readChecks": [
+      {
+        "prompt": "What is being celebrated?",
+        "choices": [
+          "A birthday",
+          "A new job",
+          "A wedding"
+        ],
+        "key": 0,
+        "why": "Es mi cumpleaños states the occasion."
+      },
+      {
+        "prompt": "Must a guest bring food?",
+        "choices": [
+          "Yes",
+          "No",
+          "Only meat"
+        ],
+        "key": 1,
+        "why": "No necesitas traer comida."
+      },
+      {
+        "prompt": "When must the guest confirm?",
+        "choices": [
+          "Sunday",
+          "Before Friday",
+          "After Saturday"
+        ],
+        "key": 1,
+        "why": "Antes del viernes gives the deadline."
+      }
+    ],
+    "audio": "Hola, soy Marta. La comida del sábado empieza a las dos. El ascensor no funciona, pero el piso está solo en la segunda planta. Si vienes con niños, hay un parque cerca. Mi hermana no come carne. Por favor, dime hoy cuántas personas venís. Gracias.",
+    "audioChecks": [
+      {
+        "prompt": "What is not working?",
+        "choices": [
+          "The lift",
+          "The kitchen",
+          "The phone"
+        ],
+        "key": 0,
+        "why": "El ascensor no funciona."
+      },
+      {
+        "prompt": "What information does Marta want today?",
+        "choices": [
+          "The train price",
+          "The number of guests",
+          "A recipe"
+        ],
+        "key": 1,
+        "why": "Cuántas personas venís asks how many people are coming."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Gracias. — ___.",
+        "choices": [
+          "De nada",
+          "Lo siento",
+          "Felicidades"
+        ],
+        "key": 0,
+        "why": "De nada acknowledges thanks."
+      },
+      {
+        "prompt": "Accept an invitation.",
+        "choices": [
+          "Sí, gracias. ¿A qué hora?",
+          "No entiendo nada.",
+          "Está cerrado."
+        ],
+        "key": 0,
+        "why": "This accepts and requests a necessary detail."
+      },
+      {
+        "prompt": "Choose a polite refusal.",
+        "choices": [
+          "No porque sí.",
+          "Lo siento, no puedo. Trabajo el sábado.",
+          "Dame la fiesta."
+        ],
+        "key": 1,
+        "why": "A brief regret and reason make the refusal clear."
+      }
+    ],
+    "speak": "Without notes, introduce your family, ask about the event, accept or refuse, and confirm an arrival time. Then give someone directions from the nearest bus stop. Aim for a 60–90 second exchange.",
+    "change": "La comida cambia al domingo a la una. ¿Todavía puedes venir?",
+    "write": "Write a 45–60 word reply to Marta. Thank her, accept or decline, state how many people will come, ask one question and use an appropriate closing. Review A1 core Days 1–20 if needed.",
+    "model": "Hola, Marta. Gracias por invitarme y felicidades. Sí, podemos ir el sábado. Somos tres y llegamos a las dos. Mi hijo no come carne, así que la opción sin carne es perfecta. ¿Hay una parada de autobús cerca de tu casa? Nos vemos pronto. Un abrazo, Ashim.",
+    "sound": "Practise friendly intonation in «¡Felicidades!» and «Gracias por invitarme». Use a short pause before giving a reason for declining.",
+    "domains": [
+      4,
+      8
+    ],
+    "refs": [
+      "functions",
+      "pragmatics",
+      "genres",
+      "aula1"
+    ],
+    "minutes": [
+      5,
+      12,
+      8,
+      10,
+      10,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "M06",
+    "level": "A2",
+    "after": 24,
+    "title": "Relationships, feelings and social courtesy",
+    "goals": [
+      "Describe relationships and personality",
+      "Express feelings and respond appropriately",
+      "Offer help and maintain a short conversation"
+    ],
+    "rules": [
+      "Ser describes a characteristic and estar a present state. Ana es alegre, pero hoy está triste. Caer bien describes your impression of a person. Ana me cae bien. Llevarse bien con describes a relationship. Me llevo bien con Ana.",
+      "Use me preocupa + singular or infinitive and me preocupan + plural for concerns. Me preocupa el examen. Express a reaction with qué alegría, qué pena or qué sorpresa. These are useful fixed expressions. A follow-up question shows interest.",
+      "Apologise with perdona or perdone and a reason. Accept with no pasa nada when appropriate. Offer help with ¿Te ayudo? and ask permission with ¿Puedo…? Accept a refusal politely and propose another time. Avoid assuming that all people greet with the same physical contact."
+    ],
+    "vocab": [
+      [
+        "Me cae bien.",
+        "I like them as a person."
+      ],
+      [
+        "Me llevo bien con ella.",
+        "I get on well with her."
+      ],
+      [
+        "Estoy preocupado.",
+        "I am worried."
+      ],
+      [
+        "¡Qué alegría!",
+        "How lovely!"
+      ],
+      [
+        "¡Qué pena!",
+        "What a shame!"
+      ],
+      [
+        "No pasa nada.",
+        "It is all right."
+      ],
+      [
+        "¿Te ayudo?",
+        "Shall I help you?"
+      ],
+      [
+        "¿Puedo sentarme?",
+        "May I sit down?"
+      ]
+    ],
+    "read": "Clara es una compañera tranquila y amable. Normalmente se lleva bien con todos. Esta semana está preocupada porque su padre está en el hospital. Ayer llegó tarde a una reunión y pidió perdón. Su jefe respondió que no pasaba nada y le ofreció cambiar el horario. Clara prefirió trabajar por la mañana y visitar a su padre después. Sus compañeros van a llevarle comida el jueves, pero primero quieren preguntarle si le parece bien.",
+    "readChecks": [
+      {
+        "prompt": "Is being worried described as Clara’s usual character?",
+        "choices": [
+          "Yes",
+          "No, it is her state this week",
+          "The text does not mention worry"
+        ],
+        "key": 1,
+        "why": "Es tranquila and esta semana está preocupada distinguish trait and state."
+      },
+      {
+        "prompt": "What help did her boss offer?",
+        "choices": [
+          "A change of working hours",
+          "A new house",
+          "A train ticket"
+        ],
+        "key": 0,
+        "why": "Le ofreció cambiar el horario."
+      },
+      {
+        "prompt": "What will colleagues do before bringing food?",
+        "choices": [
+          "Ask whether it suits her",
+          "Cancel all meetings",
+          "Call a restaurant"
+        ],
+        "key": 0,
+        "why": "Primero quieren preguntarle si le parece bien."
+      }
+    ],
+    "audio": "Hola, Clara. Perdona por llamar tan tarde. ¿Cómo está tu padre? Nos preocupa la situación y queremos ayudarte. Puedo llevarte comida el jueves, si te viene bien. Si prefieres estar sola, no pasa nada. Llámame cuando puedas. Un abrazo.",
+    "audioChecks": [
+      {
+        "prompt": "What does the caller apologise for?",
+        "choices": [
+          "Calling late",
+          "Forgetting food",
+          "Missing a train"
+        ],
+        "key": 0,
+        "why": "Perdona por llamar tan tarde."
+      },
+      {
+        "prompt": "What happens if Clara prefers to be alone?",
+        "choices": [
+          "The caller accepts it",
+          "The caller insists on visiting",
+          "She must work late"
+        ],
+        "key": 0,
+        "why": "Si prefieres estar sola, no pasa nada accepts that preference."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Ana es simpática. Ana me ___.",
+        "choices": [
+          "cae bien",
+          "caigo bien",
+          "llevo bien"
+        ],
+        "key": 0,
+        "why": "The person liked is the subject of cae."
+      },
+      {
+        "prompt": "Me ___ los exámenes.",
+        "choices": [
+          "preocupa",
+          "preocupan",
+          "preocupado"
+        ],
+        "key": 1,
+        "why": "Los exámenes is plural."
+      },
+      {
+        "prompt": "A friend says a pet is ill. Choose a fitting response.",
+        "choices": [
+          "¡Felicidades!",
+          "¡Qué pena! ¿Puedo ayudarte?",
+          "Buen provecho."
+        ],
+        "key": 1,
+        "why": "This expresses concern and offers help."
+      }
+    ],
+    "speak": "Describe two people you know, distinguish their personalities from today’s moods, and role-play an apology. Offer help to one person and respond to their preference.",
+    "change": "Gracias, pero hoy prefiero estar solo. ¿Podemos hablar mañana?",
+    "write": "Write 60–70 words to a friend who missed an event. Express concern, describe what happened, offer help and suggest a new meeting. Use a warm closing.",
+    "model": "Hola, Clara. Ayer no viniste a la cena y me preocupó no saber de ti. Lo pasamos bien, pero te echamos de menos. ¿Cómo estás? Si necesitas ayuda, puedo hacer la compra mañana. También podemos tomar un café el viernes por la tarde. Dime qué te viene mejor. No hace falta que respondas ahora. Un abrazo, Ana. Espero que estés mejor pronto.",
+    "sound": "Practise the exclamations with an appropriate emotion. Separate a supportive reaction from your follow-up question with a natural pause.",
+    "domains": [
+      2,
+      4
+    ],
+    "refs": [
+      "grammar",
+      "functions",
+      "pragmatics",
+      "aula2"
+    ],
+    "minutes": [
+      5,
+      12,
+      8,
+      10,
+      10,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "M07",
+    "level": "A2",
+    "after": 30,
+    "title": "Banks, post offices and everyday services",
+    "goals": [
+      "Choose a public or commercial service",
+      "Ask about charges, documents and delivery",
+      "Relay service instructions accurately"
+    ],
+    "rules": [
+      "A service request often starts with quería or quisiera as a learned polite form, or quiero for a direct neutral request. ¿Puede decirme cuánto cuesta? embeds a question without changing the question word’s accent.",
+      "Use para for a recipient or purpose and por for a route or price per unit. Enviar un paquete para Ana, pagar por el envío and cinco euros por kilo illustrate different functions. Use a + a place for the destination of movement.",
+      "Distinguish a condition from a recommendation. Es necesario traer el documento requires it. Puede traer una copia permits it. No hace falta imprimirlo removes a requirement. Repeat a fee and deadline before paying."
+    ],
+    "vocab": [
+      [
+        "el sobre",
+        "the envelope"
+      ],
+      [
+        "el sello",
+        "the stamp"
+      ],
+      [
+        "el paquete",
+        "the parcel"
+      ],
+      [
+        "el envío",
+        "the shipment"
+      ],
+      [
+        "sacar dinero",
+        "to withdraw money"
+      ],
+      [
+        "ingresar dinero",
+        "to deposit money"
+      ],
+      [
+        "la cuenta bancaria",
+        "the bank account"
+      ],
+      [
+        "la oficina de correos",
+        "the post office"
+      ]
+    ],
+    "read": "Oficina del barrio. Para enviar un paquete, traiga el nombre y la dirección completa del destinatario. El envío normal cuesta siete euros y tarda entre tres y cinco días. El urgente cuesta doce euros y llega al día siguiente laborable. Guarde el recibo para consultar el estado del envío. El banco de enfrente abre solo por la mañana, pero su cajero funciona todo el día. Para abrir una cuenta es necesario pedir cita y traer un documento de identidad.",
+    "readChecks": [
+      {
+        "prompt": "Which parcel service is cheaper?",
+        "choices": [
+          "Normal",
+          "Urgent",
+          "Both cost the same"
+        ],
+        "key": 0,
+        "why": "Seven euros is less than twelve."
+      },
+      {
+        "prompt": "What is needed for tracking?",
+        "choices": [
+          "A new account",
+          "The receipt",
+          "A stamp book"
+        ],
+        "key": 1,
+        "why": "Guarde el recibo para consultar el estado."
+      },
+      {
+        "prompt": "When can the ATM be used?",
+        "choices": [
+          "Only mornings",
+          "Only with an appointment",
+          "All day"
+        ],
+        "key": 2,
+        "why": "El cajero funciona todo el día."
+      }
+    ],
+    "audio": "Su paquete ya está en la oficina. Puede recogerlo mañana de nueve a dos. Necesita traer su documento de identidad y este número, cuatro, dos, nueve. No hace falta imprimir el mensaje. Si viene otra persona, debe traer una autorización. El sábado estamos cerrados.",
+    "audioChecks": [
+      {
+        "prompt": "Must the message be printed?",
+        "choices": [
+          "No",
+          "Yes",
+          "Only on Saturday"
+        ],
+        "key": 0,
+        "why": "No hace falta imprimir el mensaje."
+      },
+      {
+        "prompt": "What is required for another person to collect it?",
+        "choices": [
+          "A bank statement",
+          "An authorisation",
+          "A new stamp"
+        ],
+        "key": 1,
+        "why": "Debe traer una autorización."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "No hace falta imprimirlo means…",
+        "choices": [
+          "Printing is required",
+          "Printing is unnecessary",
+          "Printing is forbidden"
+        ],
+        "key": 1,
+        "why": "Lack of necessity differs from prohibition."
+      },
+      {
+        "prompt": "El envío cuesta cinco euros ___ kilo.",
+        "choices": [
+          "para",
+          "en",
+          "por"
+        ],
+        "key": 2,
+        "why": "Por expresses a rate per unit."
+      },
+      {
+        "prompt": "Ask about the price politely.",
+        "choices": [
+          "¿Puede decirme cuánto cuesta?",
+          "¿Puede cuánto decir cuesta?",
+          "¿Qué cuesta cuánto decirme?"
+        ],
+        "key": 0,
+        "why": "The embedded question keeps normal order and cuánto."
+      }
+    ],
+    "speak": "Send a parcel at the counter. Ask about two services, compare delivery and price, confirm the recipient and request a receipt. Then relay the collection rules to a friend.",
+    "change": "El envío urgente no llega mañana porque es festivo. ¿Qué quiere hacer?",
+    "write": "Write a 60–70 word message to a friend collecting your parcel. Give the place, hours, required documents, code and an alternative if they cannot go.",
+    "model": "Hola, Ana. Mi paquete está en la oficina de correos de la plaza. Puedes recogerlo mañana de nueve a dos. Necesitas tu documento y mi autorización. El número es cuatro, dos, nueve. No hace falta imprimir el mensaje. Si no puedes ir por la mañana, dímelo y voy yo el viernes. Gracias por ayudarme. Un abrazo, Leo. ¿Te viene bien?",
+    "sound": "Read the collection code digit by digit. Contrast «trece» and «treinta» and repeat a number as a question when unsure.",
+    "domains": [
+      11,
+      12,
+      15
+    ],
+    "refs": [
+      "notions",
+      "functions",
+      "genres"
+    ],
+    "minutes": [
+      5,
+      12,
+      8,
+      10,
+      10,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "M08",
+    "level": "A2",
+    "after": 31,
+    "title": "Renting, bills and household arrangements",
+    "goals": [
+      "Read rental conditions and costs",
+      "Negotiate shared responsibilities",
+      "Write a clear repair request"
+    ],
+    "rules": [
+      "A rental advert may separate alquiler, fianza and gastos. Alquiler is rent, fianza a deposit and gastos bills or expenses. Incluido means included. Add compulsory extras before comparing prices.",
+      "Use pronouns to avoid repeating a known noun. La lavadora no funciona. ¿Puede repararla? A possession can use la mía when the feminine noun is understood. Mi habitación is before a noun, la mía replaces it.",
+      "Agree a household arrangement with quedar en + infinitive. Quedamos en limpiar los sábados. Use cada semana, una vez al mes and por turnos for frequency and rotation. A complaint should state the problem, time and requested action clearly."
+    ],
+    "vocab": [
+      [
+        "el alquiler",
+        "the rent"
+      ],
+      [
+        "la fianza",
+        "the deposit"
+      ],
+      [
+        "los gastos",
+        "the bills or expenses"
+      ],
+      [
+        "la calefacción",
+        "the heating"
+      ],
+      [
+        "el propietario",
+        "the landlord"
+      ],
+      [
+        "la avería",
+        "the fault"
+      ],
+      [
+        "por turnos",
+        "taking turns"
+      ],
+      [
+        "una vez al mes",
+        "once a month"
+      ]
+    ],
+    "read": "Piso Mar. Alquiler mensual, seiscientos euros. Agua incluida. Luz e internet, cincuenta euros más al mes. Fianza, un mes de alquiler. La habitación pequeña cuesta menos, pero no tiene escritorio. Piso Sol. Alquiler mensual, seiscientos setenta euros, con todos los gastos incluidos. Hay escritorio y calefacción. En los dos pisos se comparte la limpieza por turnos. En Mar no se permiten animales. En Sol se permite un gato. El contrato mínimo es de seis meses.",
+    "readChecks": [
+      {
+        "prompt": "What is Mar’s stated monthly total including its extras?",
+        "choices": [
+          "600 euros",
+          "650 euros",
+          "670 euros"
+        ],
+        "key": 1,
+        "why": "600 + 50 = 650. The deposit is a separate initial payment."
+      },
+      {
+        "prompt": "Which place allows a cat?",
+        "choices": [
+          "Both",
+          "Mar",
+          "Sol"
+        ],
+        "key": 2,
+        "why": "En Sol se permite un gato."
+      },
+      {
+        "prompt": "Which deposit is specified?",
+        "choices": [
+          "One month of Mar’s rent",
+          "Six months of Sol’s rent",
+          "No deposit"
+        ],
+        "key": 0,
+        "why": "Fianza, un mes de alquiler appears in the Mar listing."
+      }
+    ],
+    "audio": "Hola, soy el propietario. El técnico puede ir el jueves de diez a doce para revisar la calefacción. Usted no tiene que pagar nada. Por favor, deje libre la zona junto a la ventana. Si no puede estar en casa, podemos cambiar la visita al viernes por la tarde.",
+    "audioChecks": [
+      {
+        "prompt": "Who pays at the visit according to the message?",
+        "choices": [
+          "The tenant must pay immediately",
+          "No payment from the tenant is needed",
+          "A neighbour"
+        ],
+        "key": 1,
+        "why": "No tiene que pagar nada states that no payment is needed from the tenant."
+      },
+      {
+        "prompt": "What alternative is offered?",
+        "choices": [
+          "Friday afternoon",
+          "Thursday evening",
+          "Saturday morning"
+        ],
+        "key": 0,
+        "why": "El viernes por la tarde is the alternative."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "La lavadora no funciona. Necesito ___.",
+        "choices": [
+          "repararlo",
+          "repararla",
+          "repararlas"
+        ],
+        "key": 1,
+        "why": "Lavadora is feminine singular."
+      },
+      {
+        "prompt": "My room, with the noun omitted, is…",
+        "choices": [
+          "la mía",
+          "mi",
+          "mío habitación"
+        ],
+        "key": 0,
+        "why": "La mía replaces a feminine singular possession."
+      },
+      {
+        "prompt": "Quedamos ___ limpiar los sábados.",
+        "choices": [
+          "de",
+          "por",
+          "en"
+        ],
+        "key": 2,
+        "why": "Quedar en + infinitive expresses an arrangement."
+      }
+    ],
+    "speak": "Compare the two flats with someone who has a cat and needs a desk. Explain total costs and restrictions. Then negotiate a cleaning rota and ask a landlord to fix the heating.",
+    "change": "El técnico solo puede ir cuando tú estás trabajando. Propón otra solución.",
+    "write": "Write 70–80 words to the owner. Identify the flat, explain a fault and when it began, request a repair, offer two available times and ask for confirmation.",
+    "model": "Buenos días. Vivo en el piso Mar, en la calle Luna. Desde ayer la calefacción no funciona y la habitación está muy fría. He probado a encenderla otra vez, pero sigue igual. ¿Puede enviar a un técnico para revisarla? Estoy en casa el jueves por la mañana y el viernes después de las cinco. No puedo el miércoles. Por favor, confirme qué día puede venir. Muchas gracias. Un saludo, Ana Gil.",
+    "sound": "Keep the difference between «seiscientos» and «setecientos» clear. Read a price, pause, then say whether bills are included.",
+    "domains": [
+      10,
+      11,
+      12
+    ],
+    "refs": [
+      "grammar",
+      "notions",
+      "genres",
+      "aula2"
+    ],
+    "minutes": [
+      5,
+      12,
+      8,
+      10,
+      10,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "M09",
+    "level": "A2",
+    "after": 32,
+    "title": "Health appointments, hygiene and healthy habits",
+    "goals": [
+      "Arrange a medical or dental appointment",
+      "Describe symptoms, onset and duration",
+      "Understand simple non-specialist advice"
+    ],
+    "rules": [
+      "Doler agrees with the body part. Me duele una muela. Me duelen las piernas. Use tener with fiebre, tos, hambre and sed. Estar cansado and sentirse mejor describe states.",
+      "Desde + a starting point and desde hace + a duration explain timing. Me duele desde ayer. Me duele desde hace dos días. For an onset in the completed past say empezó el lunes. Explain the timeline before requesting an appointment.",
+      "Common advice uses debes, tienes que or es bueno + infinitive. No tienes que means lack of obligation. No debes often gives negative advice. Learn healthcare vocabulary here as language practice. Specific medical decisions require a qualified professional."
+    ],
+    "vocab": [
+      [
+        "pedir cita",
+        "to book an appointment"
+      ],
+      [
+        "la muela",
+        "the molar tooth"
+      ],
+      [
+        "la garganta",
+        "the throat"
+      ],
+      [
+        "la espalda",
+        "the back"
+      ],
+      [
+        "el dentista",
+        "the dentist"
+      ],
+      [
+        "la tarjeta sanitaria",
+        "the health card"
+      ],
+      [
+        "descansar",
+        "to rest"
+      ],
+      [
+        "lavarse los dientes",
+        "to brush one’s teeth"
+      ]
+    ],
+    "read": "Centro de salud Norte. Para una consulta con el médico de familia, pida cita por teléfono o en recepción. Traiga su tarjeta sanitaria. Las consultas de enfermería son de ocho a doce. El dentista atiende los martes y jueves por la tarde. Si no puede acudir, avise para cancelar la cita. Taller de hábitos saludables, miércoles a las seis. Hablamos de sueño, alimentación, higiene y ejercicio. El taller es gratuito y no sustituye una consulta médica.",
+    "readChecks": [
+      {
+        "prompt": "What must a patient bring?",
+        "choices": [
+          "A train ticket",
+          "Their health card",
+          "A sports certificate"
+        ],
+        "key": 1,
+        "why": "Traiga su tarjeta sanitaria."
+      },
+      {
+        "prompt": "When does the dentist work?",
+        "choices": [
+          "Tuesday and Thursday afternoons",
+          "Every morning",
+          "Wednesday evening"
+        ],
+        "key": 0,
+        "why": "Los martes y jueves por la tarde."
+      },
+      {
+        "prompt": "What should someone unable to attend do?",
+        "choices": [
+          "Do nothing",
+          "Cancel the appointment",
+          "Attend the workshop instead"
+        ],
+        "key": 1,
+        "why": "Avise para cancelar la cita."
+      }
+    ],
+    "audio": "Buenos días. Su cita con la dentista es el jueves a las cinco y media. Llegue diez minutos antes y traiga su tarjeta. Si el dolor empezó hace varios días, dígaselo al llegar. Para cambiar la cita, llame antes del miércoles a mediodía. Gracias.",
+    "audioChecks": [
+      {
+        "prompt": "When is the appointment?",
+        "choices": [
+          "5.20",
+          "5.30",
+          "5.40"
+        ],
+        "key": 1,
+        "why": "A las cinco y media is 5.30. Arrival is ten minutes earlier."
+      },
+      {
+        "prompt": "By when should a change be requested?",
+        "choices": [
+          "Before Wednesday noon",
+          "Thursday evening",
+          "Friday morning"
+        ],
+        "key": 0,
+        "why": "Antes del miércoles a mediodía."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Me ___ las piernas.",
+        "choices": [
+          "duele",
+          "duelen",
+          "dolor"
+        ],
+        "key": 1,
+        "why": "Piernas is plural."
+      },
+      {
+        "prompt": "Me duele ___ dos días.",
+        "choices": [
+          "desde hace",
+          "desde de",
+          "hace desde"
+        ],
+        "key": 0,
+        "why": "Desde hace introduces an ongoing duration."
+      },
+      {
+        "prompt": "No tienes que venir mañana means…",
+        "choices": [
+          "You are forbidden to come",
+          "You do not have to come",
+          "You must come"
+        ],
+        "key": 1,
+        "why": "This removes an obligation."
+      }
+    ],
+    "speak": "Call for a dental appointment. Explain a symptom, when it began and your availability. Confirm the appointment and required document. Then describe your daily hygiene and exercise routine.",
+    "change": "No hay citas por la tarde. ¿Puede venir por la mañana?",
+    "write": "Write a 60–70 word appointment enquiry. Include a symptom, duration, two available times, a request and a question about what to bring. Use fictional symptoms.",
+    "model": "Buenos días. Quiero pedir una cita con la dentista porque me duele una muela desde hace dos días. El dolor empezó el lunes por la noche. Puedo ir el jueves por la tarde o el viernes por la mañana. ¿Hay alguna cita disponible? También quisiera saber si tengo que llevar la tarjeta sanitaria. Muchas gracias por su ayuda. Un saludo, Luis.",
+    "sound": "Practise «me duele» and «me duelen» with one and two body parts. Say times clearly and repeat the confirmed appointment in a complete sentence.",
+    "domains": [
+      1,
+      2,
+      13,
+      11
+    ],
+    "refs": [
+      "grammar",
+      "functions",
+      "notions",
+      "aula2"
+    ],
+    "minutes": [
+      5,
+      12,
+      8,
+      10,
+      10,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "M10",
+    "level": "A2",
+    "after": 33,
+    "title": "Recipes, food labels and kitchen instructions",
+    "goals": [
+      "Follow a simple recipe and sequence steps",
+      "Interpret quantities, ingredients and storage",
+      "Give practical instructions with pronouns"
+    ],
+    "rules": [
+      "Recipes often use infinitives in a list, as in cortar and mezclar, or commands such as corta and mezcla. Keep one style consistent. Sequence with primero, después, luego and al final. Antes de and después de take an infinitive when describing an action.",
+      "Measures use de. Doscientos gramos de arroz. A masculine medio before kilo becomes media before a feminine unit such as taza. Fractions can include un cuarto de litro. The quantity and the package are different, as in una lata de tomate.",
+      "Use an object pronoun after a positive command. Corta el pan becomes córtalo. Put it before a negative command. No lo cortes. Storage labels may say conservar en frío, consumir antes de or una vez abierto. Read the condition and date together."
+    ],
+    "vocab": [
+      [
+        "hervir",
+        "to boil"
+      ],
+      [
+        "mezclar",
+        "to mix"
+      ],
+      [
+        "cortar",
+        "to cut"
+      ],
+      [
+        "añadir",
+        "to add"
+      ],
+      [
+        "la sartén",
+        "the frying pan"
+      ],
+      [
+        "la cuchara",
+        "the spoon"
+      ],
+      [
+        "un cuarto de litro",
+        "a quarter litre"
+      ],
+      [
+        "conservar en frío",
+        "to keep refrigerated"
+      ]
+    ],
+    "read": "Ensalada de arroz para dos personas. Ingredientes, doscientos gramos de arroz, una lata de atún, dos tomates y media taza de aceitunas. Primero hierve el arroz y déjalo enfriar. Después corta los tomates y mézclalos con el atún y las aceitunas. Añade el arroz y un poco de aceite. Si no comes pescado, usa judías en lugar de atún. Etiqueta del envase de aceitunas, conservar en frío una vez abierto y consumir en tres días.",
+    "readChecks": [
+      {
+        "prompt": "What replaces tuna for someone who does not eat fish?",
+        "choices": [
+          "Beans",
+          "More oil",
+          "Bread"
+        ],
+        "key": 0,
+        "why": "Usa judías en lugar de atún."
+      },
+      {
+        "prompt": "When should the rice be added to the other ingredients?",
+        "choices": [
+          "Before boiling",
+          "After it cools and the other ingredients are mixed",
+          "While still uncooked"
+        ],
+        "key": 1,
+        "why": "Déjalo enfriar comes before the later mixing steps."
+      },
+      {
+        "prompt": "When does the three-day storage period begin?",
+        "choices": [
+          "When purchased",
+          "When the container is opened",
+          "On a fixed date not given"
+        ],
+        "key": 1,
+        "why": "Una vez abierto supplies the condition."
+      }
+    ],
+    "audio": "Para la cena, prepara la ensalada sin atún porque Elena no come pescado. Las judías están en la nevera. Usa solo media lata. Corta los tomates, pero no los mezcles todavía. Primero comprueba si hay aceitunas. Si no hay, podemos poner un poco de maíz.",
+    "audioChecks": [
+      {
+        "prompt": "How much of the bean can should be used?",
+        "choices": [
+          "All of it",
+          "Half",
+          "Two cans"
+        ],
+        "key": 1,
+        "why": "Usa solo media lata."
+      },
+      {
+        "prompt": "What should be checked before mixing?",
+        "choices": [
+          "Whether there are olives",
+          "The train time",
+          "The price of rice"
+        ],
+        "key": 0,
+        "why": "Primero comprueba si hay aceitunas."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Half a cup is…",
+        "choices": [
+          "medio taza",
+          "media taza",
+          "media tazo"
+        ],
+        "key": 1,
+        "why": "Taza is feminine."
+      },
+      {
+        "prompt": "Corta el pan becomes…",
+        "choices": [
+          "Córtalo",
+          "Lo corta tú",
+          "Córtala"
+        ],
+        "key": 0,
+        "why": "Pan takes lo after the positive command."
+      },
+      {
+        "prompt": "Choose the negative instruction.",
+        "choices": [
+          "No mézclalos",
+          "No los mezcles",
+          "No mezcla los"
+        ],
+        "key": 1,
+        "why": "In a negative command the pronoun comes before the verb."
+      }
+    ],
+    "speak": "Explain a simple recipe in six steps. Give quantities, two utensils and an alternative ingredient. Switch between reading infinitive instructions and giving tú commands.",
+    "change": "Una persona no come pescado y otra no puede comer aceitunas. Adapta la receta.",
+    "write": "Write a recipe of 70–80 words for two people. Include ingredients, quantities, four steps, an alternative and a storage instruction.",
+    "model": "Para dos personas necesitas doscientos gramos de arroz, dos tomates, media lata de judías y un poco de aceite. Primero hierve el arroz y déjalo enfriar. Después lava los tomates y córtalos en trozos pequeños. Mezcla las judías con los tomates y añade el arroz. Al final pon un poco de aceite. Si no tienes judías, puedes usar maíz. Guarda la ensalada en la nevera y sírvela fría antes de comer.",
+    "sound": "Mark the stressed syllables in «mézclalo», «córtalo» and «déjalo». Keep the stress in place when attaching a pronoun.",
+    "domains": [
+      5,
+      12,
+      13
+    ],
+    "refs": [
+      "grammar",
+      "genres",
+      "notions",
+      "aula2"
+    ],
+    "minutes": [
+      5,
+      12,
+      8,
+      10,
+      10,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "M11",
+    "level": "A2",
+    "after": 34,
+    "title": "News, media, adverts and a short story",
+    "goals": [
+      "Find key facts in short media texts",
+      "Compare an advert with programme information",
+      "Distinguish a fact, an opinion and a fictional event"
+    ],
+    "rules": [
+      "A simple news text often answers quién, qué, dónde and cuándo. An opinion may use creo que, me parece or an evaluative adjective. Do not treat an opinion as a fact only because it appears beside a news item.",
+      "Use past tense for a completed news event, present for the current situation and ir a + infinitive for a plan. A diary or short story can describe background with the imperfect and a main event with the preterite.",
+      "Programme listings, adverts and product labels are short text types with different purposes. Scan times, age limits, prices and conditions. Compare the final condition with the headline before deciding."
+    ],
+    "vocab": [
+      [
+        "el periódico",
+        "the newspaper"
+      ],
+      [
+        "el anuncio",
+        "the advert"
+      ],
+      [
+        "las noticias",
+        "the news"
+      ],
+      [
+        "el programa",
+        "the programme"
+      ],
+      [
+        "el cuento",
+        "the short story"
+      ],
+      [
+        "el diario",
+        "the diary"
+      ],
+      [
+        "la publicidad",
+        "the advertising"
+      ],
+      [
+        "la entrada gratuita",
+        "the free entry"
+      ]
+    ],
+    "read": "Noticias del barrio. Ayer abrió una biblioteca en la plaza Norte. Tiene una sala infantil y veinte ordenadores. El sábado va a celebrar una jornada de puertas abiertas. Anuncio, «Cine gratis». La entrada es gratuita para menores de doce años. Los demás pagan cuatro euros. Programa del viernes, documental a las seis y película a las ocho. Diario de Alba, «Cuando era pequeña, no había biblioteca. Ayer entré y encontré un cuento que leía mi abuela. Me pareció un lugar maravilloso».",
+    "readChecks": [
+      {
+        "prompt": "Who qualifies for free cinema entry?",
+        "choices": [
+          "Everyone",
+          "Children under twelve",
+          "Only adults"
+        ],
+        "key": 1,
+        "why": "The condition narrows the headline."
+      },
+      {
+        "prompt": "Which statement is an opinion?",
+        "choices": [
+          "The library has twenty computers",
+          "It opened yesterday",
+          "Alba found it wonderful"
+        ],
+        "key": 2,
+        "why": "Maravilloso expresses Alba’s evaluation."
+      },
+      {
+        "prompt": "What starts at eight?",
+        "choices": [
+          "The film",
+          "The documentary",
+          "The open day"
+        ],
+        "key": 0,
+        "why": "Película a las ocho."
+      }
+    ],
+    "audio": "Son las seis y estas son las noticias locales. La biblioteca abrió ayer y el sábado tendrá una visita para familias. En el cine, el documental previsto para las seis empieza hoy a las siete. La película de las ocho mantiene su horario. Las entradas para menores de doce años siguen siendo gratuitas.",
+    "audioChecks": [
+      {
+        "prompt": "Which programme time changes?",
+        "choices": [
+          "The film",
+          "The documentary",
+          "The library visit"
+        ],
+        "key": 1,
+        "why": "The documentary moves from six to seven."
+      },
+      {
+        "prompt": "Does the eight o’clock film change?",
+        "choices": [
+          "Yes, to seven",
+          "No",
+          "It is cancelled"
+        ],
+        "key": 1,
+        "why": "Mantiene su horario means it keeps its time."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Ayer ___ una biblioteca.",
+        "choices": [
+          "abrió",
+          "abre mañana",
+          "abriendo"
+        ],
+        "key": 0,
+        "why": "Ayer places the completed opening in the past."
+      },
+      {
+        "prompt": "Identify an opinion.",
+        "choices": [
+          "Hay veinte ordenadores.",
+          "Me parece interesante.",
+          "Abre a las ocho."
+        ],
+        "key": 1,
+        "why": "Me parece introduces an evaluation."
+      },
+      {
+        "prompt": "Before choosing an offer, check…",
+        "choices": [
+          "Only the headline",
+          "Its conditions as well as the headline",
+          "Only the largest number"
+        ],
+        "key": 1,
+        "why": "Conditions can limit a headline offer."
+      }
+    ],
+    "speak": "Summarise a news item using who, what, where and when. Give an opinion separately. Then explain to a family which cinema tickets are free and relay the changed schedule.",
+    "change": "Un amigo cree que todas las entradas son gratis. Corrige la información con cortesía.",
+    "write": "Write a 70–80 word diary entry about visiting a new local place. Describe the earlier situation, what happened, your opinion and a plan to return.",
+    "model": "Ayer fui a la nueva biblioteca del barrio con mi hijo. Antes no había un lugar tranquilo para leer cerca de casa. La biblioteca tiene una sala infantil y muchos ordenadores. Encontramos un cuento interesante y leímos juntos durante media hora. Me pareció una visita estupenda porque el personal fue muy amable. El sábado vamos a volver para la jornada de puertas abiertas. Quiero preguntar si hay actividades para niños.",
+    "sound": "Read a news headline clearly, then tell the story conversationally. Use pauses around a time change so the corrected detail is easy to hear.",
+    "domains": [
+      9,
+      18
+    ],
+    "refs": [
+      "genres",
+      "notions",
+      "functions",
+      "aula2"
+    ],
+    "minutes": [
+      5,
+      12,
+      8,
+      10,
+      10,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "M12",
+    "level": "A2",
+    "after": 35,
+    "title": "Nature, geography, animals and outdoor plans",
+    "goals": [
+      "Describe geography and common plants and animals",
+      "Read weather and outdoor notices",
+      "Choose a route and explain an alternative"
+    ],
+    "rules": [
+      "Use estar + location and ser + description for places. La isla está al norte y es pequeña. Cardinal directions are norte, sur, este and oeste. Geography words include costa, interior, río, bosque, desierto and montaña.",
+      "Weather includes hace viento, llueve, nieva, hay niebla and hay tormenta. Use si + present for a possible condition. Si llueve, vamos al museo. A place can be linked to an action with donde. Es el parque donde corremos.",
+      "Describe living things with a basic noun, colour, size and location. Un pájaro pequeño está en el árbol. Rules can use se permite or está prohibido. Distinguish an access restriction from advice and confirm signs before changing a route."
+    ],
+    "vocab": [
+      [
+        "el bosque",
+        "the forest"
+      ],
+      [
+        "la costa",
+        "the coast"
+      ],
+      [
+        "el desierto",
+        "the desert"
+      ],
+      [
+        "la isla",
+        "the island"
+      ],
+      [
+        "el pájaro",
+        "the bird"
+      ],
+      [
+        "el pez",
+        "the fish"
+      ],
+      [
+        "el árbol",
+        "the tree"
+      ],
+      [
+        "la tormenta",
+        "the storm"
+      ]
+    ],
+    "read": "Parque del Río. La ruta corta empieza al este del puente y sigue junto al río durante dos kilómetros. La ruta larga sube a una montaña y atraviesa un bosque de pinos. Hay flores y pájaros cerca del agua. No se permite dar comida a los animales. Los perros deben ir con correa. Si hay tormenta, la ruta de montaña cierra. El centro de visitantes está al oeste del aparcamiento y ofrece un mapa gratuito. Hoy se espera niebla por la mañana.",
+    "readChecks": [
+      {
+        "prompt": "Which route crosses the pine forest?",
+        "choices": [
+          "The long one",
+          "The short one",
+          "Neither"
+        ],
+        "key": 0,
+        "why": "La ruta larga ... atraviesa un bosque de pinos."
+      },
+      {
+        "prompt": "What happens during a storm?",
+        "choices": [
+          "All maps cost money",
+          "The mountain route closes",
+          "Dogs are allowed without leads"
+        ],
+        "key": 1,
+        "why": "Si hay tormenta, la ruta de montaña cierra."
+      },
+      {
+        "prompt": "Where is the visitors’ centre?",
+        "choices": [
+          "East of the river",
+          "West of the car park",
+          "On the island"
+        ],
+        "key": 1,
+        "why": "Al oeste del aparcamiento."
+      }
+    ],
+    "audio": "Buenos días. Hoy hay niebla en la montaña y no recomendamos la ruta larga. La ruta del río está abierta. Empieza junto al puente y dura unos cuarenta minutos. Recuerden llevar agua y no dar comida a los pájaros. Por la tarde puede haber tormenta. Consulten el aviso antes de salir.",
+    "audioChecks": [
+      {
+        "prompt": "Which route is open and suggested?",
+        "choices": [
+          "The river route",
+          "The mountain route",
+          "The island route"
+        ],
+        "key": 0,
+        "why": "La ruta del río está abierta."
+      },
+      {
+        "prompt": "What should visitors check before leaving?",
+        "choices": [
+          "A cinema listing",
+          "The weather notice",
+          "A bank statement"
+        ],
+        "key": 1,
+        "why": "Consulten el aviso refers to the weather warning."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "La isla ___ al norte.",
+        "choices": [
+          "es",
+          "está",
+          "hay"
+        ],
+        "key": 1,
+        "why": "An identified place uses estar for location."
+      },
+      {
+        "prompt": "If it rains, we go to the museum.",
+        "choices": [
+          "Si llueve, vamos al museo.",
+          "Si llover, vamos museo.",
+          "Sí llueve, somos museo."
+        ],
+        "key": 0,
+        "why": "Si + present expresses the condition."
+      },
+      {
+        "prompt": "Está prohibido dar comida means…",
+        "choices": [
+          "Feeding is required",
+          "Feeding is optional",
+          "Feeding is forbidden"
+        ],
+        "key": 2,
+        "why": "Está prohibido states a prohibition."
+      }
+    ],
+    "speak": "Describe a region with three landscape features, two animals and two plants. Choose an outdoor route for a family, explain its duration and rules, and offer an indoor alternative.",
+    "change": "Ahora hay tormenta y la ruta de montaña está cerrada. Cambia el plan.",
+    "write": "Write a 70–80 word message proposing a nature visit. Include location, route, duration, plants or animals, one rule and a weather alternative.",
+    "model": "Hola, Ana. El domingo podemos visitar el Parque del Río, al norte de la ciudad. La ruta corta va junto al agua y dura unos cuarenta minutos. Hay árboles, flores y muchos pájaros. Es una buena opción para ir con niños. Tenemos que llevar agua y no podemos dar comida a los animales. Si hay tormenta, vamos al museo del centro. Antes de salir voy a consultar el tiempo. ¿Te apuntas?",
+    "sound": "Contrast «pero» and «perro», then say «río», «árbol» and «pájaro». Keep the accented vowel prominent in each word.",
+    "domains": [
+      20,
+      8,
+      14
+    ],
+    "refs": [
+      "grammar",
+      "notions",
+      "genres"
+    ],
+    "minutes": [
+      5,
+      12,
+      8,
+      10,
+      10,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "M13",
+    "level": "A2",
+    "after": 36,
+    "title": "Education, job adverts and a simple application",
+    "goals": [
+      "Compare a course or job with your availability",
+      "Describe qualifications and work experience",
+      "Write a concise enquiry or application"
+    ],
+    "rules": [
+      "Estudiar + a subject describes study. Estudié ingeniería. Trabajar de or como introduces a job and trabajar en gives a workplace or field. Soy ingeniera. Trabajé como guía en una agencia. Use a finished past time frame for a completed job.",
+      "Duration can use durante tres años for a bounded period and desde hace tres años for an activity continuing now. Trabajo aquí desde hace tres años. Dates and schedules in adverts often matter more than a familiar job title.",
+      "A simple application states your purpose, relevant experience, availability and a question. Use a formal greeting and closing. Do not invent qualifications to match an advert. Ask for clarification of a requirement you do not understand."
+    ],
+    "vocab": [
+      [
+        "el título",
+        "the qualification"
+      ],
+      [
+        "la experiencia",
+        "the experience"
+      ],
+      [
+        "el horario",
+        "the schedule"
+      ],
+      [
+        "el contrato",
+        "the contract"
+      ],
+      [
+        "la entrevista",
+        "the interview"
+      ],
+      [
+        "el sueldo",
+        "the salary"
+      ],
+      [
+        "a tiempo parcial",
+        "part time"
+      ],
+      [
+        "Adjunto mi currículo.",
+        "I attach my CV."
+      ]
+    ],
+    "read": "Se busca recepcionista para un centro deportivo. Contrato de tres meses, de junio a agosto. Horario de tarde, de cuatro a ocho, de lunes a viernes. Es necesario hablar español e inglés y usar el ordenador. Se valora experiencia con clientes. Envía un currículo y una breve presentación antes del día quince. Las entrevistas son el veinte por la mañana. Para el curso de formación inicial no necesitas pagar. El sueldo se explica en la entrevista.",
+    "readChecks": [
+      {
+        "prompt": "What is the work schedule?",
+        "choices": [
+          "Weekday afternoons",
+          "Weekend mornings",
+          "Every night"
+        ],
+        "key": 0,
+        "why": "De cuatro a ocho, de lunes a viernes gives the schedule."
+      },
+      {
+        "prompt": "Which languages are required?",
+        "choices": [
+          "Spanish and French",
+          "English only",
+          "Spanish and English"
+        ],
+        "key": 2,
+        "why": "Es necesario hablar español e inglés."
+      },
+      {
+        "prompt": "Is the salary amount stated?",
+        "choices": [
+          "Yes",
+          "No, it is discussed at interview",
+          "The role is unpaid"
+        ],
+        "key": 1,
+        "why": "El sueldo se explica en la entrevista does not give an amount."
+      }
+    ],
+    "audio": "Buenos días. Le llamamos del centro deportivo. Hemos recibido su currículo. La entrevista será el día veinte a las diez, no a las once. Por favor, traiga una copia de su título. Si ese horario no le viene bien, podemos hablar por teléfono el mismo día a las doce.",
+    "audioChecks": [
+      {
+        "prompt": "What is the corrected interview time?",
+        "choices": [
+          "Eleven",
+          "Ten",
+          "Twelve in person"
+        ],
+        "key": 1,
+        "why": "A las diez, no a las once corrects the time."
+      },
+      {
+        "prompt": "What should the candidate bring?",
+        "choices": [
+          "A qualification copy",
+          "A payment",
+          "Sports shoes"
+        ],
+        "key": 0,
+        "why": "Una copia de su título is requested."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "I worked as a guide in 2022.",
+        "choices": [
+          "Trabajo como guía mañana.",
+          "Trabajé como guía en 2022.",
+          "He trabajando guía."
+        ],
+        "key": 1,
+        "why": "A bounded completed year supports trabajé."
+      },
+      {
+        "prompt": "Trabajo aquí ___ dos años, and still work here.",
+        "choices": [
+          "desde hace",
+          "hace de",
+          "durante de"
+        ],
+        "key": 0,
+        "why": "Desde hace describes a duration continuing to now."
+      },
+      {
+        "prompt": "Choose a formal closing.",
+        "choices": [
+          "Besitos, jefe",
+          "Un saludo",
+          "Chao, colega"
+        ],
+        "key": 1,
+        "why": "Un saludo fits a simple professional message."
+      }
+    ],
+    "speak": "Act as an interviewer and candidate. Ask about study, experience, languages and availability. Answer using one completed past event and one current activity. Ask about the contract.",
+    "change": "El puesto también requiere trabajar un sábado al mes. ¿Le viene bien?",
+    "write": "Write a 70–80 word application to the sports centre. State why you write, relevant study and experience, availability and one question. Use fictional details.",
+    "model": "Buenos días. Le escribo por el puesto de recepcionista. Estudié turismo y trabajé dos años en una agencia, donde atendía a los clientes. Hablo español e inglés y sé usar el ordenador. Puedo trabajar de junio a agosto por las tardes y estoy disponible para la entrevista del día veinte. Adjunto mi currículo. ¿Es necesario tener experiencia en un centro deportivo? Muchas gracias por su tiempo. Un saludo, Elena Ruiz.",
+    "sound": "Say years and times in clear groups. Contrast «trabajo» and «trabajó», then read your availability without rushing.",
+    "domains": [
+      6,
+      7
+    ],
+    "refs": [
+      "notions",
+      "genres",
+      "grammar",
+      "aula2"
+    ],
+    "minutes": [
+      5,
+      12,
+      8,
+      10,
+      10,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "M14",
+    "level": "A2",
+    "after": 38,
+    "title": "Culture, celebrations and respectful visiting",
+    "goals": [
+      "Discuss customs without generalising about people",
+      "Ask practical questions at a cultural or religious site",
+      "Compare familiar and unfamiliar traditions"
+    ],
+    "rules": [
+      "Ask ¿Cómo se celebra aquí? to find out a local custom. Use singular se celebra with a singular subject and plural se celebran with a plural subject. Customs vary between communities and individuals, so ask rather than assume.",
+      "Useful place words include iglesia, mezquita, sinagoga, templo, museo and monumento. Celebrations may be religious, civic or personal. Ask about horarios, entradas, ropa and fotografía when visiting. A simple belief can use creo en or no soy religioso.",
+      "Compare practices with aquí, allí, en mi familia, también and en cambio. Use present for a usual practice and a past tense for one celebration you attended. Thank a host and ask permission before taking a photo."
+    ],
+    "vocab": [
+      [
+        "la costumbre",
+        "the custom"
+      ],
+      [
+        "la tradición",
+        "the tradition"
+      ],
+      [
+        "la celebración",
+        "the celebration"
+      ],
+      [
+        "la mezquita",
+        "the mosque"
+      ],
+      [
+        "la sinagoga",
+        "the synagogue"
+      ],
+      [
+        "el templo",
+        "the temple"
+      ],
+      [
+        "¿Se pueden hacer fotos?",
+        "May visitors take photos?"
+      ],
+      [
+        "Gracias por recibirnos.",
+        "Thank you for welcoming us."
+      ]
+    ],
+    "read": "Visita al centro cultural. El sábado hay una exposición sobre fiestas familiares y religiosas de varias comunidades. Una familia explica cómo celebra una boda y otra habla de una fiesta del barrio. La visita guiada empieza a las diez y dura una hora. Después se puede visitar un templo cercano. Antes de entrar, pregunte por las normas de ropa y fotografía. Algunas personas celebran fiestas religiosas y otras prefieren celebraciones civiles. La exposición no presenta una sola costumbre como común a todo un país.",
+    "readChecks": [
+      {
+        "prompt": "How long is the guided visit?",
+        "choices": [
+          "Half an hour",
+          "One hour",
+          "Two hours"
+        ],
+        "key": 1,
+        "why": "Dura una hora."
+      },
+      {
+        "prompt": "What should you ask before entering the temple?",
+        "choices": [
+          "Clothing and photography rules",
+          "The cinema price",
+          "A bank code"
+        ],
+        "key": 0,
+        "why": "Pregunte por las normas de ropa y fotografía."
+      },
+      {
+        "prompt": "Does the exhibition claim everyone follows one custom?",
+        "choices": [
+          "Yes",
+          "No",
+          "Only on Saturdays"
+        ],
+        "key": 1,
+        "why": "It explicitly presents varied practices."
+      }
+    ],
+    "audio": "Bienvenidos. La exposición abre a las diez. Durante la visita pueden hacer fotos sin flash, pero en el templo no está permitido fotografiar. Si quieren entrar, pregunten primero por la ropa adecuada. Después hay una conversación con dos familias sobre sus celebraciones. Todas las preguntas respetuosas son bienvenidas.",
+    "audioChecks": [
+      {
+        "prompt": "Where is photography prohibited?",
+        "choices": [
+          "In the exhibition",
+          "In the temple",
+          "Everywhere"
+        ],
+        "key": 1,
+        "why": "En el templo no está permitido fotografiar."
+      },
+      {
+        "prompt": "Who takes part in the later conversation?",
+        "choices": [
+          "Two families",
+          "A sports team",
+          "Only the guide"
+        ],
+        "key": 0,
+        "why": "Una conversación con dos familias."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Aquí se ___ dos fiestas en mayo.",
+        "choices": [
+          "celebra",
+          "celebran",
+          "celebro"
+        ],
+        "key": 1,
+        "why": "Dos fiestas is plural."
+      },
+      {
+        "prompt": "Ask permission for a photo.",
+        "choices": [
+          "¿Puedo hacer una foto?",
+          "Haz foto ahora.",
+          "Soy una foto."
+        ],
+        "key": 0,
+        "why": "Puedo asks for permission."
+      },
+      {
+        "prompt": "Avoid an unsupported generalisation.",
+        "choices": [
+          "Todos hacen lo mismo.",
+          "En mi familia lo celebramos así.",
+          "Todo un país piensa igual."
+        ],
+        "key": 1,
+        "why": "En mi familia clearly limits the claim."
+      }
+    ],
+    "speak": "Explain a celebration familiar to you, ask how another person celebrates, and identify one similarity and one difference. At a site, ask about entry, clothing and photos.",
+    "change": "Hoy no se puede entrar al templo. Propón otra actividad y agradece la información.",
+    "write": "Write 70–80 words to a host after a cultural visit. Thank them, mention two things you learned, compare one with your family and ask a respectful follow-up question.",
+    "model": "Hola, Sara. Muchas gracias por recibirnos el sábado. Me gustó conocer las celebraciones de tu familia y aprendí que las costumbres pueden cambiar incluso dentro de una ciudad. También fue interesante visitar la exposición y escuchar a otras personas. En mi familia solemos reunirnos para comer, como vosotros. No pude visitar el templo porque estaba cerrado. ¿Hay otro día en que se pueda entrar con un guía? Un abrazo, Ashim.",
+    "sound": "Use a polite question melody in permission requests. Practise «¿Puedo preguntar?» and leave a pause for the other person to respond.",
+    "domains": [
+      4,
+      18,
+      19
+    ],
+    "refs": [
+      "functions",
+      "notions",
+      "culture",
+      "aula2"
+    ],
+    "minutes": [
+      5,
+      12,
+      8,
+      10,
+      10,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "M15",
+    "level": "A2",
+    "after": 39,
+    "title": "Technology, numbers, money and local institutions",
+    "goals": [
+      "Handle basic digital and money information",
+      "Recognise institutions and civic notices",
+      "Describe simple shapes, measures and materials"
+    ],
+    "rules": [
+      "For quantities distinguish cien from ciento uno, doscientos from doscientas and mil from un millón. A decimal price can use con. Tres euros con cincuenta is €3.50. Medio, un tercio and un cuarto express common fractions.",
+      "Basic technology words include pantalla, teclado, archivo, contraseña and conexión. Learn abrir, guardar, descargar and enviar un archivo. Everyday maths can use sumar, restar, multiplicar and dividir. Describe a thing by its material and shape, as in una mesa redonda de madera.",
+      "Institutions include ayuntamiento, gobierno, policía and oficina de información. At A2, recognise simple notices and give factual information. Expressions such as pedir un documento or pagar una tasa are practical needs. They do not require advanced political discussion or financial analysis."
+    ],
+    "vocab": [
+      [
+        "la pantalla",
+        "the screen"
+      ],
+      [
+        "el teclado",
+        "the keyboard"
+      ],
+      [
+        "el archivo",
+        "the file"
+      ],
+      [
+        "la contraseña",
+        "the password"
+      ],
+      [
+        "el ayuntamiento",
+        "the town hall"
+      ],
+      [
+        "la tasa",
+        "the fee"
+      ],
+      [
+        "la empresa",
+        "the company"
+      ],
+      [
+        "una mesa redonda de madera",
+        "a round wooden table"
+      ]
+    ],
+    "read": "Ayuntamiento, oficina digital. Para pedir un certificado, complete el formulario y guarde una copia del archivo. La tasa es de tres euros con cincuenta. Puede pagar con tarjeta o en efectivo. Si no tiene conexión, hay cuatro ordenadores en la sala. La impresora está junto a una mesa redonda de madera. El servicio funciona de lunes a viernes. Un aviso informa de elecciones locales el mes próximo y otro anuncia una charla sobre ahorro de energía en las empresas del barrio.",
+    "readChecks": [
+      {
+        "prompt": "How much is the certificate fee?",
+        "choices": [
+          "€35",
+          "€3.50",
+          "€350"
+        ],
+        "key": 1,
+        "why": "Tres euros con cincuenta is €3.50."
+      },
+      {
+        "prompt": "What is available without a connection?",
+        "choices": [
+          "Four public computers",
+          "A free phone",
+          "A new password by post"
+        ],
+        "key": 0,
+        "why": "Hay cuatro ordenadores en la sala."
+      },
+      {
+        "prompt": "What does the energy talk concern?",
+        "choices": [
+          "Local companies",
+          "A mountain route",
+          "A sports contract"
+        ],
+        "key": 0,
+        "why": "Las empresas del barrio are the stated context."
+      }
+    ],
+    "audio": "Hola. El formulario está listo, pero falta guardar el archivo. Pulsa el botón verde y comprueba el nombre. Después puedes pagar la tasa de tres euros con cincuenta. No envíes tu contraseña por correo. Si necesitas ayuda, la oficina de información está en la planta baja y cierra a las dos.",
+    "audioChecks": [
+      {
+        "prompt": "What must be done before paying?",
+        "choices": [
+          "Save and check the file",
+          "Send a password",
+          "Buy a keyboard"
+        ],
+        "key": 0,
+        "why": "Guardar el archivo and comprobar el nombre precede payment."
+      },
+      {
+        "prompt": "When does the information office close?",
+        "choices": [
+          "At twelve",
+          "At two",
+          "At three thirty"
+        ],
+        "key": 1,
+        "why": "Cierra a las dos."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "200 people is…",
+        "choices": [
+          "doscientos personas",
+          "doscientas personas",
+          "dos cientos persona"
+        ],
+        "key": 1,
+        "why": "The hundreds agree with feminine personas."
+      },
+      {
+        "prompt": "One thousand euros is…",
+        "choices": [
+          "un mil euros",
+          "mil euros",
+          "una mil euros"
+        ],
+        "key": 1,
+        "why": "Mil does not take un for exactly one thousand."
+      },
+      {
+        "prompt": "Una mesa de madera describes…",
+        "choices": [
+          "Its material",
+          "Its owner",
+          "Its age"
+        ],
+        "key": 0,
+        "why": "De + material names what it is made of."
+      }
+    ],
+    "speak": "Help someone save a file and pay a fee. Explain two quantities, the location and hours of an office, and what a local notice announces. Use fictional information.",
+    "change": "No tengo internet ni tarjeta. ¿Puedo hacer el trámite aquí y pagar en efectivo?",
+    "write": "Write 70–80 words explaining a simple town-hall procedure to a friend. Include the file, fee, payment choices, office hours and an option without internet.",
+    "model": "Hola, Leo. Para pedir el certificado tienes que completar el formulario y guardar el archivo. La tasa es de tres euros con cincuenta y puedes pagar en efectivo o con tarjeta. Si no tienes internet, hay ordenadores en el ayuntamiento. La oficina de información está en la planta baja y cierra a las dos. Yo fui ayer y me ayudaron con el formulario. Lleva tu documento y pregunta si necesitas una copia.",
+    "sound": "Say decimal prices and larger numbers slowly enough to distinguish them. Spell a fictional file name with punto and pronounce «archivo» with clear stress.",
+    "domains": [
+      15,
+      16,
+      17,
+      11
+    ],
+    "refs": [
+      "notions",
+      "grammar",
+      "genres"
+    ],
+    "minutes": [
+      5,
+      12,
+      8,
+      10,
+      10,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "M16",
+    "level": "A2",
+    "after": 40,
+    "title": "Time, duration and verbal expressions",
+    "goals": [
+      "Choose an appropriate past time frame",
+      "Express starting, continuing, stopping and repeating",
+      "Distinguish duration from time ago"
+    ],
+    "rules": [
+      "Use the preterite for a completed bounded event, the imperfect for background or repeated past habits and the perfect for experience or a result connected to now. Regional use of the perfect differs. Ayer fui, antes iba and hoy he ido illustrate the contrast in much of Spain.",
+      "Learn empezar a, volver a, acabar de, dejar de and terminar de + infinitive as whole patterns. Empiezo a estudiar. Vuelvo a leer. Acabo de llegar. Dejé de fumar. Terminé de escribir. Seguir + gerund means to continue. Sigo estudiando.",
+      "Hace dos años viajé locates a past event. Estudio desde 2024 gives a starting point. Estudio desde hace dos años gives an ongoing duration. Llevo dos años estudiando is a useful additional duration pattern. Mientras can describe overlapping actions."
+    ],
+    "vocab": [
+      [
+        "empezar a estudiar",
+        "to start studying"
+      ],
+      [
+        "volver a llamar",
+        "to call again"
+      ],
+      [
+        "acabar de llegar",
+        "to have just arrived"
+      ],
+      [
+        "dejar de hacer algo",
+        "to stop doing something"
+      ],
+      [
+        "terminar de escribir",
+        "to finish writing"
+      ],
+      [
+        "seguir trabajando",
+        "to continue working"
+      ],
+      [
+        "hace dos años",
+        "two years ago"
+      ],
+      [
+        "desde hace dos años",
+        "for two years up to now"
+      ]
+    ],
+    "read": "Hace dos años, Elena se mudó a Valencia. Antes vivía en un pueblo y trabajaba en una tienda. Al llegar a la ciudad empezó a estudiar informática. Ahora sigue estudiando y trabaja por las mañanas. Ha terminado un curso de diseño este mes. Ayer volvió a llamar a una empresa porque no había recibido respuesta. Mientras esperaba, escribió otro correo. Acaba de recibir una invitación para una entrevista. No ha dejado de buscar trabajo, pero quiere encontrar un puesto con horario de mañana.",
+    "readChecks": [
+      {
+        "prompt": "Which action continues now?",
+        "choices": [
+          "Studying",
+          "Living in the old village",
+          "Waiting at the store"
+        ],
+        "key": 0,
+        "why": "Sigue estudiando expresses continuation."
+      },
+      {
+        "prompt": "What has just happened?",
+        "choices": [
+          "She received an interview invitation",
+          "She finished all study two years ago",
+          "She stopped looking for work"
+        ],
+        "key": 0,
+        "why": "Acaba de recibir gives the recent event."
+      },
+      {
+        "prompt": "What does volvió a llamar mean?",
+        "choices": [
+          "She called again",
+          "She stopped calling",
+          "She was about to call"
+        ],
+        "key": 0,
+        "why": "Volver a + infinitive expresses repetition."
+      }
+    ],
+    "audio": "Hola, soy Elena. Acabo de salir de la entrevista. Antes estaba nerviosa, pero todo fue bien. Me preguntaron cuánto tiempo llevo estudiando informática. Les dije que estudio desde hace dos años. Mañana voy a volver a llamar para confirmar el horario. Mientras tanto sigo buscando otras ofertas.",
+    "audioChecks": [
+      {
+        "prompt": "When did Elena leave the interview?",
+        "choices": [
+          "Just now",
+          "Two years ago",
+          "Tomorrow"
+        ],
+        "key": 0,
+        "why": "Acabo de salir marks a just-completed action."
+      },
+      {
+        "prompt": "What continues while she waits?",
+        "choices": [
+          "Looking at other offers",
+          "The interview",
+          "Living in her old village"
+        ],
+        "key": 0,
+        "why": "Sigo buscando otras ofertas."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "I stopped smoking.",
+        "choices": [
+          "Dejé de fumar.",
+          "Volví de fumar.",
+          "Sigo fumar."
+        ],
+        "key": 0,
+        "why": "Dejar de + infinitive expresses stopping."
+      },
+      {
+        "prompt": "I keep studying.",
+        "choices": [
+          "Sigo estudiar.",
+          "Sigo estudiando.",
+          "Sigo de estudiar."
+        ],
+        "key": 1,
+        "why": "Seguir takes a gerund in this expression."
+      },
+      {
+        "prompt": "An ongoing two-year duration uses…",
+        "choices": [
+          "desde hace dos años",
+          "hace dos años ayer",
+          "desde dos años atrás de"
+        ],
+        "key": 0,
+        "why": "Desde hace + duration connects the start to now."
+      }
+    ],
+    "speak": "Tell a two-minute learning or work story. Give background, two completed events, an activity that continues, something just finished and something you will do again. Use fictional dates if preferred.",
+    "change": "La entrevista se retrasa una semana. Explica qué vas a seguir haciendo mientras esperas.",
+    "write": "Write 70–80 words about a learning journey. Include when it began, past background, one completed event, continuing activity, recent progress and a next step.",
+    "model": "Hace dos años empecé a aprender español. Antes solo estudiaba con un libro y no hablaba mucho. El verano pasado viajé a una ciudad española y pedí información en una estación. Fue difícil, pero pude comprar el billete. Ahora sigo estudiando todos los días y he terminado varias lecciones este mes. Acabo de escribir un mensaje sin mirar el modelo. La próxima semana voy a volver a practicar con una amiga.",
+    "sound": "Contrast «hablo», «habló» and «hablaba». Keep the time expression and its verb together when telling a story.",
+    "domains": [
+      6,
+      7,
+      14
+    ],
+    "refs": [
+      "grammar",
+      "functions",
+      "aula2"
+    ],
+    "minutes": [
+      5,
+      12,
+      8,
+      10,
+      10,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "M17",
+    "level": "A2",
+    "after": 41,
+    "title": "Determiners, questions and useful adverbs",
+    "goals": [
+      "Distinguish qué, cuál, cuánto and exclamations",
+      "Use neutral demonstratives and prepositional pronouns",
+      "Express quantity, restriction and sequence"
+    ],
+    "rules": [
+      "Use qué before a noun to ask about type or identity and cuál to select or identify with ser. ¿Qué libro quieres? ¿Cuál es tu dirección? A neutral esto, eso or aquello refers to an unidentified thing or situation and has no plural. ¿Qué es eso?",
+      "After a preposition use mí, ti, él, ella, nosotros or vosotros as appropriate. Es para mí. Con + mí or ti becomes conmigo or contigo. Posesives such as mío and tuyo agree with the possession. El abrigo es mío. Las llaves son tuyas.",
+      "Useful adverbs include todavía, ya, casi, solo, también, tampoco and despacio. Some manner adverbs end in -mente, as in normalmente and fácilmente. Qué + adjective gives an exclamation. ¡Qué interesante! Cuánto can ask an amount or express a reaction."
+    ],
+    "vocab": [
+      [
+        "¿Qué es eso?",
+        "What is that?"
+      ],
+      [
+        "¿Cuál prefieres?",
+        "Which do you prefer?"
+      ],
+      [
+        "Es para mí.",
+        "It is for me."
+      ],
+      [
+        "¿Vienes conmigo?",
+        "Are you coming with me?"
+      ],
+      [
+        "Todavía no.",
+        "Not yet."
+      ],
+      [
+        "Ya está listo.",
+        "It is ready now."
+      ],
+      [
+        "casi todos",
+        "almost everyone"
+      ],
+      [
+        "¡Qué interesante!",
+        "How interesting!"
+      ]
+    ],
+    "read": "Objetos perdidos. En la mesa hay un abrigo azul, unas llaves y una caja. La recepcionista pregunta qué hay dentro de la caja y cuál de los objetos es tuyo. El abrigo es de Luis. Las llaves son de Marta, pero todavía no ha venido a buscarlas. La caja no tiene nombre. Normalmente se guardan los objetos durante un mes. Solo se entregan al propietario o a una persona autorizada. Luis puede venir contigo esta tarde. Casi todos los objetos tienen una etiqueta.",
+    "readChecks": [
+      {
+        "prompt": "Who owns the keys?",
+        "choices": [
+          "Luis",
+          "Marta",
+          "The receptionist"
+        ],
+        "key": 1,
+        "why": "Las llaves son de Marta."
+      },
+      {
+        "prompt": "Has Marta collected them?",
+        "choices": [
+          "Yes",
+          "Not yet",
+          "She lost them a year ago"
+        ],
+        "key": 1,
+        "why": "Todavía no ha venido."
+      },
+      {
+        "prompt": "Who can receive an item?",
+        "choices": [
+          "Anyone who asks",
+          "The owner or an authorised person",
+          "Only Luis"
+        ],
+        "key": 1,
+        "why": "The delivery restriction explicitly allows these two."
+      }
+    ],
+    "audio": "Hola, Marta. Tus llaves ya están en recepción. Todavía no sé de quién es la caja. ¿Puedes venir conmigo esta tarde? La oficina cierra a las seis y normalmente hay poca gente a las cinco. Si no puedes, puedo recogerlas para ti, pero necesito una autorización.",
+    "audioChecks": [
+      {
+        "prompt": "Which item is confirmed ready?",
+        "choices": [
+          "The keys",
+          "The box’s label",
+          "The blue coat"
+        ],
+        "key": 0,
+        "why": "Tus llaves ya están en recepción."
+      },
+      {
+        "prompt": "What is needed for collection on Marta’s behalf?",
+        "choices": [
+          "An authorisation",
+          "A new key",
+          "A payment"
+        ],
+        "key": 0,
+        "why": "Necesito una autorización."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "¿___ es tu dirección?",
+        "choices": [
+          "Cuál",
+          "Qué de",
+          "Cuánto"
+        ],
+        "key": 0,
+        "why": "Cuál + ser asks for an identifying value."
+      },
+      {
+        "prompt": "Come with me.",
+        "choices": [
+          "Ven con mí.",
+          "Ven conmigo.",
+          "Ven mi con."
+        ],
+        "key": 1,
+        "why": "Conmigo is the standard form."
+      },
+      {
+        "prompt": "Choose the exclamation.",
+        "choices": [
+          "¡Qué interesante!",
+          "¡Cuál interesante!",
+          "Qué es interesante."
+        ],
+        "key": 0,
+        "why": "Qué + adjective forms a common exclamation."
+      }
+    ],
+    "speak": "Identify three lost objects and their owners. Ask what an unknown object is, choose between two known ones and arrange to collect something with a friend. Use ya, todavía and solo accurately.",
+    "change": "Las llaves no son tuyas. Explica la confusión y pregunta por las tuyas.",
+    "write": "Write 60–70 words to reception about a lost object. Describe it, clarify ownership, state what is known and unknown, and authorise someone to collect it.",
+    "model": "Buenos días. Ayer dejé un abrigo azul en la sala de espera. El abrigo es mío y tiene una etiqueta blanca dentro. Las llaves que hay en la mesa no son mías. Todavía no puedo ir a buscarlo porque estoy trabajando. Mi amiga Marta puede recogerlo para mí esta tarde. Adjunto una autorización. ¿Puede confirmar si el abrigo está en recepción? Muchas gracias. Un saludo, Luis.",
+    "sound": "Distinguish a neutral question from an exclamation by its melody. Read «¿Qué es eso?» and «¡Qué interesante!» without making every syllable equally strong.",
+    "domains": [
+      3,
+      11
+    ],
+    "refs": [
+      "grammar",
+      "functions",
+      "spelling"
+    ],
+    "minutes": [
+      5,
+      12,
+      8,
+      10,
+      10,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "M18",
+    "level": "A2",
+    "after": 42,
+    "title": "Pronunciation, spelling and connected speech",
+    "goals": [
+      "Apply stress and accent conventions",
+      "Recognise syllable patterns and connected speech",
+      "Edit common spelling contrasts in messages"
+    ],
+    "rules": [
+      "A word ending in a vowel, n or s normally stresses the next-to-last syllable. Other endings normally stress the last. An accent can override this. In a diphthong two vowels share a syllable, as in ciudad. A stressed weak vowel can create a separate syllable, as in día. Compare país and viaje.",
+      "Consonant sounds vary by region. Ll and y often share a sound. Z and c before e or i may sound like s or the th in English thin. B and v share a sound. Keep vowels clear when unstressed. Link a final consonant to the next vowel, as in los amigos.",
+      "Write y as e before an /i/ sound, as in español e inglés, and o as u before an /o/ sound, as in siete u ocho. Common accents distinguish sí/si, sé/se, mí/mi and tú/tu. Learn porque for a reason and por qué for a question. Use sentence punctuation and common abbreviations in context."
+    ],
+    "vocab": [
+      [
+        "el país",
+        "the country"
+      ],
+      [
+        "el viaje",
+        "the journey"
+      ],
+      [
+        "el día",
+        "the day"
+      ],
+      [
+        "español e inglés",
+        "Spanish and English"
+      ],
+      [
+        "siete u ocho",
+        "seven or eight"
+      ],
+      [
+        "¿Por qué?",
+        "Why?"
+      ],
+      [
+        "Porque trabajo.",
+        "Because I work."
+      ],
+      [
+        "Sr. / Sra.",
+        "Mr / Ms or Mrs"
+      ]
+    ],
+    "read": "Estimada Sra. Díaz, le escribo porque quiero confirmar el viaje del día veintidós. Somos siete u ocho personas y hablamos español e inglés. Mi país de origen es la India, pero ahora vivo en España. El tren llega a las seis. Si hay un cambio, por favor, avíseme. No sé si todos van a venir. Mi amiga Ana ya ha confirmado que sí. ¿Por qué no aparece su nombre en la reserva? Muchas gracias. Un saludo, Tomás.",
+    "readChecks": [
+      {
+        "prompt": "Is the group size definite?",
+        "choices": [
+          "Yes, exactly seven",
+          "No, seven or eight",
+          "Exactly twenty-two"
+        ],
+        "key": 1,
+        "why": "Siete u ocho leaves two possibilities."
+      },
+      {
+        "prompt": "Why is e used before inglés?",
+        "choices": [
+          "The following sound is /i/",
+          "The group is plural",
+          "Every conjunction takes e"
+        ],
+        "key": 0,
+        "why": "Y changes to e before that sound."
+      },
+      {
+        "prompt": "What is unknown about Ana?",
+        "choices": [
+          "Her country",
+          "Why her name is absent from the booking",
+          "Whether she confirmed"
+        ],
+        "key": 1,
+        "why": "She has confirmed, but the name is missing."
+      }
+    ],
+    "audio": "Hola, soy Ana. Sí, voy al viaje del día veintidós. No sé por qué falta mi nombre. Somos ocho personas, no siete. Mi apellido es Díaz, con acento en la i. Hablo español e inglés. Si necesita otros datos, puedo enviarlos por correo esta tarde.",
+    "audioChecks": [
+      {
+        "prompt": "How many travellers are confirmed in the message?",
+        "choices": [
+          "Seven",
+          "Eight",
+          "Twenty-two"
+        ],
+        "key": 1,
+        "why": "Ocho personas, no siete gives the correction."
+      },
+      {
+        "prompt": "Where is the written accent in Díaz?",
+        "choices": [
+          "On i",
+          "On a",
+          "There is none"
+        ],
+        "key": 0,
+        "why": "Con acento en la i states it."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Choose the conjunction.",
+        "choices": [
+          "español y inglés",
+          "español e inglés",
+          "español u inglés"
+        ],
+        "key": 1,
+        "why": "Use e before the /i/ sound in inglés."
+      },
+      {
+        "prompt": "Choose the spelling of the question.",
+        "choices": [
+          "¿Porque falta mi nombre?",
+          "¿Por qué falta mi nombre?",
+          "¿Por que falta mi nombre."
+        ],
+        "key": 1,
+        "why": "Por qué is two words with an accent in a direct question."
+      },
+      {
+        "prompt": "Choose the correct pair.",
+        "choices": [
+          "No se si viene.",
+          "No sé si viene.",
+          "No sé sí viene."
+        ],
+        "key": 1,
+        "why": "Sé is the verb know, while si means whether here."
+      }
+    ],
+    "speak": "Read the message once and mark stressed syllables and meaningful pauses. Say it again from memory with a changed date and number. Practise país, viaje, día, ciudad, guitarra and gente.",
+    "change": "El oyente entiende siete, pero has dicho diecisiete. Repite y confirma el número.",
+    "write": "Write a 60–70 word booking confirmation. Include a date, group size, español e inglés, one question with por qué and a sentence using sé or sí. Edit accents and punctuation.",
+    "model": "Estimada Sra. Díaz, quiero confirmar la reserva del día veintidós para ocho personas. Todos hablamos español e inglés. Mi amiga Ana dice que sí viene, pero su nombre no aparece en la lista. No sé por qué falta. ¿Puede comprobar la reserva y enviarnos la lista completa? Si necesita otro dato, puedo responder esta tarde. Muchas gracias por su ayuda. Un saludo, Tomás.",
+    "sound": "Record two readings and compare vowel clarity, word stress, pauses and linking. Device speech provides a model, but its pronunciation quality varies and this exercise does not automatically grade your accent.",
+    "domains": [
+      3,
+      6,
+      14
+    ],
+    "refs": [
+      "pronunciation",
+      "spelling",
+      "pragmatics"
+    ],
+    "minutes": [
+      5,
+      12,
+      8,
+      10,
+      10,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "M19",
+    "level": "A2",
+    "after": 44,
+    "title": "Requests, advice, complaints and conversation repair",
+    "goals": [
+      "Manage a service problem through several turns",
+      "Distinguish permission, obligation and prohibition",
+      "Use courtesy and clarification to reach agreement"
+    ],
+    "rules": [
+      "Use ¿Puede…? or ¿Podría…? for a polite request. ¿Puedo…? asks permission for your own action. ¿Le importa…? or ¿Te importa…? is another request pattern. Explain the situation before asking for a specific remedy.",
+      "Se puede expresses permission and no se puede a restriction. Hay que or tener que states an obligation. No hace falta expresses lack of necessity. Debes can give advice. The reason and speaker’s role help interpret how strong an instruction is.",
+      "Useful conversation moves include perdone for attention, pues for a brief thinking pause, es que for an explanation, mejor dicho for self-correction, ¿quiere decir que…? for clarification and entonces for confirming an outcome. Use them to resolve a task, not simply to fill every pause."
+    ],
+    "vocab": [
+      [
+        "Quisiera hacer una reclamación.",
+        "I would like to make a complaint."
+      ],
+      [
+        "¿Podría cambiarlo?",
+        "Could you change it?"
+      ],
+      [
+        "¿Puedo esperar aquí?",
+        "May I wait here?"
+      ],
+      [
+        "No hace falta.",
+        "There is no need."
+      ],
+      [
+        "Es que…",
+        "The thing is…"
+      ],
+      [
+        "Mejor dicho…",
+        "Rather, what I mean is…"
+      ],
+      [
+        "¿Quiere decir que…?",
+        "Do you mean that…?"
+      ],
+      [
+        "Entonces, quedamos así.",
+        "Then that is agreed."
+      ]
+    ],
+    "read": "Normas del centro. Se puede cambiar una entrada hasta el día anterior al espectáculo. No se devuelve el dinero si el cliente llega tarde. Si el centro cancela una actividad, ofrece otra fecha o devuelve el importe. Para presentar una reclamación, guarde la entrada y explique el problema en recepción o por correo. No hace falta imprimir la entrada si la tiene en el móvil. Ayer se canceló el taller de cocina y la nueva fecha coincide con el trabajo de Ana.",
+    "readChecks": [
+      {
+        "prompt": "What may Ana request after the centre cancels?",
+        "choices": [
+          "Only a printed ticket",
+          "A new date or a refund",
+          "Nothing"
+        ],
+        "key": 1,
+        "why": "The cancellation rule offers both remedies."
+      },
+      {
+        "prompt": "Must a mobile ticket be printed?",
+        "choices": [
+          "Yes",
+          "No",
+          "Only for a complaint"
+        ],
+        "key": 1,
+        "why": "No hace falta imprimirla if it is on the phone."
+      },
+      {
+        "prompt": "Why is the new date unsuitable?",
+        "choices": [
+          "Ana is working",
+          "She lost her ticket",
+          "She is late"
+        ],
+        "key": 0,
+        "why": "Coincide con el trabajo de Ana."
+      }
+    ],
+    "audio": "Lamentamos la cancelación del taller. Podemos cambiar su entrada al viernes o devolverle el dinero. Si prefiere la devolución, responda a este correo con el número de reserva. No envíe datos de su tarjeta. Para cualquier duda, puede llamar a recepción antes de las seis.",
+    "audioChecks": [
+      {
+        "prompt": "Which detail is requested for a refund?",
+        "choices": [
+          "The reservation number",
+          "Card details",
+          "A passport photo"
+        ],
+        "key": 0,
+        "why": "The message asks for the booking number."
+      },
+      {
+        "prompt": "By when can reception be called?",
+        "choices": [
+          "Before six",
+          "After midnight",
+          "Only on Friday"
+        ],
+        "key": 0,
+        "why": "Antes de las seis."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Ask permission to wait here.",
+        "choices": [
+          "¿Puedo esperar aquí?",
+          "¿Puede esperar aquí?",
+          "¿Esperas puedo?"
+        ],
+        "key": 0,
+        "why": "Puedo asks about your own permission."
+      },
+      {
+        "prompt": "Ask another person to change a ticket.",
+        "choices": [
+          "¿Podría cambiar mi entrada?",
+          "¿Puedo cambia mi entrada?",
+          "Cambiar puede yo."
+        ],
+        "key": 0,
+        "why": "Podría + infinitive gives a polite request."
+      },
+      {
+        "prompt": "Clarify an interpretation.",
+        "choices": [
+          "¿Quiere decir que puedo pedir la devolución?",
+          "Dame todo ahora.",
+          "Ni sí ni no."
+        ],
+        "key": 0,
+        "why": "Quiere decir que checks the meaning before proceeding."
+      }
+    ],
+    "speak": "Role-play six turns between a customer and receptionist. Explain the problem, request a remedy, clarify a condition, reject an unsuitable date, choose a refund and confirm the next step.",
+    "change": "Necesitamos el número de reserva, pero no lo encuentras. Pide una alternativa.",
+    "write": "Write 70–80 words complaining about a cancelled activity. Give the booking information, explain why the new date is unsuitable, request a remedy and ask for confirmation.",
+    "model": "Buenos días. Tenía una entrada para el taller de cocina de ayer, pero se canceló. Mi número de reserva es 428. Gracias por ofrecer otra fecha, aunque el viernes trabajo y no puedo asistir. Por eso quisiera pedir la devolución del importe. Tengo la entrada en el móvil. ¿Quiere decir que no necesito imprimirla? Por favor, confirme cómo debo continuar y cuándo voy a recibir la respuesta. Muchas gracias. Un saludo, Ana.",
+    "sound": "Practise a calm request with clear stress on the requested action. Pause after a clarification question so the other person can answer.",
+    "domains": [
+      11,
+      12,
+      8
+    ],
+    "refs": [
+      "functions",
+      "pragmatics",
+      "grammar",
+      "genres"
+    ],
+    "minutes": [
+      5,
+      12,
+      8,
+      10,
+      10,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "M20",
+    "level": "A2",
+    "after": 50,
+    "title": "Unfamiliar A2 tasks and the final study review",
+    "goals": [
+      "Integrate reading, listening, writing and interaction",
+      "Respond to changed conditions without a script",
+      "Choose follow-up practice from demonstrated gaps"
+    ],
+    "rules": [
+      "Read each task for its required content and choose the appropriate register. Separate facts from guesses. In a scene description identify people, location and visible actions. Mark a possible explanation as a possibility rather than a known fact.",
+      "For a message, answer the sender’s questions and add the requested information. A coherent short text uses a greeting, connected ideas and a closing. In speaking, ask for repetition when needed and confirm the final arrangement.",
+      "Use this as a learning checkpoint. Objective questions are scored automatically. Writing and speaking need review for task fulfilment, comprehensibility, grammar and vocabulary. Logging a session records study, not certified A2 proficiency. The separate exam room and official external samples provide additional assessment."
+    ],
+    "vocab": [
+      [
+        "Según el aviso…",
+        "According to the notice…"
+      ],
+      [
+        "En primer plano…",
+        "In the foreground…"
+      ],
+      [
+        "Al fondo…",
+        "In the background…"
+      ],
+      [
+        "Parece que…",
+        "It looks as though…"
+      ],
+      [
+        "¿Puede repetirlo?",
+        "Could you repeat that?"
+      ],
+      [
+        "Si he entendido bien…",
+        "If I understood correctly…"
+      ],
+      [
+        "Prefiero la otra opción.",
+        "I prefer the other option."
+      ],
+      [
+        "Le confirmo el cambio.",
+        "I confirm the change."
+      ]
+    ],
+    "read": "Hola, Ashim. Nuestra asociación organiza una salida el sábado. Primero vamos a visitar una exposición y después a comer. La visita cuesta ocho euros por adulto y cuatro por niño. La comida no está incluida. Debemos reservar antes del jueves. El autobús sale de la plaza a las nueve y vuelve a las seis. Si llueve, la actividad del parque se sustituye por una visita a la biblioteca. ¿Podéis venir? Dime cuántas personas sois, si alguien necesita una opción sin carne y cómo preferís pagar. Ana.",
+    "readChecks": [
+      {
+        "prompt": "What is the visit price for two adults and one child?",
+        "choices": [
+          "16 euros",
+          "20 euros",
+          "24 euros"
+        ],
+        "key": 1,
+        "why": "8 + 8 + 4 = 20, excluding food."
+      },
+      {
+        "prompt": "What replaces the park in rain?",
+        "choices": [
+          "The library",
+          "The exhibition",
+          "The restaurant"
+        ],
+        "key": 0,
+        "why": "The notice gives the library as the weather alternative."
+      },
+      {
+        "prompt": "What three details must Ashim send?",
+        "choices": [
+          "People, food requirement, payment choice",
+          "Passport, employer, address",
+          "Train time, hotel, flight"
+        ],
+        "key": 0,
+        "why": "The final sentence requests these three."
+      }
+    ],
+    "audio": "Hola, soy Ana. Hay un cambio para el sábado. El autobús sale a las nueve y media, no a las nueve. La exposición abre a las once. La comida será en el restaurante del museo. Tienen una opción sin carne, pero hay que pedirla hoy. Podemos pagar la visita al subir al autobús. La vuelta sigue siendo a las seis.",
+    "audioChecks": [
+      {
+        "prompt": "What is the final departure time?",
+        "choices": [
+          "9.00",
+          "9.30",
+          "11.00"
+        ],
+        "key": 1,
+        "why": "Nueve y media replaces nueve."
+      },
+      {
+        "prompt": "When must a meat-free option be requested?",
+        "choices": [
+          "Today",
+          "On the bus",
+          "After lunch"
+        ],
+        "key": 0,
+        "why": "Hay que pedirla hoy gives the deadline."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Describe a visible action.",
+        "choices": [
+          "Dos personas están hablando.",
+          "Son primos desde 1990.",
+          "Han perdido el tren esta mañana."
+        ],
+        "key": 0,
+        "why": "Speaking can be visible. Family history and earlier events need additional evidence."
+      },
+      {
+        "prompt": "Express a plausible guess.",
+        "choices": [
+          "Parece que esperan a alguien.",
+          "Seguro que sé todo.",
+          "Se esperan parecer."
+        ],
+        "key": 0,
+        "why": "Parece que marks a tentative interpretation."
+      },
+      {
+        "prompt": "Confirm the final time.",
+        "choices": [
+          "Entonces, salimos a las nueve y media, ¿verdad?",
+          "Salimos a las nueve aunque cambió.",
+          "No necesito confirmar nada."
+        ],
+        "key": 0,
+        "why": "Restating the corrected arrangement checks understanding."
+      }
+    ],
+    "speak": "Give a two-minute talk about your usual free time, a past outing and a future plan. Describe a scene in a café using people, positions and visible actions, then make one tentative interpretation. Finish with a six-turn booking exchange and respond to the changed departure.",
+    "change": "Solo queda una plaza en el autobús. Sois tres. Negocia una alternativa y confirma la decisión.",
+    "write": "Write 70–80 words replying to Ana. Accept or decline, state group size, request a food option, choose payment, mention a past outing and confirm the corrected departure. Then review one earlier module and schedule an unfamiliar timed task.",
+    "model": "Hola, Ana. Gracias por organizar la salida. Sí, queremos ir. Somos dos adultos y un niño. Mi hijo necesita la opción sin carne, así que te la pido hoy. Preferimos pagar la visita al subir al autobús. El mes pasado visitamos otra exposición y nos gustó mucho. He escuchado tu mensaje y confirmo que salimos a las nueve y media y volvemos a las seis. ¿Podemos sentarnos juntos? Un abrazo, Ashim.",
+    "sound": "Aim for clear meaning and an understandable rhythm. Listen back for one unclear sound and one pause that changes meaning, then repeat with a different detail.",
+    "domains": [
+      3,
+      8,
+      9,
+      14
+    ],
+    "refs": [
+      "dele",
+      "genres",
+      "functions",
+      "learning"
+    ],
+    "minutes": [
+      5,
+      12,
+      8,
+      10,
+      10,
+      7,
+      8
+    ]
+  }
+]
